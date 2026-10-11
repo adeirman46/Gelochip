@@ -218,10 +218,13 @@ Run the preservation audit and portal tests from the repository root:
 
 ```bash
 python integration/verify_preservation.py
+python integration/verify_branches.py
 python -m unittest discover -s integration -p "test_*.py" -v
 ```
 
 The recorded integration checks include 154 preservation baseline checks, four passing portal tests, Python syntax checks, ZIP-content comparisons, and a successful Gelochip frontend build in a separate test directory. Details and limitations are documented in the [integration record](integration-audit/MERGE.md).
+
+A subsequent verification also built the AnoaChip and PandaChip frontends successfully, including their TypeScript checks. See the [latest verification record](integration-audit/VALIDATION.md) for the tested components and remaining runtime requirements. Run `git fetch origin` before the branch check to include the latest remote branch tips.
 
 Gelochip's engine tests require the relevant EDA and agent dependencies:
 

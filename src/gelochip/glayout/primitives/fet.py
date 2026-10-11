@@ -282,7 +282,8 @@ def __mult_array_macro(
     sd_rmult: int = 1,
     gate_rmult: int=1,
     interfinger_rmult: int=1,
-    dummy_routes: bool=True
+    dummy_routes: bool=True,
+    inter_finger_topmet: str = "met2",
 ) -> Component:
     """create a multiplier array with multiplier_0 at the bottom
     The array is correctly centered
@@ -304,6 +305,7 @@ def __mult_array_macro(
         sd_rmult=sd_rmult,
         gate_rmult=gate_rmult,
         interfinger_rmult=interfinger_rmult,
+        inter_finger_topmet=inter_finger_topmet,
         dummy_routes=dummy_routes
     )
     _max_metal_seperation_ps = max([pdk.get_grule("met"+str(i))["min_separation"] for i in range(1,5)])
@@ -381,7 +383,8 @@ def nmos(
     interfinger_rmult: int=1,
     tie_layers: tuple[str,str] = ("met2","met1"),
     substrate_tap_layers: tuple[str,str] = ("met2","met1"),
-    dummy_routes: bool=True
+    dummy_routes: bool=True,
+    interfinger_topmet: str = "met2",
 ) -> Component:
     """Generic NMOS generator
     pdk: mapped pdk to use
@@ -429,6 +432,7 @@ def nmos(
         sd_rmult=sd_rmult,
         gate_rmult=gate_rmult,
         interfinger_rmult=interfinger_rmult,
+        inter_finger_topmet=interfinger_topmet,
         dummy_routes=dummy_routes
     )
     multiplier_arr_ref = multiplier_arr.ref()
@@ -532,7 +536,8 @@ def pmos(
     interfinger_rmult: int=1,
     tie_layers: tuple[str,str] = ("met2","met1"),
     substrate_tap_layers: tuple[str,str] = ("met2","met1"),
-    dummy_routes: bool=True
+    dummy_routes: bool=True,
+    interfinger_topmet: str = "met2",
 ) -> Component:
     """Generic PMOS generator
     pdk: mapped pdk to use
@@ -580,6 +585,7 @@ def pmos(
         gate_rmult=gate_rmult,
         interfinger_rmult=interfinger_rmult,
         sd_rmult=sd_rmult,
+        inter_finger_topmet=interfinger_topmet,
         dummy_routes=dummy_routes
     )
     multiplier_arr_ref = multiplier_arr.ref()

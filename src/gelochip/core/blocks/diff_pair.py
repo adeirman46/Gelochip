@@ -41,27 +41,27 @@ def diff_pair(
     sd_rmult: int = 1,
 ) -> Component:
     """
-    Differential pair with integrated tail current transistor.
+    Common-centroid differential pair with an exposed tail connection.
+
+    The bundled elementary generator does not include a tail current transistor.
+    Add the bias device separately. The default tail sizing arguments are retained
+    for API compatibility; custom tail sizing requires an explicit bias device.
 
     Args:
         pdk:                   Technology PDK.
         width:                 Input transistor gate width per finger (µm).
         length:                Gate length (µm).
         fingers:               Gate fingers per input transistor.
-        tail_current_width:    Tail transistor width (µm). Controls I_tail.
-        tail_current_fingers:  Tail transistor fingers.
-        n_or_p:                "nfet" (NMOS tail) or "pfet" (PMOS tail).
+        tail_current_width:    Legacy argument; only the default is accepted.
+        tail_current_fingers:  Legacy argument; only the default is accepted.
+        n_or_p:                "nfet" (NMOS inputs) or "pfet" (PMOS inputs).
         with_common_centroid:  Use AB–BA common-centroid placement for matching.
         sd_rmult:              S/D via multiplier for high-current operation.
 
     Returns:
-        Component with ports:
-            inp_gate_*   – Non-inverting input
-            inn_gate_*   – Inverting input
-            outp_drain_* – Differential output (+)
-            outn_drain_* – Differential output (−)
-            ibias_gate_* – Tail current bias input
-            vdd_*, vss_* – Supply rails
+        Component with the bundled generator's PLUS/MINUS gate routes,
+        drain routes, and shared source routes. The shared source connection
+        is the tail node; a bias transistor is not included.
 
     Example::
 
@@ -69,12 +69,19 @@ def diff_pair(
         dp.show()
     """
     length = length or pdk.get_grule("poly")["min_width"]
+    if n_or_p not in ("nfet", "pfet"):
+        raise ValueError("n_or_p must be 'nfet' or 'pfet'")
+    if not with_common_centroid:
+        raise ValueError("The bundled differential pair requires common-centroid placement")
+    if tail_current_width != 2.0 or tail_current_fingers != 1:
+        raise ValueError("Add a separate tail transistor to customize tail current sizing")
     return _diff_pair(
         pdk=pdk,
-        half_diffpair_params=(width, length, fingers),
-        diffpair_bias=(tail_current_width, length, tail_current_fingers),
+        width=width,
+        length=length,
+        fingers=fingers,
+        n_or_p_fet=n_or_p == "nfet",
         rmult=sd_rmult,
-        with_antenna_diode_on_diffinputs=0,
     )
 
 

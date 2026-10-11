@@ -76,7 +76,6 @@ def current_mirror(
         width=ref_width,
         length=ref_length,
         fingers=ref_fingers,
-        multipliers=1,
         with_dummy=(with_dummy, with_dummy),
         sd_rmult=sd_rmult,
     )
