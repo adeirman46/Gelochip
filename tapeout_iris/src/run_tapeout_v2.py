@@ -1,10 +1,9 @@
-"""Full tapeout flow on the MIM-B design: core -> slot -> fill -> audit."""
+"""Full tapeout flow on the MIM-B design: core -> legacy EH slot -> no-fill -> audit. For EV2 use scripts/prepare_d05_ev2.py."""
 import json, os, sys
 from pathlib import Path
 sys.path.insert(0, "/home/irman/gLayout/notebook/tapeout")
 from slot_adapter import SlotSpec, core_pad_positions, build_chip
 from ips import load
-from fill import fill
 from validate_ips import netgen_lvs
 import top_v2
 import klayout.db as kdb
@@ -67,7 +66,7 @@ def main():
         # layer -- so every one of those labels extracts as a PORT.  Declare them
         # in the source too, otherwise netgen fails port matching on nets that are
         # electrically correct.  info.yaml records that only five are bonded out.
-        nl = Netlist(circuit_name=name.upper(),
+        nl = Netlist(circuit_name=name,
                      nodes=["VSS", "RFP", "RFN", "VOUT", "VCC",
                             "VMID1", "VMID2", "N1", "N2"])
         nl.connect_netlist(core.info["netlist"],
@@ -91,13 +90,10 @@ def main():
         (OUT / f"{name}_source.spice").write_text(nl.generate_netlist())
 
         final = OUT / f"{name}.gds"
-        if view == "full":
-            print("dummy fill:")
-            rpt = fill(pre, final,
-                       keepouts_um=[tuple(o) for o in spec.m2_obstructions])
-            out["fill"] = rpt
-        else:
-            import shutil; shutil.copy(pre, final)
+        # Integrator handles dummy fill (D05 issue #33).
+        import shutil
+        shutil.copy(pre, final)
+        out["fill"] = "disabled: integrator handles fill"
         ly = kdb.Layout(); ly.read(str(final)); t = ly.top_cell(); bb = t.dbbox()
         print(f"{name}: {len(list(ly.each_cell()))} cells, top={t.name}, "
               f"bbox=({bb.left:.1f},{bb.bottom:.1f})-({bb.right:.1f},{bb.top:.1f})")

@@ -11,8 +11,8 @@
   "LVS_NOFLATTEN": [],
   "LVS_IGNORE": [],
   "LVS_SPICE_FILES": [
-    "$UPRJ_ROOT/netlist/D05_Gelochip.spice"
+    "$UPRJ_ROOT/Tapeout/netlist/D05_Gelochip_source.spice"
   ],
   "LVS_VERILOG_FILES": [],
-  "LAYOUT_FILE": "$UPRJ_ROOT/gds/$TOP_LAYOUT.gds"
+  "LAYOUT_FILE": "$UPRJ_ROOT/Tapeout/gds/D05_Gelochip.gds"
 }

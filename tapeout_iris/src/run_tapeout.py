@@ -165,7 +165,7 @@ for view, with_caps in (("full", True), ("fet", False)):
         chip.info["cap_values"] = core.info["cap_values"]
     # chip-level netlist: the core with VRECT presented as the VCC slot pin
     from glayout.spice.netlist import Netlist
-    nl = Netlist(circuit_name=topname.upper(), nodes=["VSS", "RFP", "RFN", "VOUT", "VCC"])
+    nl = Netlist(circuit_name=topname, nodes=["VSS", "RFP", "RFN", "VOUT", "VCC"])
     nl.connect_netlist(core.info["netlist"],
                        [("VSS","VSS"),("RFP","RFP"),("RFN","RFN"),
                         ("VOUT","VOUT"),("VRECT","VCC")])

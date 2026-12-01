@@ -28,8 +28,8 @@ project:
   export_control: "doc/Export_Control_GF_Rev8.2_completed.docx"  # Completed export-control form
   gf_def_ready: true
   ws_def_ready: false
-  drc_ready: true
-  lvs_ready: true
+  drc_ready: false  # Exact EV2 file requires fresh foundry signoff
+  lvs_ready: false  # Exact EV2 file requires fresh netgen LVS
   
 # ======================================================
 # Externally connected I/O pads
@@ -54,7 +54,15 @@ pins:
   - name: VCC
     io_type: power
 
-# Physical slot / PR_bndry target: 550 um x 550 um.
-# The analog circuit geometry itself is NOT scaled; only the PR_bndry
-# is expanded to conform to the delivered Chipathon D05 slot.
-# die_size: "550 um x 550 um"
+# Current integration handoff; historical signoff applies to the old EH file.
+tapeout:
+  slot: D05
+  variant: EV2
+  project_area_um: [1005, 605]
+  slot_origin_on_chip_um: [965, 1980]
+  gds_file: Tapeout/gds/D05_Gelochip.gds
+  top_cell: D05_Gelochip
+  source_netlist: Tapeout/netlist/D05_Gelochip_source.spice
+  dummy_fill: false
+  gds_sha256: 4a855a171f68b890279abd9a21d3b832fcc377cb766d3ecd96e0c0a7f1407fff
+  validation_report: tapeout_iris/doc/EV2_VALIDATION.json

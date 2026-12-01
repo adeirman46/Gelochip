@@ -1,3 +1,5 @@
+> Historical EH revision. The current handoff is unfilled EV2, 1005 x 605 um, north-edge pins N07-N11. See the current [package README](https://github.com/adeirman46/Gelochip/blob/main/tapeout_iris/README.md) and EV2_VALIDATION.json. Old placement, pad numbers and signoff statements below are historical.
+
 # What "hierarchical GDS" means, and why Mitch asked for one
 
 ## A GDS file is a library of cells, not a picture

@@ -1,0 +1,100 @@
+{
+  "variant": "EV2",
+  "def_sha256": "f3639bd784a01bc9f60bf9114dabb4a29c164f1026ba6caa34b51a737372cae1",
+  "views": {
+    "D05_Gelochip.gds": {
+      "source_sha256": "101699e830862f1986895e9c1a9ac71f4b8e29a9e8a38173a1dbbc0283ed4435",
+      "output_sha256": "4a855a171f68b890279abd9a21d3b832fcc377cb766d3ecd96e0c0a7f1407fff",
+      "top_cell": "D05_Gelochip",
+      "cells": 163,
+      "bbox_um": [
+        0,
+        0,
+        1005.0,
+        605.0
+      ],
+      "rigid_transform": "(x,y) -> (y+10,605-x) um; no scaling",
+      "all_nonboundary_layers_equal_transformed_nofill_source": true,
+      "all_labels_preserved": true,
+      "connectivity_identical_to_source": true,
+      "distinct_labelled_nets": 9,
+      "split_labels": [],
+      "pins": {
+        "VSS": {
+          "pad": "N07",
+          "rectangles": 6,
+          "covered": true
+        },
+        "RFP": {
+          "pad": "N08",
+          "rectangles": 8,
+          "covered": true
+        },
+        "RFN": {
+          "pad": "N09",
+          "rectangles": 8,
+          "covered": true
+        },
+        "VOUT": {
+          "pad": "N10",
+          "rectangles": 8,
+          "covered": true
+        },
+        "VCC": {
+          "pad": "N11",
+          "rectangles": 6,
+          "covered": true
+        }
+      }
+    },
+    "D05_Gelochip_FET.gds": {
+      "source_sha256": "9bdb7eabddd68c6c3afa4c3066c07ca8546fa1b60509421503b840b0f8a7154f",
+      "output_sha256": "373f67c2302c96a48a12abbbffb883abf94b94f93d2513843da5d831152a3ab9",
+      "top_cell": "D05_Gelochip_FET",
+      "cells": 138,
+      "bbox_um": [
+        0,
+        0,
+        1005.0,
+        605.0
+      ],
+      "rigid_transform": "(x,y) -> (y+10,605-x) um; no scaling",
+      "all_nonboundary_layers_equal_transformed_nofill_source": true,
+      "all_labels_preserved": true,
+      "connectivity_identical_to_source": true,
+      "distinct_labelled_nets": 10,
+      "split_labels": [
+        "VOUT"
+      ],
+      "pins": {
+        "VSS": {
+          "pad": "N07",
+          "rectangles": 6,
+          "covered": true
+        },
+        "RFP": {
+          "pad": "N08",
+          "rectangles": 8,
+          "covered": true
+        },
+        "RFN": {
+          "pad": "N09",
+          "rectangles": 8,
+          "covered": true
+        },
+        "VOUT": {
+          "pad": "N10",
+          "rectangles": 8,
+          "covered": true
+        },
+        "VCC": {
+          "pad": "N11",
+          "rectangles": 6,
+          "covered": true
+        }
+      }
+    }
+  },
+  "validation": "KLayout geometry, labels, hierarchy, DEF coverage and metal connectivity",
+  "signoff": "Foundry DRC/density/antenna and netgen LVS not rerun for this revision"
+}
