@@ -53,6 +53,7 @@ logs/
 *.nutascii
 
 # OS
+/doc/REPLY_TO_MITCH.md
 .DS_Store
 Thumbs.db
 *.swp
