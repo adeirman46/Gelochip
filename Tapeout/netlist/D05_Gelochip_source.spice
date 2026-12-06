@@ -68,6 +68,42 @@ X0 RFP RFN VRECT VSS RECTIFIER
 X1 VRECT VMID1 VMID2 VSS STARTUP_BIAS
 X2 VRECT N1 N2 VOUT VSS PUMP_LADDER
 X3 VOUT VSS LOAD_DIODE
+* EV2 MIM-B devices. Bottom node first, FuseTop node second.
+* One entry per tile; 1 fF/um^2 design density.
+CSTO01 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO02 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO03 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO04 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO05 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO06 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO07 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO08 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO09 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO10 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO11 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO12 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO13 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO14 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO15 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO16 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO17 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO18 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO19 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO20 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO21 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO22 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO23 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO24 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO25 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO26 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO27 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CSTO28 VSS VOUT $[mim_1p0fF] l=26.73u w=26.73u
+CST101 RFN N1 $[mim_1p0fF] l=24.50u w=24.50u
+CST102 RFN N1 $[mim_1p0fF] l=24.50u w=24.50u
+CST201 RFP N2 $[mim_1p0fF] l=24.50u w=24.50u
+CST202 RFP N2 $[mim_1p0fF] l=24.50u w=24.50u
+CIN101 RFP VMID1 $[mim_1p0fF] l=17.32u w=17.32u
+CIN201 RFN VMID2 $[mim_1p0fF] l=17.32u w=17.32u
 .ends RFEH_CORE
 
 .subckt D05_Gelochip VSS RFP RFN VOUT VCC VMID1 VMID2 N1 N2
