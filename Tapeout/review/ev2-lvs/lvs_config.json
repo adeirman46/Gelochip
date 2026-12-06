@@ -1,0 +1,22 @@
+{
+  "deck_commit": "05e7b6adf19edf942969c1c9625f02fd87874f06",
+  "klayout_version_tested": "0.30.0",
+  "runset": "klayout/lvs/gf180mcu.lvs",
+  "runset_options": {
+    "input": "D05_Gelochip_LVS_candidate.gds",
+    "schematic": "D05_Gelochip_KLayout.spice",
+    "topcell": "D05_Gelochip",
+    "metal_level": "5LM",
+    "metal_top": "11K",
+    "mim_option": "B",
+    "mim_cap": 1,
+    "lvs_sub": "VSS",
+    "run_mode": "flat",
+    "thr": 2,
+    "poly_res": "1K",
+    "combine": true,
+    "schematic_simplify": true,
+    "top_lvl_pins": true,
+    "spice_net_names": true
+  }
+}

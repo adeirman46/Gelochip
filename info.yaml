@@ -29,7 +29,7 @@ project:
   gf_def_ready: true
   ws_def_ready: false
   drc_ready: false  # Exact EV2 file requires fresh foundry signoff
-  lvs_ready: false  # MIM source updated; shuttle-deck LVS not yet confirmed
+  lvs_ready: false  # Standalone candidate passes; shuttle LVS has not been verified.
   
 # ======================================================
 # Externally connected I/O pads
@@ -54,7 +54,8 @@ pins:
   - name: VCC
     io_type: power
 
-# Current integration handoff; historical signoff applies to the old EH file.
+# Current integration handoff (unchanged). For standalone review only, see
+# Tapeout/review/ev2-lvs/lvs_config.json and README.md.
 tapeout:
   slot: D05
   variant: EV2
