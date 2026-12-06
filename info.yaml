@@ -24,12 +24,12 @@ project:
   team: "D05_Gelochip"
   discord: "icdesignboi, adeirman, radhian, bkenneth"
   description: "Gelochip is an agentic-AI platform for generating RF and analog integrated circuits from plain-English specifications to verified and reproducible GF180MCU layouts."
-  lvs_config: "lvs_config.json"
+  lvs_config: "lvs_config.json"  # Canonical EV2 input manifest
   export_control: "doc/Export_Control_GF_Rev8.2_completed.docx"  # Completed export-control form
   gf_def_ready: true
   ws_def_ready: false
   drc_ready: false  # Exact EV2 file requires fresh foundry signoff
-  lvs_ready: false  # Exact EV2 file requires fresh netgen LVS
+  lvs_ready: false  # MIM source updated; shuttle-deck LVS not yet confirmed
   
 # ======================================================
 # Externally connected I/O pads
