@@ -1,0 +1,716 @@
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Starting running GF180MCU Klayout DRC runset on D:/LinkedinProjects/Chipathon2026/Gelochip/Tapeout/gds/D05_Gelochip.gds
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Ruby Version for klayout: 3.1.3
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Loading database to memory is complete.
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : GF180MCU Klayout DRC runset output at: D:/LinkedinProjects/Chipathon2026/Gelochip/Tapeout/verification/v8-8/drc.lyrdb
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Evaluate switches.
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : table_name selected  main
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : CONNECTIVITY_RULES enabled: true
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Wedge enabled: false
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Ball enabled: false
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Gold enabled: false
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : MIM Option selected: B
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Offgrid enabled:  true
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Number of threads to use 2
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Verbose mode: 
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : flat  mode is enabled for main table
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : METAL_TOP Selected is 11K
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : METAL_STACK Selected is 5LM
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : FEOL enabled: true
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : BEOL enabled: true
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : SLOW_VIA enabled: false
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Read in polygons from layers.
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : comp has 44 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : dnwell has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : nwell has 2 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : lvpwell has 6 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : dualgate has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : poly2 has 36 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : nplus has 20 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : pplus has 12 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : sab has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : esd has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : resistor has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : fhres has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : fusetop has 34 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : fusewindow_d has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : polyfuse has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : mvsd has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : mvpsd has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : nat has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : comp_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : poly2_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : schottky_diode has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : zener has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : res_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : opc_drc has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : v5_xtor has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : cap_mk has 34 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : mos_cap_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : ind_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : diode_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : drc_bjt has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : lvs_bjt has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : mim_l_mk has 34 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : latchup_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : guard_ring_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : otp_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : mtpmark has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : neo_ee_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : sramcore has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : lvs_rf has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : lvs_drain has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : ind_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : hvpolyrs has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : lvs_io has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : probe_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : esd_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : lvs_source has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : well_diode_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : ldmos_xtor has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : plfuse has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : efuse_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : mcell_feol_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : ymtp_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : dev_wf_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : comp_label has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : poly2_label has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : mdiode has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : ndmy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : pmndmy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : contact has 1052 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_drawn has 106 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_label has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_slot has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_blk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : via1 has 560 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_drawn has 100 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_label has 12 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_slot has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_blk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : via2 has 53 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_drawn has 33 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_label has 8 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_slot has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_blk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : via3 has 36 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_drawn has 54 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_label has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_slot has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_blk has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : via4 has 36118 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal5_drawn has 14 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal5_dummy has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal5_label has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal5_slot has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal5_blk has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : pad has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : ubmpperi has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : ubmparray has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : ubmeplate has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal1_res has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal2_res has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal3_res has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal4_res has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal5_res has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : metal6_res has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : pr_bndry has 1 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : border has 0 polygons
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Total no. of polygons in the design is 38369
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Starting deriving base layers.
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for the design.
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Connectivity rules enabled, Netlist object will be generated.
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Total area of the design is 608025.0 um^2.
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Starting GF180MCU DRC rules.
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Running all FEOL rules
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Running all BEOL rules
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Starting comp derivations
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.1a_LV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.1a_MV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.1c
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.2a_LV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.2a_MV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.2b
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.3a_LV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.3a_MV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.3b
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.3c_LV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.3c_MV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4a_LV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4a_MV
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4b_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4b_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4c_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4c_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4d_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4d_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4e_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.4e_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.5_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.5_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.6_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.6_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.7_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.7_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.8_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.8_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.9
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.10
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.11
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.12
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Preparations for rule DF.13_LV and DF.13_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.13_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.13_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.14_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.14_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.16_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.16_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.17_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.17_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.18
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.19_LV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule DF.19_MV
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Starting CONTACT derivations
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.1
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.2a
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.2b
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.3
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.4
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.5a
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.5b
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.6
+2026-12-19 15:07:59 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.6a
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.6b
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.7
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.8
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.9
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.10
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule CO.11
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DN.1
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : CONNECTIVITY_RULES section
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DN.2a
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DN.2b
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DN.3
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule BJT.1
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule BJT.2
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule BJT.3
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DV.1
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DV.2
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DV.3
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DV.5
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DV.6
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DV.7
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DV.8
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DV.9
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DE.2
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DE.3
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule DE.4
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Starting EFUSE derivations
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.01
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.02
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.03
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.04a
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.04b
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.04c
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.04d
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.05
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.06
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.07
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.08
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.09
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.10
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.11
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.12
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.13
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.14
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.15
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.16a
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.16b
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.17
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.18
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.19
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.20
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.21
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.22a
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule EF.22b
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Starting ESD derivations
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.1
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.2
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.3a
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.3b
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.4a
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.4b
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.5a
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.5b
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.6
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.7
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.8
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.pl
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.9
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule ESD.10
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : OFFGRID-ANGLES section
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule comp_OFFGRID
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule dnwell_OFFGRID
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule nwell_OFFGRID
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule lvpwell_OFFGRID
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule dualgate_OFFGRID
+2026-12-19 15:08:00 +0700: Memory Usage (unavailable on Windows) : Executing rule poly2_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule nplus_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule pplus_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule sab_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule esd_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule resistor_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule fhres_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule fusetop_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule fusewindow_d_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule polyfuse_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule mvsd_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule mvpsd_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule nat_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule comp_dummy_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule poly2_dummy_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule schottky_diode_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule zener_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule res_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule opc_drc_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule ndmy_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule pmndmy_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule v5_xtor_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule cap_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule mos_cap_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule ind_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule diode_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule drc_bjt_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule lvs_bjt_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule mim_l_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule latchup_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule guard_ring_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule otp_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule mtpmark_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule neo_ee_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule sramcore_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule lvs_rf_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule lvs_drain_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule ind_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule hvpolyrs_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule lvs_io_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule probe_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule esd_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule lvs_source_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule well_diode_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule ldmos_xtor_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule plfuse_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule efuse_mk_OFFGRID
+2026-12-19 15:08:01 +0700: Memory Usage (unavailable on Windows) : Executing rule mcell_feol_mk_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule ymtp_mk_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule dev_wf_mk_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule comp_label_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule poly2_label_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule mdiode_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule contact_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal1_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal1_slot_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal1_blk_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal1_label_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule via1_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal2_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal2_label_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal2_slot_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal2_blk_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule via2_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal3_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal3_dummy_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal3_label_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal3_blk_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule via3_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal4_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal4_dummy_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal4_label_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule metal4_blk_OFFGRID
+2026-12-19 15:08:02 +0700: Memory Usage (unavailable on Windows) : Executing rule via4_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal5_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal5_dummy_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal5_label_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal5_blk_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule pad_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule ubmpperi_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule ubmparray_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule ubmeplate_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal1_res_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal2_res_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal3_res_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal4_res_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal5_res_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule metal6_res_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule pr_bndry_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule border_OFFGRID
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Starting HRES derivations
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.1
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.2
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.3
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.4
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.5
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.6
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.7
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.8
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.9
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.10
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.12a
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule HRES.12b
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Starting 10V LDNMOS derivations
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.1
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : CONNECTIVITY_RULES section
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.2a
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.2b
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.3a
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.3b
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.4a
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.4b
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.5ai
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.5aii
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.5b
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.5c
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.6
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.6a
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.7
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.7a
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : CONNECTIVITY_RULES section
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.8a
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.8b
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.9
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.10a
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.10b
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.10c
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.10d
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.10ei
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.10eii
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.10f
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.11
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.12
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.13a
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.13b
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.13c
+2026-12-19 15:08:03 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.13d
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.14
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.15a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.15b
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDN.17
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.1
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.1a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.2
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.3
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.3ai
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.3aii
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.3b
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.3c
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.3d
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.4
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.4a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.4b
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.5
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.5a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.6
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.6a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.7
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.8
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.9a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.9b
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.9c
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.9d
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.9ei
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.9eii
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.9f
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.10
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : CONNECTIVITY_RULES section
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.10a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.10b
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.11
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.12
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.13a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.13b
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.13c
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.15
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.16a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.16b
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.17a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule MDP.17c
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Starting LRES derivations
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LRES.1
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LRES.2
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LRES.3
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LRES.4
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LRES.5
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LRES.6
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LRES.7
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LRES.9a
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LRES.9b
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Starting LVPWELL derivations
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.1_LV
+2026-12-19 15:08:04 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.1_MV
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : CONNECTIVITY_RULES section
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.2a_LV
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.2a_MV
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.2b_LV
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.2b_MV
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.3_LV
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.5
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.11
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule LPW.12
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule LVS_BJT.1
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MC.1
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MC.2
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MC.3
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MC.4
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M1.1
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M1.2a
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M1.2b
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M1.3
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M2.1
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M2.2a
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M2.2b
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M2.3
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M3.1
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M3.2a
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M3.2b
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M3.3
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M4.1
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M4.2a
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M4.2b
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule M4.3
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : MetalTop thickness 9k/11k section
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MT.1
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MT.2a
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MT.2b
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MT.4
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : MIM Capacitor Option B section
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.1
+2026-12-19 15:08:05 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.2
+2026-12-19 15:08:07 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.3
+2026-12-19 15:08:07 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.4
+2026-12-19 15:08:08 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.5
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.6
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.7
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.8a
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.8b
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.9
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.10
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule MIMTM.11
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Starting NAT derivations
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.1
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.2
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.3
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.4
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.5
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : CONNECTIVITY_RULES section
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.6
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.7
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.8
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.9
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.10
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.11
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NAT.12
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Starting NPLUS derivations
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.1
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.2
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.3a
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.3bi
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.3bii
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.3ci
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.3cii
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.3d
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.3e
+2026-12-19 15:08:09 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.4a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.4b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.5a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.5b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.5ci
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.5cii
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.5di
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.5dii
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.6
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.7
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.8a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.8b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.9
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.10
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.11
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NP.12
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Starting NWELL derivations
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.1a_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.1a_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.1b_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.1b_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : CONNECTIVITY_RULES section
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.2a_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.2a_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.2b_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.2b_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.3
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.4
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.5_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.5_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule NW.6
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Starting OTP_MK derivations
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.DF.3a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.DF.6
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.DF.9
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.PL.2
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.PL.3a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.PL.4
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.SB.2
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.SB.3
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.SB.4
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.SB.5b_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.SB.9
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.SB.11
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.SB.13_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.SB.13_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.CO.7
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule O.PL.ORT
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Starting POLY2 derivations
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.1_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.1_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.1a_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.1a_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.2_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.2_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.3a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.4_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.4_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.5a_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.5a_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.5b_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.5b_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.6
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.7_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.7_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.9
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.11
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PL.12
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Starting PPLUS derivations
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.1
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.2
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.3a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.3bi
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.3bii
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.3ci
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.3cii
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.3d
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.3e
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.4a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.4b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.5a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.5b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.5ci
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.5cii
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.5di
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.5dii
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.6
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.7
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.8a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.8b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.9
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.10
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.11
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PP.12
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Starting PRES derivations
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PRES.1
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PRES.2
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PRES.3
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PRES.4
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PRES.5
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PRES.6
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PRES.7
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PRES.9a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule PRES.9b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Starting sab derivations
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.1
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.2
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.3
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.4
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.5a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.5b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.6
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.7
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.8
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.9
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.10
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.11
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.12
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.13
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.14a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.14b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.15a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.15b
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule SB.16
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Starting 3.3V SRAM derivations
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.DF.4c_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.DF.16_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.CO.3_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.CO.4_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.CO.6_ii_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.M1.1_LV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Starting 5V SRAM derivations
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.DF.4c_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.DF.6_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.DF.7_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.DF.8_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.DF.16_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.PL.5a_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.PL.5b_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule S.CO.4_MV
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule V1.1
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule V1.2a
+2026-12-19 15:08:10 +0700: Memory Usage (unavailable on Windows) : Executing rule V1.2b
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V1.3a
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V1.3c
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V1.3d
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V1.4a
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V1.4b
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V1.4c
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V2.1
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V2.2a
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V2.2b
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V2.3b
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V2.3c
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V2.3d
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V2.4a
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V2.4b
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V2.4c
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V3.1
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V3.2a
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V3.2b
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V3.3b
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V3.3c
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V3.3d
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V3.4a
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V3.4b
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V3.4c
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V4.1
+2026-12-19 15:08:11 +0700: Memory Usage (unavailable on Windows) : Executing rule V4.2a
+2026-12-19 15:08:12 +0700: Memory Usage (unavailable on Windows) : Executing rule V4.2b
+2026-12-19 15:08:13 +0700: Memory Usage (unavailable on Windows) : Executing rule V4.3b
+2026-12-19 15:08:13 +0700: Memory Usage (unavailable on Windows) : Executing rule V4.3c
+2026-12-19 15:08:14 +0700: Memory Usage (unavailable on Windows) : Executing rule V4.3d
+2026-12-19 15:08:14 +0700: Memory Usage (unavailable on Windows) : Executing rule V4.4a
+2026-12-19 15:08:27 +0700: Memory Usage (unavailable on Windows) : Executing rule V4.4b
+2026-12-19 15:08:28 +0700: Memory Usage (unavailable on Windows) : Executing rule V4.4c
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Starting YMTP_MK derivations
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.NW.2b_LV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.NW.2b_MV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.DF.6_MV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.DF.16_LV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.DF.16_MV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.PL.1_LV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.PL.1_MV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.PL.2_LV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.PL.2_MV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.PL.4_MV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.PL.5a_LV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.PL.5a_MV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.PL.5b_LV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : Executing rule Y.PL.5b_MV
+2026-12-19 15:08:37 +0700: Memory Usage (unavailable on Windows) : main DRC Total Run time 41.2171057 seconds

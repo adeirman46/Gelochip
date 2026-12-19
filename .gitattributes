@@ -1,0 +1,10 @@
+# Preserve the exact bytes whose SHA-256 values are recorded in verification.
+Tapeout/netlist/D05*_source.spice -text
+tapeout_iris/netlist/D05*_source.spice -text
+Tapeout/verification/v8-8/** -text whitespace=cr-at-eol
+# Native source preserves the submitted schematic's original spacing.
+Tapeout/verification/v8-8/*.spice whitespace=cr-at-eol,-blank-at-eol
+Tapeout/verification/v8-8/*.log whitespace=cr-at-eol,-blank-at-eol
+# Generated report databases are downloadable evidence, not reviewable patches.
+Tapeout/verification/v8-8/*.lvsdb binary
+Tapeout/verification/v8-8/*.lyrdb binary

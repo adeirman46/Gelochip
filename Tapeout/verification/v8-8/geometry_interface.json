@@ -1,0 +1,90 @@
+{
+  "def_sha256": "7365950f0b0f6ecbc87f2af1e5442eace38dec3cd1b9c0879bdee61963d650ef",
+  "expected_ports": [
+    "RFN",
+    "RFP",
+    "VCC",
+    "VOUT",
+    "VSS"
+  ],
+  "views": {
+    "D05_Gelochip.gds": {
+      "source_sha256": "4a855a171f68b890279abd9a21d3b832fcc377cb766d3ecd96e0c0a7f1407fff",
+      "output_sha256": "c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f",
+      "dbu_um": 0.001,
+      "bbox_um": [
+        0,
+        0,
+        1005.0,
+        605.0
+      ],
+      "cells": 163,
+      "all_original_layer_geometry_and_labels_equal": true,
+      "metal_connectivity_equal": true,
+      "added_mim_recognition_markers_117_10": 34,
+      "def_rectangles_covered_and_correct_net": 36,
+      "split_labels": []
+    },
+    "D05_Gelochip_nofill.gds": {
+      "source_sha256": "4a855a171f68b890279abd9a21d3b832fcc377cb766d3ecd96e0c0a7f1407fff",
+      "output_sha256": "c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f",
+      "dbu_um": 0.001,
+      "bbox_um": [
+        0,
+        0,
+        1005.0,
+        605.0
+      ],
+      "cells": 163,
+      "all_original_layer_geometry_and_labels_equal": true,
+      "metal_connectivity_equal": true,
+      "added_mim_recognition_markers_117_10": 34,
+      "def_rectangles_covered_and_correct_net": 36,
+      "split_labels": []
+    },
+    "D05_Gelochip_FET.gds": {
+      "source_sha256": "373f67c2302c96a48a12abbbffb883abf94b94f93d2513843da5d831152a3ab9",
+      "output_sha256": "a0f870480d5b4ea587b90971109d0ea493cb091eba871445fd18580dfbd87aa0",
+      "dbu_um": 0.001,
+      "bbox_um": [
+        0,
+        0,
+        1005.0,
+        605.0
+      ],
+      "cells": 138,
+      "all_original_layer_geometry_and_labels_equal": true,
+      "metal_connectivity_equal": true,
+      "added_mim_recognition_markers_117_10": 0,
+      "def_rectangles_covered_and_correct_net": 36,
+      "split_labels": [
+        "VOUT"
+      ]
+    }
+  },
+  "source_netlists": {
+    "D05_Gelochip_source.spice": {
+      "sha256": "77a9466db1331f8f648ec04095347ec8c9b3ae0fb2b36c262e05179151fdb58c",
+      "ports": [
+        "RFN",
+        "RFP",
+        "VCC",
+        "VOUT",
+        "VSS"
+      ],
+      "mim_2p0fF_devices": 34
+    },
+    "D05_Gelochip_FET_source.spice": {
+      "sha256": "d6c5f5afd0f37ff5cb662143d8a3c583e512a0cc28416c92a04ec6aec1173b08",
+      "ports": [
+        "RFN",
+        "RFP",
+        "VCC",
+        "VOUT",
+        "VSS"
+      ],
+      "mim_2p0fF_devices": 0
+    }
+  },
+  "scope": "Save As DBU, exact stub ports, device model, physical preservation and DEF connectivity. See signoff.json for standalone LVS/DRC scope."
+}

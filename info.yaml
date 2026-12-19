@@ -29,7 +29,7 @@ project:
   gf_def_ready: true
   ws_def_ready: false
   drc_ready: false  # Exact EV2 file requires fresh foundry signoff
-  lvs_ready: false  # Standalone candidate passes; shuttle LVS has not been verified.
+  lvs_ready: false  # Shuttle-deck/chip-level LVS remains pending; see v8-8 validation scope.
   
 # ======================================================
 # Externally connected I/O pads
@@ -54,8 +54,7 @@ pins:
   - name: VCC
     io_type: power
 
-# Current integration handoff (unchanged). For standalone review only, see
-# Tapeout/review/ev2-lvs/lvs_config.json and README.md.
+# EV2 v8-8 handoff; standalone validation and scope: Tapeout/verification/v8-8.
 tapeout:
   slot: D05
   variant: EV2
@@ -65,5 +64,5 @@ tapeout:
   top_cell: D05_Gelochip
   source_netlist: Tapeout/netlist/D05_Gelochip_source.spice
   dummy_fill: false
-  gds_sha256: 4a855a171f68b890279abd9a21d3b832fcc377cb766d3ecd96e0c0a7f1407fff
-  validation_report: tapeout_iris/doc/EV2_VALIDATION.json
+  gds_sha256: c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f
+  validation_report: Tapeout/verification/v8-8/geometry_interface.json

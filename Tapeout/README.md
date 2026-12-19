@@ -1,4 +1,4 @@
-# D05 Gelochip: current EV2 integration handoff
+# D05 Gelochip: EV2 v8-8 integration handoff
 
 Use **`Tapeout/gds/D05_Gelochip.gds`**, top cell **`D05_Gelochip`**.
 The identical mirror is `tapeout_iris/gds/D05_Gelochip.gds`.
@@ -7,8 +7,12 @@ The identical mirror is `tapeout_iris/gds/D05_Gelochip.gds`.
 - Organiser's slot origin on the chip: (965,1980) um. Do not bake this origin into the GDS.
 - **No dummy metal or poly fill**. Integration handles fill, per Mitch's request.
 - Hierarchy: 163 cells. Every circuit layer and label is preserved from the old EH no-fill view under the rigid transform `(x,y) -> (y+10,605-x)` um.
-- Source: `Tapeout/netlist/D05_Gelochip_source.spice`; `.subckt` and `.ends` now use `D05_Gelochip`, matching the GDS and root LVS config exactly.
-- SHA-256: `4a855a171f68b890279abd9a21d3b832fcc377cb766d3ecd96e0c0a7f1407fff`
+- DBU: **0.001 um**, written with KLayout Save As rescaling; physical dimensions are unchanged from the 0.005 um input.
+- Source: `Tapeout/netlist/D05_Gelochip_source.spice`; top cell `D05_Gelochip`, matching the GDS and root LVS config.
+- Top-level ports: **RFN RFP VCC VOUT VSS**, in the exact order of `D05_EV2_stub.spice` in the organizer's `D05.def.v8-8.tgz`.
+- All 34 capacitor tiles use **mim_2p0fF**, retaining their original dimensions and connectivity.
+- The 34 MIM recognition markers on **117/10** from the earlier review candidate are now included in the selected GDS. Original fabrication geometry and labels are unchanged.
+- SHA-256: `c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f`
 
 The `_nofill.gds` file is now byte-identical to the selected submission, retained as a compatibility alias. The capacitor-free `_FET.gds` file is a review aid only; its pre-existing split VOUT label remains and is recorded in the validation report. Do not submit that view.
 
@@ -24,23 +28,27 @@ All pins are Metal2 on the north edge, y=604..605 um. The table shows each compl
 | VOUT | N10 | 330.34..374.66 | 8 |
 | VCC | N11 | 416.36..488.64 | 6 |
 
-VCC is the internal VRECT rail. VMID1, VMID2, N1 and N2 remain internal labelled probe nets. The source declares nine ports, of which five are bonded out. The EV2 interface issues no Metal2 blockages.
+VCC is the internal VRECT rail. VMID1, VMID2, N1 and N2 remain internal labelled nets and are not top-level source ports. The v8-8 DEF and stub contain exactly the five ports above, with no additional digital I/O controls to tie off. The EV2 interface issues no Metal2 blockages.
 
 ## Validation for this revision
 
-See `tapeout_iris/doc/EV2_VALIDATION.json` and `EV2_CHECKS.txt`.
-KLayout checks pass for exact boundary, hierarchy, all non-boundary geometry against the transformed original no-fill source, preserved labels, all 36 DEF rectangles, and connectivity. The full submission has nine distinct electrical nets with no split labels. All 34 MIM plates retain the expected five capacitor-bank net pairs; dangling routing metal is 0.00 um^2.
+See `Tapeout/verification/v8-8/geometry_interface.json` for the current hashes and checks, and `signoff.json` for standalone DRC/LVS results and limitations. KLayout checks pass for exact boundary, all original layer geometry and labels, flattened original geometry, all 36 DEF rectangles, and unchanged metal connectivity. The only added layer is 117/10, exactly matching the 34 existing 117/5 markers. The full submission has no split labels. Both package copies and the no-fill alias are identical.
 
-**Foundry DRC/density/antenna and netgen LVS have not been rerun on this EV2 file.** The tools/PDK are not configured in this Windows environment. Existing PDF, notebook, images and logs describe the historical EH/550 x 550 um revision; their fill densities and signoff claims do not apply to this unfilled EV2 handoff. Root readiness flags are cleared pending exact-file signoff. Process-option confirmation in issue #33 is historical context and is not reopened here.
+The exact submitted GDS passes the pinned public KLayout deck's standalone **DRC and antenna checks with zero violations**, and **LVS matches** using native KLayout SPICE translated from the submitted source, with explicit MOS multiplicity and MIM density 2. A deliberately miswired CIN101 fails LVS. Internal labels are not automatically promoted to top-level pins; the five external pins are independently checked against the stub and physical DEF rectangles.
 
-## Reproduce the EV2 migration
+**Shuttle-deck/chip-level LVS and density after organizer fill remain pending.** Root readiness flags remain false pending organizer signoff. The source translation, run logs, extracted netlists, report databases and negative control are included for reproducibility. The extracted netlists are evidence only, never schematic inputs.
 
-Requires Python, `klayout` and `pyyaml`. Recover the original no-fill full view and FET view from commit `42b8a0a`, directory `Tapeout/gds`, into a separate source directory. The script checks their SHA-256 hashes before making changes. Use the current organiser DEF bundle:
+Changing the MIM option from 1 to 2 fF/um^2 doubles nominal capacitance for the unchanged plates: storage bank 40.0116024 pF, each pump bank 2.401 pF, and each injection capacitor 0.5999648 pF. Historical performance plots, PDF, notebook and fill/signoff reports are not new simulations or signoff for this process option. Historical EV2 migration reports and `Tapeout/review/ev2-lvs` remain archived evidence for the earlier files.
+
+## Reproduce this correction
+
+Requires Python, `klayout` and `pyyaml`. Recover all three original EV2 GDS files from commit `71f877c`, directory `Tapeout/gds`, into a separate source directory. Use the included organizer v8-8 bundle:
 
 ```powershell
-python scripts/prepare_d05_ev2.py --source-dir <original-EH-gds-directory> --def-bundle Tapeout/D05.def.tgz
+python scripts/prepare_d05_v88.py --source-dir <original-EV2-gds-directory>
+python scripts/validate_d05_v88.py --deck <pinned-public-PV-repository> --klayout <klayout-executable>
 python src/cap_net_check.py Tapeout/gds/D05_Gelochip.gds
 python src/dangling_check.py Tapeout/gds/D05_Gelochip.gds
 ```
 
-The migration writes both package copies, matching-case source netlists, and a fresh geometry/connectivity report. GDS serialization timestamps can change the byte hash; always use the hash recorded for the actual output. The old `run_tapeout*.py` builders and notebook remain historical EH workflows; they are not the EV2 release entry point. Automatic fill is disabled in the v2 builder.
+The public PV deck is pinned at `05e7b6adf19edf942969c1c9625f02fd87874f06` from https://github.com/efabless/globalfoundries-pdk-libs-gf180mcu_fd_pv. The validation runner copies it to a disposable directory and changes only the Linux memory-usage logger for Windows portability. GDS serialization timestamps can change the byte hash; use the report for the actual output. The old migration, `run_tapeout*.py` builders and notebook are historical workflows and must not overwrite this release. Automatic fill remains disabled.

@@ -1,0 +1,84 @@
+2026-12-19 15:07:55 +0700: Memory Usage (unavailable on Windows) : Starting running GF180MCU Klayout DRC runset on D:/LinkedinProjects/Chipathon2026/Gelochip/Tapeout/gds/D05_Gelochip.gds
+2026-12-19 15:07:55 +0700: Memory Usage (unavailable on Windows) : Ruby Version for klayout: 3.1.3
+2026-12-19 15:07:55 +0700: Memory Usage (unavailable on Windows) : Loading database to memory is complete.
+2026-12-19 15:07:55 +0700: Memory Usage (unavailable on Windows) : GF180MCU Klayout antenna DRC runset output at: D:/LinkedinProjects/Chipathon2026/Gelochip/Tapeout/verification/v8-8/antenna.lyrdb
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Evaluate switches.
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Number of threads to use 2
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Verbose mode: 
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : flat  mode is enabled.
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : METAL_TOP Selected is 11K
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : METAL_STACK Selected is 5LM
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : MIM Option selected: B
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Read in polygons from layers.
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : comp has 44 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : dualgate has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : poly2 has 36 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : nplus has 20 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : pplus has 12 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : contact has 1052 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_drawn has 106 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_label has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_slot has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal1_blk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : via1 has 560 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_drawn has 100 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_label has 12 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_slot has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal2_blk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : via2 has 53 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_drawn has 33 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_label has 8 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_slot has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal3_blk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : via3 has 36 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_drawn has 54 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_label has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_slot has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal4_blk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : via4 has 36118 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal5_drawn has 14 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal5_dummy has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal5_label has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal5_slot has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : metal5_blk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : res_mk has 0 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : fusetop has 34 polygons
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Starting GF180MCU ANTENNA layer derivations.
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Starting GF180MCU ANTENNA DRC rules.
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for POLY
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.1
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for CONTACT
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.8
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for METAL1
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_i_ANT.2
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_ii_ANT.2
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for VIA1
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_i_ANT.9
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_ii_ANT.9
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for METAL2
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_i_ANT.3
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_ii_ANT.3
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for VIA2
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_i_ANT.10
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_ii_ANT.10
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for METAL3
+2026-12-19 15:07:56 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_i_ANT.4
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_ii_ANT.4
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for VIA3
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_i_ANT.11
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_ii_ANT.11
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for METAL4
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_i_ANT.5
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_ii_ANT.5
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for VIA4
+2026-12-19 15:07:57 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_i_ANT.12
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_ii_ANT.12
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Construct connectivity for METAL5
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_i_ANT.6
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_ii_ANT.6
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Executing rule ANT.16_iii_ANT.14_MT_MIMB
+2026-12-19 15:07:58 +0700: Memory Usage (unavailable on Windows) : Antenna DRC total Run time: 2.9842874 seconds

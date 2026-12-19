@@ -1,0 +1,35 @@
+{
+  "deck_commit": "05e7b6adf19edf942969c1c9625f02fd87874f06",
+  "klayout_version": "KLayout 0.30.0",
+  "submitted_gds_sha256": "c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f",
+  "submitted_source_sha256": "77a9466db1331f8f648ec04095347ec8c9b3ae0fb2b36c262e05179151fdb58c",
+  "public_deck_source_sha256": "ab4d2359c6d0601c63752f848460f9cde6973cecd51514babac1a09f6270eafa",
+  "checks": {
+    "drc": {
+      "exit_code": 0,
+      "input_sha256": "c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f",
+      "violations": 0
+    },
+    "antenna": {
+      "exit_code": 0,
+      "input_sha256": "c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f",
+      "violations": 0
+    },
+    "submitted_lvs": {
+      "exit_code": 0,
+      "input_sha256": "c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f",
+      "source_sha256": "ab4d2359c6d0601c63752f848460f9cde6973cecd51514babac1a09f6270eafa",
+      "match": true
+    },
+    "wrong_net_lvs": {
+      "exit_code": 0,
+      "input_sha256": "c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f",
+      "source_sha256": "04604297aebdb47213478565381a4348943a1966bdcce1a764e2fed8cbed4b3a",
+      "match": false
+    }
+  },
+  "portability_change": "Memory-usage logger only; pmap/tail expression replaced in disposable deck copy.",
+  "mim_recognition_markers": "34 markers on 117/10, identical to 117/5; included in the submitted GDS.",
+  "top_lvl_pins": "false: internal named nets are not automatically promoted to external pins; source has exactly the DEF stub ports.",
+  "scope": "Standalone public-deck verification. Shuttle-deck/chip-level LVS and density after organizer fill remain unverified."
+}
