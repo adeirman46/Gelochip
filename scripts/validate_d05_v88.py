@@ -11,9 +11,13 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import tarfile
+import yaml
 
 import klayout.db as kdb
 import klayout.rdb as rdb
+from d05_source_contract import check_capacitors, check_dimensions
+from prepare_d05_v88 import klayout_source, ports
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = "05e7b6adf19edf942969c1c9625f02fd87874f06"
@@ -48,6 +52,42 @@ def main():
     shutil.copyfile(drc_dir / "layers_def.drc", master.parent / "layers_def.drc")
     gds = ROOT / "Tapeout/gds/D05_Gelochip.gds"
     source = out / "D05_Gelochip_KLayout.spice"
+    submitted_source = ROOT / "Tapeout/netlist/D05_Gelochip_source.spice"
+    raw = submitted_source.read_text()
+    # Validate the ACTUAL shuttle input before any format conversion.
+    dimensions = check_dimensions(raw)
+    ordered_caps = check_capacitors(raw, gds)
+    bundle = ROOT / "Tapeout/D05.def.v8-8.tgz"
+    with tarfile.open(bundle) as tf:
+        stub = tf.extractfile("D05/project_defs/EV2/D05_EV2_stub.spice").read().decode()
+    expected_ports = ports(stub, "D05_EV2")
+    assert ports(raw, "D05_Gelochip") == expected_ports
+    info = yaml.safe_load((ROOT / "info.yaml").read_text())
+    cfg = json.loads((ROOT / info["project"]["lvs_config"]).read_text())
+    resolve = lambda path: Path(path.replace("$UPRJ_ROOT", str(ROOT))).resolve()
+    assert resolve(cfg["LAYOUT_FILE"]) == gds.resolve() == (ROOT / info["tapeout"]["gds_file"]).resolve()
+    assert resolve(cfg["LVS_SPICE_FILES"][0]) == submitted_source.resolve() == (ROOT / info["tapeout"]["source_netlist"]).resolve()
+    assert cfg["TOP_SOURCE"] == cfg["TOP_LAYOUT"] == info["tapeout"]["top_cell"] == "D05_Gelochip"
+    assert info["tapeout"]["gds_sha256"] == sha(gds)
+    assert {pin["name"] for pin in info["pins"]} == set(expected_ports)
+    for name in ("D05_Gelochip", "D05_Gelochip_FET"):
+        path = ROOT / "Tapeout/netlist" / f"{name}_source.spice"
+        assert path.read_bytes() == (ROOT / "tapeout_iris/netlist" / path.name).read_bytes()
+        check_dimensions(path.read_text())
+        assert ports(path.read_text(), name) == expected_ports
+    source.write_text(klayout_source(raw), newline="\n")
+    raw_checks = dict(submitted_source_sha256=sha(submitted_source), gds_sha256=sha(gds),
+        dimensional_parameters_checked=len(dimensions), all_dimensions_explicit_SI=True,
+        manifest_checks=dict(info_yaml_and_lvs_config_agree=True, source_and_layout_paths_exist=True,
+            top_cell="D05_Gelochip", ports=expected_ports, gds_hash_matches=True, source_mirrors_equal=True),
+        sample_mos_dimensions_m=dict(length=0.28e-6, width=3e-6),
+        capacitor_terminal_order="Shuttle CDL TOP (FuseTop/upper M5 contact) first, BOTTOM (M4) second",
+        capacitors=ordered_caps,
+        public_deck_translation="MOS SI values preserved verbatim. Capacitor order explicitly mapped to public-deck P1=BOTTOM, P2=TOP.",
+        prior_validation_gap="45af283 translator supplied missing MOS suffixes. Symmetric public-deck capacitors did not prove shuttle terminal order.",
+        orientation_reference=dict(repository="RTimothyEdwards/open_pdks", revision="b0092e12b440ac400e912f06af5d9c849930409d",
+            path="gf180mcu/magic/gf180mcu-extract.tech", metal5_definition="device csubcircuit cap_mim_2f0_m4m5_noshield *mimcap *m4 l=c_length w=c_width"))
+    (out / "source_contract.json").write_text(json.dumps(raw_checks, indent=2)+"\n", newline="\n")
     # Marker coverage must agree exactly with the original capacitor markers.
     ly = kdb.Layout()
     ly.read(str(gds))
@@ -95,6 +135,7 @@ def main():
         public_deck_source_sha256=sha(source), checks=results,
         portability_change="Memory-usage logger only; pmap/tail expression replaced in disposable deck copy.",
         mim_recognition_markers="34 markers on 117/10, identical to 117/5; included in the submitted GDS.",
+        raw_source_checks="source_contract.json: explicit SI dimensions and ordered physical plates, checked before translation",
         top_lvl_pins="false: internal named nets are not automatically promoted to external pins; source has exactly the DEF stub ports.",
         scope="Standalone public-deck verification. Shuttle-deck/chip-level LVS and density after organizer fill remain unverified.")
     (out / "signoff.json").write_text(json.dumps(report, indent=2) + "\n")

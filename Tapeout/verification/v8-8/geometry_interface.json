@@ -64,7 +64,7 @@
   },
   "source_netlists": {
     "D05_Gelochip_source.spice": {
-      "sha256": "77a9466db1331f8f648ec04095347ec8c9b3ae0fb2b36c262e05179151fdb58c",
+      "sha256": "fe18282f4fe3510c403dafd0270ade90caeb4af024fe90e06b8577bc65d61a82",
       "ports": [
         "RFN",
         "RFP",
@@ -75,7 +75,7 @@
       "mim_2p0fF_devices": 34
     },
     "D05_Gelochip_FET_source.spice": {
-      "sha256": "d6c5f5afd0f37ff5cb662143d8a3c583e512a0cc28416c92a04ec6aec1173b08",
+      "sha256": "022a5be93419d0435f73ea67fbbdd9b0e7d20e0d3123ff9d5e5c468c3a14e24b",
       "ports": [
         "RFN",
         "RFP",

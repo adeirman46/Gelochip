@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from slot_adapter import SlotSpec
 from prepare_d05_ev2 import labelled_clusters, graph_signature
+from d05_source_contract import check_dimensions, length_m, repair_source
 
 
 def sha(path):
@@ -105,20 +106,23 @@ def klayout_source(source):
     """Translate the submitted CDL to the public deck's native primitive names.
 
     Device nodes and dimensions come only from source, never the extraction.
-    X MOS primitives use micrometer dimensions and explicit parallel m.
+    Shuttle MOS dimensions must already carry SI suffixes. Never repair them
+    in the translator: missing units must fail validation of the actual source.
     """
+    check_dimensions(source)
     result = []
     for line in source.splitlines():
         fields = line.split()
         if fields and fields[0].upper().startswith("X") and len(fields) > 5 and fields[5] in {"nfet_03v3", "pfet_03v3"}:
             params = dict(f.split("=", 1) for f in fields[6:])
             for i in range(int(params.get("m", "1"))):
-                result.append(f"M{fields[0][1:]}_{i+1} {' '.join(fields[1:6])} L={params['l']}u W={params['w']}u")
+                result.append(f"M{fields[0][1:]}_{i+1} {' '.join(fields[1:6])} L={params['l']} W={params['w']}")
         elif fields and fields[0].upper().startswith("C"):
             assert fields[3] == "$[mim_2p0fF]", line
             params = dict(f.lower().split("=", 1) for f in fields[4:])
-            length, width = (float(params[p].removesuffix("u")) for p in ("l", "w"))
-            result.append(f"{' '.join(fields[:3])} cap_mim_2f0_m4m5_noshield L={length:g}u W={width:g}u C={length*width*2e-15:.12g}")
+            length, width = (length_m(params[p])*1e6 for p in ("l", "w"))
+            # Shuttle: TOP BOTTOM. Public deck: P1=BOTTOM P2=TOP.
+            result.append(f"{fields[0]} {fields[2]} {fields[1]} cap_mim_2f0_m4m5_noshield L={length:g}u W={width:g}u C={length*width*2e-15:.12g}")
         else:
             result.append(line)
     return "\n".join(result) + "\n"
@@ -143,6 +147,7 @@ def main():
         text = path.read_text()
         text = re.sub(r"(?im)^\.subckt " + name + r" .*$", f".subckt {name} {' '.join(expected)}", text)
         text = text.replace("mim_1p0fF", "mim_2p0fF").replace("1 fF/um^2 design density.", "2 fF/um^2 shuttle option; original plate dimensions retained.")
+        text = repair_source(text)
         assert ports(text, name) == expected
         assert "X0 RFP RFN VCC VOUT VSS VMID1 VMID2 N1 N2 RFEH_CORE" in text
         path.write_text(text, newline="\n")

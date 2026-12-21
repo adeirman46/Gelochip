@@ -1,0 +1,74 @@
+{
+  "submitted_source_sha256": "fe18282f4fe3510c403dafd0270ade90caeb4af024fe90e06b8577bc65d61a82",
+  "gds_sha256": "c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f",
+  "dimensional_parameters_checked": 130,
+  "all_dimensions_explicit_SI": true,
+  "manifest_checks": {
+    "info_yaml_and_lvs_config_agree": true,
+    "source_and_layout_paths_exist": true,
+    "top_cell": "D05_Gelochip",
+    "ports": [
+      "RFN",
+      "RFP",
+      "VCC",
+      "VOUT",
+      "VSS"
+    ],
+    "gds_hash_matches": true,
+    "source_mirrors_equal": true
+  },
+  "sample_mos_dimensions_m": {
+    "length": 2.8e-07,
+    "width": 3e-06
+  },
+  "capacitor_terminal_order": "Shuttle CDL TOP (FuseTop/upper M5 contact) first, BOTTOM (M4) second",
+  "capacitors": {
+    "tiles": 34,
+    "ordered_top_bottom_match": true,
+    "banks": [
+      {
+        "top": "N1",
+        "bottom": "RFN",
+        "length_um": 24.5,
+        "width_um": 24.5,
+        "tiles": 2
+      },
+      {
+        "top": "N2",
+        "bottom": "RFP",
+        "length_um": 24.5,
+        "width_um": 24.5,
+        "tiles": 2
+      },
+      {
+        "top": "VMID1",
+        "bottom": "RFP",
+        "length_um": 17.32,
+        "width_um": 17.32,
+        "tiles": 1
+      },
+      {
+        "top": "VMID2",
+        "bottom": "RFN",
+        "length_um": 17.32,
+        "width_um": 17.32,
+        "tiles": 1
+      },
+      {
+        "top": "VOUT",
+        "bottom": "VSS",
+        "length_um": 26.73,
+        "width_um": 26.73,
+        "tiles": 28
+      }
+    ]
+  },
+  "public_deck_translation": "MOS SI values preserved verbatim. Capacitor order explicitly mapped to public-deck P1=BOTTOM, P2=TOP.",
+  "prior_validation_gap": "45af283 translator supplied missing MOS suffixes. Symmetric public-deck capacitors did not prove shuttle terminal order.",
+  "orientation_reference": {
+    "repository": "RTimothyEdwards/open_pdks",
+    "revision": "b0092e12b440ac400e912f06af5d9c849930409d",
+    "path": "gf180mcu/magic/gf180mcu-extract.tech",
+    "metal5_definition": "device csubcircuit cap_mim_2f0_m4m5_noshield *mimcap *m4 l=c_length w=c_width"
+  }
+}

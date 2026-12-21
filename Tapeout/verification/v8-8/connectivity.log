@@ -9,6 +9,7 @@ bank   tiles      probe tile centre  TOP plate net          BOT plate net
 
 expected cap net pairs: [('RFN', 'N1'), ('RFN', 'VMID2'), ('RFP', 'N2'), ('RFP', 'VMID1'), ('VSS', 'VOUT')]
 observed (bottom, top) : [(('RFN',), ('N1',)), (('RFN',), ('VMID2',)), (('RFP',), ('N2',)), (('RFP',), ('VMID1',)), (('VSS',), ('VOUT',))]
+all 34 tiles match the intended ordered (bottom, top) pairs: True
 
 all capacitors wired to NAMED nets on both plates: True
      net  names                      shapes per layer

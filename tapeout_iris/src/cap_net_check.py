@@ -10,6 +10,8 @@ from net_audit_v2 import extract, L
 
 EXPECT = {"sto": ("VSS", "VOUT"), "st1": ("RFN", "N1"), "st2": ("RFP", "N2"),
           "in1": ("RFP", "VMID1"), "in2": ("RFN", "VMID2")}
+EXPECTED_TILES = collections.Counter({("VSS", "VOUT"): 28, ("RFN", "N1"): 2,
+    ("RFP", "N2"): 2, ("RFP", "VMID1"): 1, ("RFN", "VMID2"): 1})
 
 
 def main(gds):
@@ -37,6 +39,8 @@ def main(gds):
     print(f"{'bank':6s} {'tiles':>5s} {'probe tile centre':>22s}  {'TOP plate net':22s} {'BOT plate net':22s}")
     print("-"*100)
     rows = []
+    observed_tiles = collections.Counter()
+    bad_tiles = 0
     for i, bb in enumerate(banks):
         tiles = cm.interacting(kdb.Region(bb))
         # Probe an individual CAP_MK TILE, never the bank bbox centre: on a multi-tile
@@ -48,14 +52,21 @@ def main(gds):
             nt = l2n.probe_net(R["fusetop"], kdb.DPoint(px, py))
             nb = l2n.probe_net(R["met4"],    kdb.DPoint(px, py))
             if nt is None or nb is None:
+                bad_tiles += 1
                 continue
+            tile_top = name_of.get(nt.cluster_id, set())
+            tile_bottom = name_of.get(nb.cluster_id, set())
+            if len(tile_top) != 1 or len(tile_bottom) != 1 or nt.cluster_id == nb.cluster_id:
+                bad_tiles += 1
+            else:
+                observed_tiles[(next(iter(tile_bottom)), next(iter(tile_top)))] += 1
             cx, cy, tid, bid = px, py, nt.cluster_id, nb.cluster_id
             tnames |= name_of.get(tid, set()); bnames |= name_of.get(bid, set())
         tn, bn = sorted(tnames), sorted(bnames)
         rows.append((tiles.count(), cx, cy, tn, bn, tid, bid))
         print(f"{i:<6d} {tiles.count():5d} ({cx:9.2f},{cy:9.2f})  {str(tn):22s} {str(bn):22s}")
     print("-"*100)
-    ok = True
+    ok = bad_tiles == 0 and observed_tiles == EXPECTED_TILES
     for tiles, cx, cy, tn, bn, ti, bi in rows:
         if ti is None or bi is None or ti == bi:
             print(f"  bank at ({cx:.1f},{cy:.1f}): SHORTED or FLOATING"); ok = False
@@ -65,10 +76,11 @@ def main(gds):
     got = {(tuple(sorted(bn)), tuple(sorted(tn))) for _,_,_,tn,bn,_,_ in rows}
     print("\nexpected cap net pairs:", sorted(set(EXPECT.values())))
     print("observed (bottom, top) :", sorted(got))
+    print("all 34 tiles match the intended ordered (bottom, top) pairs:", observed_tiles == EXPECTED_TILES and bad_tiles == 0)
     print("\nall capacitors wired to NAMED nets on both plates:", ok)
     return ok
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else
-         "/home/irman/gLayout/notebook/rf_harvester_tapeout_out/D05_Gelochip.gds")
+    sys.exit(0 if main(sys.argv[1] if len(sys.argv) > 1 else
+         "/home/irman/gLayout/notebook/rf_harvester_tapeout_out/D05_Gelochip.gds") else 1)
