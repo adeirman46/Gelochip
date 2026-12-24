@@ -16,6 +16,10 @@ The supplied report contains 277 markers across two projects. Mapping through th
 
 The other 242 markers belong outside D05. The full historical report and a D05-local report are archived under `verification/`; neither is represented as a rerun of this candidate.
 
+## Explicit spacing audit
+
+`verification/spacing_audit.json` binds the measurements to the candidate GDS hash: minimum FuseTop-to-FuseTop spacing is **3.0 um** (published MIMTM.6 minimum **0.6 um**); minimum clearance from a connected MIM top-electrode M5 polygon to other M5 conductors is **0.61 um** (explicit check **0.6 um**). No FuseTop is uncovered by M5. The validator now rejects sub-0.6-um FuseTop gaps, with a deliberately failing close-plate regression test. These checks do not establish the commercial MSLOT.9d_OptionB rule interpretation or signoff. The GDS is unchanged.
+
 ## Configuration selection
 
 Root `info.yaml` and `lvs_config.json` still select the older canonical handoff. The compatibility copies under `doc/` and `tapeout_iris/doc/` use the same repository-root-relative paths. For this candidate, explicitly use `Tapeout/review/fab-v8-10/info.yaml` and its matching `lvs_config.json`; the analog secondary-ESD flags are true and all readiness flags are false. These configs do not promote the candidate or establish commercial-deck compatibility. Chip-level placement is controlled by the organizer.

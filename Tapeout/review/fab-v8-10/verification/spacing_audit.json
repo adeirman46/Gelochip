@@ -1,0 +1,11 @@
+{
+  "fusetop_plates": 34,
+  "uncovered_fusetop_area_um2": 0.0,
+  "wide_electrode_spacing_violations": 0,
+  "minimum_wide_electrode_spacing_um": 0.6,
+  "measured_minimum_fusetop_spacing_um": 3.0,
+  "measured_minimum_wide_electrode_clearance_um": 0.61,
+  "gds_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+  "scope": "Published MIMTM.6 and explicit 0.6um wide-M5 check; not commercial MSLOT rule signoff.",
+  "rule_reference": "https://gf180mcu-pdk.readthedocs.io/en/latest/physical_verification/design_manual/drm_10_4_2.html"
+}

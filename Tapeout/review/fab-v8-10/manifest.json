@@ -30,6 +30,10 @@
     {
       "path": "verification/bypassed_resistor.gds",
       "sha256": "bf8a96649a7df40c153f3e205b83761cf01a78a9a50fb7c7c4899bd8558c25e3"
+    },
+    {
+      "path": "verification/spacing_audit.json",
+      "sha256": "b3056faad38bbbc246caf8f73cff1ec9fea0153529750acff9778d875ef269f7"
     }
   ],
   "electrical_validation": {

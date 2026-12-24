@@ -88,3 +88,14 @@ def test_simulation_translation_preserves_mos_multiplicity(original):
     assert 'CSTO01 VOUT VSS 1.4289858e-12' in translated
     native=simulation_source((original/'original.spice').read_text(),True)
     assert 'MA VDD1 VG1 VSS1 VB pfet_03v3 l=0.28u w=5.0u m=2' in native
+
+
+def test_close_capacitor_plates_are_rejected(tmp_path):
+    layout=kdb.Layout();layout.dbu=.001
+    top=layout.create_cell('D05_Gelochip')
+    for layer in [(75,0),(81,0)]:
+        for box in [kdb.Box(0,0,5000,5000),kdb.Box(5500,0,10500,5000)]:
+            top.shapes(layout.layer(*layer)).insert(box)
+    path=tmp_path/'too_close.gds';layout.write(str(path))
+    with pytest.raises(ValueError,match='FuseTop spacing'):
+        feedback_geometry(path)

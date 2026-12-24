@@ -38,6 +38,8 @@ def feedback_geometry(gds):
     ft=reg(layout,top,(75,0));m5=reg(layout,top,(81,0))
     uncovered=ft-m5
     assert uncovered.is_empty(),'M5 must cover every FuseTop'
+    if ft.space_check(round(.6/layout.dbu)).count():
+        raise ValueError('FuseTop spacing below MIMTM.6 minimum 0.6um')
     wide=m5.interacting(ft)
     # Compare each connected top-electrode polygon against other conductors.
     # This also covers wide electrodes joined by narrow routing branches.
