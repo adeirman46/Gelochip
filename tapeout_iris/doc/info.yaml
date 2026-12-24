@@ -1,47 +1,72 @@
+# Compatibility copy of root info.yaml. All paths are repository-root relative.
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
+# Chipathon 2026: Project configuration
+# LICENSE: Apache License Version 2.0
+# http://www.apache.org/licenses/
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
+
+# Data will be pulled from the main branch of the repository.
+# Please ensure that the main branch contains the final data
+# intended for submission.
+#
+# The LVS configuration file is located at:
+#
+#   ./lvs_config.json
+#
+# The project.lvs_config property below uses a path relative
+# to the repository root.
+
+# ======================================================
+# Project metadata
+# ======================================================
+
 project:
-  title: Recursive Intelligence for Analog Chip Generation
-  team: D05_Gelochip
-  discord: icdesignboi, adeirman, radhian, bkenneth
-  description: Gelochip is an agentic-AI platform for generating RF and analog integrated
-    circuits from plain-English specifications to verified and reproducible GF180MCU
-    layouts.
-  lvs_config: doc/lvs_config.json
-  export_control: ../doc/Export_Control_GF_Rev8.2_completed.docx
+  title: "Recursive Intelligence for Analog Chip Generation"
+  team: "D05_Gelochip"
+  discord: "icdesignboi, adeirman, radhian, bkenneth"
+  description: "Gelochip is an agentic-AI platform for generating RF and analog integrated circuits from plain-English specifications to verified and reproducible GF180MCU layouts."
+  lvs_config: "lvs_config.json"  # Existing EV2 handoff; new candidate has a separate review config
+  export_control: "doc/Export_Control_GF_Rev8.2_completed.docx"  # Completed export-control form
   gf_def_ready: true
   ws_def_ready: false
-  drc_ready: false
-  lvs_ready: false
+  drc_ready: false  # Exact EV2 file requires fresh foundry signoff
+  lvs_ready: false  # Shuttle-deck/chip-level LVS remains pending; see v8-8 validation scope.
+  
+# ======================================================
+# Externally connected I/O pads
+# ======================================================
+
 pins:
-- name: VSS
-  io_type: ground
-- name: RFP
-  io_type: analog
-  secondary_esd: false
-- name: RFN
-  io_type: analog
-  secondary_esd: false
-- name: VOUT
-  io_type: analog
-  secondary_esd: false
-- name: VCC
-  io_type: power
+  - name: VSS
+    io_type: ground
+
+  - name: RFP
+    io_type: analog
+    secondary_esd: false
+
+  - name: RFN
+    io_type: analog
+    secondary_esd: false
+
+  - name: VOUT
+    io_type: analog
+    secondary_esd: false
+
+  - name: VCC
+    io_type: power
+
+# EV2 v8-8 handoff; standalone validation and scope: Tapeout/verification/v8-8.
 tapeout:
   slot: D05
   variant: EV2
-  project_area_um:
-  - 1005
-  - 605
-  slot_origin_on_chip_um:
-  - 965
-  - 1980
-  gds_file: gds/D05_Gelochip.gds
+  project_area_um: [1005, 605]
+  slot_origin_on_chip_um: [965, 1980]  # Historical v8-8 placement; not v8-10
+  gds_file: Tapeout/gds/D05_Gelochip.gds
   top_cell: D05_Gelochip
-  source_netlist: netlist/D05_Gelochip_source.spice
+  source_netlist: Tapeout/netlist/D05_Gelochip_source.spice
   dummy_fill: false
-  gds_sha256: 4a855a171f68b890279abd9a21d3b832fcc377cb766d3ecd96e0c0a7f1407fff
-  validation_report: doc/EV2_VALIDATION.json
-verification:
-  current: Geometry, hierarchy, DEF coverage and metal connectivity pass; see EV2_VALIDATION.json.
-  pending: Fresh foundry DRC/density/antenna and netgen LVS on the exact EV2 file.
-  historical: PDF, notebook and older logs describe the prior filled EH revision.
-  review_fet_view: Pre-existing VOUT split; not selected for integration.
+  gds_sha256: c4e1c9be496a65e8d999ac516c6916c25a9c8d331eac0e1977efa37e3b224e9f
+  validation_report: Tapeout/verification/v8-8/geometry_interface.json
+
+# New physical review candidate (not selected for manufacturing):
+# Tapeout/review/fab-v8-10/info.yaml

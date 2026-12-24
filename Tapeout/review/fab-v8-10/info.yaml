@@ -1,0 +1,48 @@
+# REVIEW ONLY. Paths are repository-root relative. Root info.yaml remains the selected handoff.
+project:
+  title: Recursive Intelligence for Analog Chip Generation
+  team: D05_Gelochip
+  discord: icdesignboi, adeirman, radhian, bkenneth
+  description: Gelochip is an agentic-AI platform for generating RF and analog integrated
+    circuits from plain-English specifications to verified and reproducible GF180MCU
+    layouts.
+  lvs_config: Tapeout/review/fab-v8-10/lvs_config.json
+  export_control: doc/Export_Control_GF_Rev8.2_completed.docx
+  gf_def_ready: false
+  ws_def_ready: false
+  drc_ready: false
+  lvs_ready: false
+pins:
+- name: VSS
+  io_type: ground
+- name: RFP
+  io_type: analog
+  secondary_esd: true
+- name: RFN
+  io_type: analog
+  secondary_esd: true
+- name: VOUT
+  io_type: analog
+  secondary_esd: true
+- name: VCC
+  io_type: power
+tapeout:
+  slot: D05
+  variant: EV2
+  project_area_um:
+  - 1005
+  - 605
+  gds_file: Tapeout/review/fab-v8-10/D05_Gelochip.gds
+  top_cell: D05_Gelochip
+  source_netlist: Tapeout/review/fab-v8-10/D05_Gelochip_source.spice
+  dummy_fill: false
+  gds_sha256: aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3
+  validation_report: Tapeout/review/fab-v8-10/verification/validation.json
+verification:
+  status: physical_review_candidate_do_not_release
+  manifest: Tapeout/review/fab-v8-10/manifest.json
+  physical: 'Public-deck standalone DRC and antenna: zero violations; LVS matches.'
+  pending:
+  - Electrical startup/RF closure (diode-model convergence blocked).
+  - Integrated commercial DRC/LVS and regenerated fill.
+  placement: Local EV2 coordinates only; organizer controls chip-level placement.
