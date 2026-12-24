@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/sscs-ose/sscs-chipathon-2026",
+  "commit": "daf9b570a457db888d993fcb45cbe95e4b2ecde7",
+  "path": "resources/Integration/Chipathon2025_pads/magic/secondary_ESD.gds",
+  "sha256": "9fb75755be97cb03ef5e7d1fa1a39f293cf1c2cc11f2efc863a150126500c185",
+  "license": "Apache-2.0; LICENSE and upstream NOTICE included",
+  "reference": "Supplied 5V secondary cell and schematic, resistor dimensions from ppolyf_u_9H3LNU.mag generator properties"
+}

@@ -68,10 +68,22 @@ def capacitor_records(source):
     return result
 
 
-def check_capacitors(source, gds):
+def check_capacitors(source, gds, net_aliases=None):
     """Compare every actual FuseTop/Metal4 tile to source, without swapping pins."""
     import klayout.db as kdb
     from prepare_d05_ev2 import labelled_clusters
+    if net_aliases is None:
+        # Capacitors are declared inside RFEH_CORE. Resolve that independent
+        # schematic instance into layout-global nets, including the protected
+        # side of an inserted pad resistor. Never equate pad and core nets.
+        definition = re.search(r'^\.subckt RFEH_CORE (.+)$', source, re.M)
+        instance = re.search(r'^X0 (.+) RFEH_CORE$', source, re.M)
+        net_aliases = {}
+        if definition and instance:
+            pins, nodes = definition[1].split(), instance[1].split()
+            if len(pins) != len(nodes) or len(set(nodes)) != len(nodes):
+                raise ValueError('Ambiguous RFEH_CORE source mapping')
+            net_aliases = dict(zip(nodes, pins))
     clusters, (layout, top, l2n, layers) = labelled_clusters(gds)
     names = {}
     for name, ids in clusters.items():
@@ -88,7 +100,8 @@ def check_capacitors(source, gds):
             net = l2n.probe_net(layers[layer], point)
             if net is None or len(names.get(net.cluster_id, set())) != 1:
                 raise ValueError(f"Missing/ambiguous {layer} terminal at {point}")
-            nets.append(next(iter(names[net.cluster_id])))
+            name = next(iter(names[net.cluster_id]))
+            nets.append((net_aliases or {}).get(name, name))
         observed.append((nets[0], nets[1], round(box.height()*layout.dbu, 6), round(box.width()*layout.dbu, 6)))
     expected = [(r["top"], r["bottom"], r["length_um"], r["width_um"]) for r in capacitor_records(source)]
     if len(expected) != 34 or Counter(expected) != Counter(observed):

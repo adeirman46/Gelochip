@@ -1,0 +1,48 @@
+Warning: diode_nd2ps_06v0: IKR too small - model effect disabled!
+Warning: diode_pd2nw_06v0: IKR too small - model effect disabled!
+
+Note: No compatibility mode selected!
+
+
+Circuit: d05 schematic protection regression protected_gain_3p55
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+sp                                           0
+sn                                           0
+rfp                               -3.75673e-28
+rfn                               -3.75673e-28
+vcc                               -3.62778e-21
+xharv.rfn_core                    -1.69053e-27
+xharv.rfp_core                    -1.69053e-27
+xharv.vmid1                       -1.96466e-21
+xharv.vmid2                       -1.96466e-21
+xharv.n1                           3.56654e-21
+xharv.n2                          -1.48071e-20
+xharv.vout_core                    2.29548e-24
+vout                               2.28881e-24
+vsn#branch                        -1.50269e-29
+vsp#branch                        -1.50269e-29
+
+doAnalyses: TRAN:  Timestep too small; time = 8.52486e-07, timestep = 6.25e-22: trouble with node "d.xharv.xesd_vout.d1#internal"
+
+
+run simulation(s) aborted
+
+No. of Data Rows : 1743
+
+Total analysis time (seconds) = 0.266974
+
+Total elapsed time (seconds) = 0.468
+
+Total DRAM available = 16303.238 MB.
+DRAM currently available = 1229.980 MB.
+Maximum ngspice program size =   15.371 MB.
+Current ngspice program size =   13.887 MB.

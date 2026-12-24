@@ -1,0 +1,32 @@
+Warning: np_6p0: IKR too small - model effect disabled!
+Warning: pn_6p0: IKR too small - model effect disabled!
+
+Note: No compatibility mode selected!
+
+
+Circuit: d05 schematic protection regression protected_unmatched
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+sp                                           0
+sn                                           0
+rfp                               -3.75673e-28
+rfn                               -3.75673e-28
+vcc                               -3.62778e-21
+xharv.rfn_core                    -1.69053e-27
+xharv.rfp_core                    -1.69053e-27
+xharv.vmid1                       -1.96466e-21
+xharv.vmid2                       -1.96466e-21
+xharv.n1                           3.56654e-21
+xharv.n2                          -1.48071e-20
+xharv.vout_core                    2.29548e-24
+vout                               2.28881e-24
+vsn#branch                        -1.50269e-29
+vsp#branch                        -1.50269e-29

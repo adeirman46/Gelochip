@@ -1,0 +1,28 @@
+{
+  "integrated_gds_sha256": "991fc57f1c9c81e7076a93ccea7a417dbb57233208b80f2dd7f24613aa3aaf60",
+  "report_sha256": "a499dfbf752cbdfe8db87df7668f4ada2fe4ab23708c180ea48015dccd635919",
+  "actual_D05_transform": "m0 *1 965,955",
+  "actual_D05_bbox_um": [
+    965.0,
+    350.0,
+    1970.0,
+    955.0
+  ],
+  "D05_errors": {
+    "MT.2b": 7,
+    "IO.1a2": 6,
+    "IO.3a2": 4,
+    "MSLOT.9d_OptionB": 18
+  },
+  "D05_total": 35,
+  "other_projects_errors": {
+    "IO.1a1_xbutt_xRing": 56,
+    "IO.1a2": 60,
+    "IO.1b": 14,
+    "IO.3a1_xbutt_xRing": 56,
+    "IO.3a2": 56
+  },
+  "other_projects_total": 242,
+  "total": 277,
+  "source": "https://github.com/sscs-ose/sscs-chipathon-2026/issues/210#issuecomment-8021250629"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "blocked_convergence",
+  "model_repository": "https://github.com/google/globalfoundries-pdk-libs-gf180mcu_fd_pr",
+  "model_commit": "9f992d5a9186d1f7820c58f039c484ad35b2edea",
+  "ngspice_versions_tested": [
+    45,
+    47
+  ],
+  "source_sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e",
+  "baseline_gain_3p55_VOUT_V": 1.19776,
+  "baseline_gain_3p55_VCC_V": 0.708713,
+  "protected_gain_3p55": "TRAN timestep too small, 8.52486e-7 s, upper VOUT protection diode internal node",
+  "scope": "TT, 27C, 30MHz, 30kohm, 25ohm per RF source, ideal source gain 3.55. Baseline MOS multiplicity preserved. No primary pads, extracted parasitics or physical matching network.",
+  "caveat": "A failed numerical solve is neither a successful functional regression nor proof that the physical design fails. Release is blocked until a validated simulator/model setup converges and passes functional criteria.",
+  "maintained_model_repository": "https://github.com/efabless/globalfoundries-pdk-libs-gf180mcu_fd_pr",
+  "maintained_model_commit": "aacc04cc30ed119baaa616dff266cca7006dc3d6",
+  "maintained_model_result": "Same timestep failure at 8.52486e-7 s with native model names. Resolving the four physical diode fingers individually also aborts. No model was replaced with an ideal diode."
+}

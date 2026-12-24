@@ -1,3 +1,5 @@
+> **New fab feedback:** the v8-10 correction is a [physical review candidate](https://github.com/adeirman46/Gelochip/tree/fix/d05-fab-v8-10/Tapeout/review/fab-v8-10), not an approved release. Its DRC/antenna/LVS checks pass, but startup/RF convergence and fresh commercial chip-level checks remain open. Do not treat the historical standalone results below as clearance of the new fab report.
+
 # D05 Gelochip: EV2 v8-8 integration handoff
 
 Use **`Tapeout/gds/D05_Gelochip.gds`**, top cell **`D05_Gelochip`**.

@@ -1,0 +1,49 @@
+{
+  "status": "physical_review_candidate_do_not_release",
+  "baseline_commit": "83ba9ee",
+  "fab_comment": "https://github.com/sscs-ose/sscs-chipathon-2026/issues/210#issuecomment-8021250629",
+  "files": [
+    {
+      "path": "D05_Gelochip.gds",
+      "sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3"
+    },
+    {
+      "path": "D05_Gelochip_source.spice",
+      "sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e"
+    },
+    {
+      "path": "verification/validation.json",
+      "sha256": "3bb0806b983c4f003fd087eece136c859ca62d324ee2a49daef775503c69ed02"
+    },
+    {
+      "path": "verification/fab_marker_ownership.json",
+      "sha256": "5b168b2708beb23f92e2821936b93a6f582364f65d23dcb283367c8c0c8b0106"
+    },
+    {
+      "path": "verification/reference_native.spice",
+      "sha256": "19f7bc993d3ce5538b9dc0df67d9c9e8bd7b59e5ef40705d9a985ab8101db074"
+    },
+    {
+      "path": "verification/wrong_pad.spice",
+      "sha256": "2846302b45d1fbf94920c63e00a3138b3711094acce8f2b5fb1269546b68b8a3"
+    },
+    {
+      "path": "verification/bypassed_resistor.gds",
+      "sha256": "bf8a96649a7df40c153f3e205b83761cf01a78a9a50fb7c7c4899bd8558c25e3"
+    }
+  ],
+  "electrical_validation": {
+    "status": "blocked_convergence",
+    "gds_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+    "source_sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e",
+    "reason": "Official level-3 diode startup transient aborts in ngspice 45 and 47. No passing RF/startup or PEX claim; see verification/electrical."
+  },
+  "commercial_fab_DRC": {
+    "status": "pending",
+    "reason": "The actual commercial deck is unavailable. Public-deck DRC and custom feedback checks are not a fab rerun."
+  },
+  "chip_level_LVS_and_refill": {
+    "status": "pending",
+    "reason": "Organizer must integrate this candidate, regenerate fill and rerun exact chip-level LVS and commercial DRC."
+  }
+}

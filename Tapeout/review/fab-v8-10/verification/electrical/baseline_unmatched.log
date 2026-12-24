@@ -1,0 +1,45 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: d05 schematic protection regression baseline_unmatched
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+sp                                           0
+sn                                           0
+rfp                                3.41671e-24
+rfn                                3.41671e-24
+vcc                                6.94884e-17
+xharv.vmid1                        3.49015e-17
+xharv.vmid2                        3.49015e-17
+xharv.n1                           -1.3274e-16
+xharv.n2                          -4.86697e-18
+vout                              -4.29596e-24
+vsn#branch                         1.36668e-25
+vsp#branch                         1.36668e-25
+
+
+No. of Data Rows : 80008
+
+  Measurements for Transient Analysis
+
+vout_avg            =  2.70118e-03 from=  3.00000e-05 to=  4.00000e-05
+vcc_avg             =  2.27852e-01 from=  3.00000e-05 to=  4.00000e-05
+
+
+Total analysis time (seconds) = 34.9396
+
+Total elapsed time (seconds) = 35.213
+
+Total DRAM available = 16303.238 MB.
+DRAM currently available =  685.504 MB.
+Maximum ngspice program size =   15.387 MB.
+Current ngspice program size =   13.734 MB.

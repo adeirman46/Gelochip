@@ -1,0 +1,597 @@
+<?xml version='1.0' encoding='utf-8'?>
+<report-database>
+ <description>Historical v8-10 fab failures localized to D05; not a rerun of the corrected design.</description>
+ <original-file />
+ <generator />
+ <top-cell>D05_Gelochip</top-cell>
+ <tags>
+  <tag>
+   <name>waived</name>
+   <description />
+  </tag>
+  <tag>
+   <name>red</name>
+   <description />
+  </tag>
+  <tag>
+   <name>green</name>
+   <description />
+  </tag>
+  <tag>
+   <name>blue</name>
+   <description />
+  </tag>
+  <tag>
+   <name>yellow</name>
+   <description />
+  </tag>
+  <tag>
+   <name>important</name>
+   <description />
+  </tag>
+ </tags>
+ <categories>
+  <category>
+   <name>MT.2b</name>
+   <description>Rule File Pathname: SSCS_2026_05.v8-10.drc.rule
+Rule File Title: This program invokes GLOBALFOUNDRIES' DRC for 0.18um technology. In using this runset, you have agreed to abide by the terms specified in the DISCLAIMER section of the dm000013_Disclaimer.cal. Compiled on 20171102_145905_13_15
+Top metal space to wide top metal (length &amp; width &gt; 10um) = 0.6</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>IO.1a1_xbutt_xRing</name>
+   <description>Rule File Pathname: SSCS_2026_05.v8-10.drc.rule
+Rule File Title: This program invokes GLOBALFOUNDRIES' DRC for 0.18um technology. In using this runset, you have agreed to abide by the terms specified in the DISCLAIMER section of the dm000013_Disclaimer.cal. Compiled on 20171102_145905_13_15
+NCOMP in PSub directly connected to I/O pad must be surrounded by
+Psub tap inside the Psub without any PCOMP in NWELL in between
+(Exclude the case when each NMOS transistor have full width butting to well tap)
+Debug 1 : Since NCOMP not butted, please surround it with Psub tap</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>IO.1a2</name>
+   <description>Rule File Pathname: SSCS_2026_05.v8-10.drc.rule
+Rule File Title: This program invokes GLOBALFOUNDRIES' DRC for 0.18um technology. In using this runset, you have agreed to abide by the terms specified in the DISCLAIMER section of the dm000013_Disclaimer.cal. Compiled on 20171102_145905_13_15
+It should also be directly surrounded by an Nwell guard ring
+(Non broken NCOMP ring inside Nwelll).
+Nwell guard ring shall be connected to the most positive supply.
+Max space of Nwell guard ring to the NCOMP in Psub directly
+connected to I/O pad = 15
+Debug 1 : NCOMP inside Nwell guard ring might be broken or not present
+: Unbroken NCOMP will also ensure unbroken Nwell or there will be other violations
+Debug 2 : The violating edge is more than 15um away from the Nwell edge</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>IO.1b</name>
+   <description>Rule File Pathname: SSCS_2026_05.v8-10.drc.rule
+Rule File Title: This program invokes GLOBALFOUNDRIES' DRC for 0.18um technology. In using this runset, you have agreed to abide by the terms specified in the DISCLAIMER section of the dm000013_Disclaimer.cal. Compiled on 20171102_145905_13_15
+Within 15um from the edge of the NCOMP connected to I/O pad (marked by Latchup_MK):
+Max Nwell tap distance to PCOMP inside Nwell
+(irrespective of its direct connection to Pad) = 2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>IO.3a1_xbutt_xRing</name>
+   <description>Rule File Pathname: SSCS_2026_05.v8-10.drc.rule
+Rule File Title: This program invokes GLOBALFOUNDRIES' DRC for 0.18um technology. In using this runset, you have agreed to abide by the terms specified in the DISCLAIMER section of the dm000013_Disclaimer.cal. Compiled on 20171102_145905_13_15
+PCOMP in Nwell directly connected to I/O pad must be surrounded by Nwell tap inside the Nwell
+(Exclude the case when each PMOS transistor have full width butting to well tap).
+Debug 1 : Since PCOMP not butted, please surround it with Nwell tap</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>IO.3a2</name>
+   <description>Rule File Pathname: SSCS_2026_05.v8-10.drc.rule
+Rule File Title: This program invokes GLOBALFOUNDRIES' DRC for 0.18um technology. In using this runset, you have agreed to abide by the terms specified in the DISCLAIMER section of the dm000013_Disclaimer.cal. Compiled on 20171102_145905_13_15
+It should also be directly surrounded by PCOMP guard ring outside NWELL.
+PCOMP guardring shall be connected to the lowest potential.
+Max space of guard ring PCOMP to the PCOMP in NWELL directly connected to the I/O pad = 15
+Debug 1 : PCOMP guard ring might be broken or not present
+Debug 2 : PCOMP guard ring might be more than 15um away</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT.9d_OptionB</name>
+   <description>Rule File Pathname: SSCS_2026_05.v8-10.drc.rule
+Rule File Title: This program invokes GLOBALFOUNDRIES' DRC for 0.18um technology. In using this runset, you have agreed to abide by the terms specified in the DISCLAIMER section of the dm000013_Disclaimer.cal. Compiled on 20171102_145905_13_15
+Metal5 area (for MIM top plate connection) directly enclosed by FuseTopOptionB
+Minimum distance to FuseTopOptionB = 5</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DENSITY_PRINT_FILES</name>
+   <description>p2_den.txt
+m1_den.txt
+m2_den.txt
+m3_den.txt
+m4_den.txt
+m5_den.txt
+COMP_den.txt</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>NET_AREA_RATIO_PRINT_FILES</name>
+   <description>ANTP2.txt
+ANTCO.txt
+PANTM1.txt
+PANT16.i_M1.txt
+PANT16.ii_M1.txt
+ANTV1.txt
+ANT16.i_V1.txt
+ANT16.ii_V1.txt
+PANTM2.txt
+PANT16.i_M2.txt
+PANT16.ii_M2.txt
+ANTV2.txt
+ANT16.i_V2.txt
+ANT16.ii_V2.txt
+ANT15V2.txt
+ANT16.iii_15V2.txt
+PANTM3.txt
+PANT16.i_M3.txt
+PANT16.ii_M3.txt
+PANT14M3.txt
+PANT16.iii_14M3.txt
+ANTV3.txt
+ANT16.i_V3.txt
+ANT16.ii_V3.txt
+ANT15V3.txt
+ANT16.iii_15V3.txt
+PANTM4.txt
+PANT16.i_M4.txt
+PANT16.ii_M4.txt
+PANT14M4.txt
+PANT16.iii_14M4.txt
+ANTV4.txt
+ANT16.i_V4.txt
+ANT16.ii_V4.txt
+ANT15V4.txt
+ANT16.iii_15V4.txt
+PANTM5.txt
+PANT16.i_M5.txt
+PANT16.ii_M5.txt
+PANT14M5.txt
+PANT16.iii_14M5.txt</description>
+   <categories>
+   </categories>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>D05_Gelochip</name>
+   <variant />
+   <layout-name />
+   <references>
+   </references>
+  </cell>
+ </cells>
+ <items><item>
+   <tags />
+   <category>'MT.2b'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.54,437.533;37.54,463.947;38.135,463.87;38.135,437.61)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MT.2b'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.54,407.803;37.54,434.217;38.135,434.14;38.135,407.88)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MT.2b'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.54,378.073;37.54,404.487;38.135,404.41;38.135,378.15)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MT.2b'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.54,348.343;37.54,374.757;38.135,374.68;38.135,348.42)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MT.2b'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.54,318.613;37.54,345.027;38.135,344.95;38.135,318.69)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MT.2b'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.54,288.883;37.54,315.297;38.135,315.22;38.135,288.96)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MT.2b'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.54,259.153;37.54,285.567;38.135,285.49;38.135,259.23)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.1a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (423.465,452.585;423.465,454.375;426.475,454.375;426.475,452.585;426.47,452.585;426.47,454.37;423.47,454.37;423.47,452.59;426.47,452.59;426.47,452.585)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.1a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (423.465,450.055;423.465,451.845;426.475,451.845;426.475,450.055;426.47,450.055;426.47,451.84;423.47,451.84;423.47,450.06;426.47,450.06;426.47,450.055)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.1a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (423.465,447.525;423.465,449.315;426.475,449.315;426.475,447.525;426.47,447.525;426.47,449.31;423.47,449.31;423.47,447.53;426.47,447.53;426.47,447.525)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.1a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (423.465,444.995;423.465,446.785;426.475,446.785;426.475,444.995;426.47,444.995;426.47,446.78;423.47,446.78;423.47,445;426.47,445;426.47,444.995)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.1a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (435.665,300.42;435.665,311.63;436.675,311.63;436.675,300.42;436.67,300.42;436.67,311.625;435.67,311.625;435.67,300.425;436.67,300.425;436.67,300.42)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.1a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (436.665,344.905;436.665,347.835;440.675,347.835;440.675,344.905;440.67,344.905;440.67,347.83;436.67,347.83;436.67,344.91;440.67,344.91;440.67,344.905)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.3a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (442.815,452.585;442.815,454.375;447.825,454.375;447.825,452.585;447.82,452.585;447.82,454.37;442.82,454.37;442.82,452.59;447.82,452.59;447.82,452.585)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.3a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (442.815,450.055;442.815,451.845;447.825,451.845;447.825,450.055;447.82,450.055;447.82,451.84;442.82,451.84;442.82,450.06;447.82,450.06;447.82,450.055)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.3a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (442.815,447.525;442.815,449.315;447.825,449.315;447.825,447.525;447.82,447.525;447.82,449.31;442.82,449.31;442.82,447.53;447.82,447.53;447.82,447.525)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'IO.3a2'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (442.815,444.995;442.815,446.785;447.825,446.785;447.825,444.995;447.82,444.995;447.82,446.78;442.82,446.78;442.82,445;447.82,445;447.82,444.995)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.835,437.375;37.835,464.105;50.2,464.105;50.2,463.87;38.135,463.87;38.135,437.61;50.2,437.61;50.2,437.375)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (52.2,437.375;52.2,437.61;64.33,437.61;64.33,463.87;52.2,463.87;52.2,464.105;64.565,464.105;64.565,437.375)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.835,210.1;37.835,234.6;49.085,234.6;49.085,234.28;38.155,234.28;38.155,210.42;49.085,210.42;49.085,210.1)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.835,175.2;37.835,185.7;49.085,185.7;49.085,185.38;38.155,185.38;38.155,175.2)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.835,161.2;37.835,175.2;38.155,175.2;38.155,161.52;49.085,161.52;49.085,161.2)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.835,119.48;37.835,136.8;45.495,136.8;45.495,136.47;38.165,136.47;38.165,119.81;45.495,119.81;45.495,119.48)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (37.835,77.76;37.835,95.08;45.495,95.08;45.495,94.75;38.165,94.75;38.165,78.09;45.495,78.09;45.495,77.76)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (47.495,119.48;47.495,119.81;54.825,119.81;54.825,136.47;47.495,136.47;47.495,136.8;55.155,136.8;55.155,119.48)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (47.495,77.76;47.495,78.09;54.825,78.09;54.825,94.75;47.495,94.75;47.495,95.08;55.155,95.08;55.155,77.76)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (51.085,210.1;51.085,210.42;62.015,210.42;62.015,234.28;51.085,234.28;51.085,234.6;62.335,234.6;62.335,210.1)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (51.085,161.2;51.085,161.52;62.015,161.52;62.015,175.2;62.335,175.2;62.335,161.2)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (62.015,175.2;62.015,185.38;51.085,185.38;51.085,185.7;62.335,185.7;62.335,175.2)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (65.795,210.1;65.795,234.6;77.045,234.6;77.045,234.28;66.115,234.28;66.115,210.42;77.045,210.42;77.045,210.1)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (65.795,175.2;65.795,185.7;77.045,185.7;77.045,185.38;66.115,185.38;66.115,175.2)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (65.795,161.2;65.795,175.2;66.115,175.2;66.115,161.52;77.045,161.52;77.045,161.2)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (79.045,210.1;79.045,210.42;89.975,210.42;89.975,234.28;79.045,234.28;79.045,234.6;90.295,234.6;90.295,210.1)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (79.045,161.2;79.045,161.52;89.975,161.52;89.975,175.2;90.295,175.2;90.295,161.2)</value>
+   </values>
+  </item>
+  <item>
+   <tags />
+   <category>'MSLOT.9d_OptionB'</category>
+   <cell>D05_Gelochip</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment />
+   <image />
+   <values>
+    <value>polygon: (89.975,175.2;89.975,185.38;79.045,185.38;79.045,185.7;90.295,185.7;90.295,175.2)</value>
+   </values>
+  </item>
+ </items></report-database>

@@ -1,0 +1,89 @@
+{
+  "gds_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+  "source_sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e",
+  "cells": 175,
+  "interface": "EV2, 1005x605um, 1nm DBU, exact five ports and 36 DEF rectangles",
+  "original_FEOL_preserved": true,
+  "all_fusetop_and_capacitor_markers_unchanged": true,
+  "pad_and_protected_metal_nets_separate": true,
+  "dimensional_parameters_checked": 132,
+  "ordered_capacitors": {
+    "tiles": 34,
+    "ordered_top_bottom_match": true,
+    "banks": [
+      {
+        "top": "N1",
+        "bottom": "RFN",
+        "length_um": 24.5,
+        "width_um": 24.5,
+        "tiles": 2
+      },
+      {
+        "top": "N2",
+        "bottom": "RFP",
+        "length_um": 24.5,
+        "width_um": 24.5,
+        "tiles": 2
+      },
+      {
+        "top": "VMID1",
+        "bottom": "RFP",
+        "length_um": 17.32,
+        "width_um": 17.32,
+        "tiles": 1
+      },
+      {
+        "top": "VMID2",
+        "bottom": "RFN",
+        "length_um": 17.32,
+        "width_um": 17.32,
+        "tiles": 1
+      },
+      {
+        "top": "VOUT",
+        "bottom": "VSS",
+        "length_um": 26.73,
+        "width_um": 26.73,
+        "tiles": 28
+      }
+    ]
+  },
+  "feedback_geometry": {
+    "fusetop_plates": 34,
+    "uncovered_fusetop_area_um2": 0.0,
+    "wide_electrode_spacing_violations": 0,
+    "minimum_wide_electrode_spacing_um": 0.6
+  },
+  "negative_geometry_bypass_rejected": true,
+  "checks": {
+    "drc": {
+      "exit_code": 0,
+      "input_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+      "violations": 0,
+      "categories": {}
+    },
+    "antenna": {
+      "exit_code": 0,
+      "input_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+      "violations": 0,
+      "categories": {}
+    },
+    "lvs": {
+      "exit_code": 0,
+      "input_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+      "match": true
+    },
+    "wrong_pad_lvs": {
+      "exit_code": 0,
+      "input_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+      "match": false
+    },
+    "bypass_lvs": {
+      "exit_code": 0,
+      "input_sha256": "bf8a96649a7df40c153f3e205b83761cf01a78a9a50fb7c7c4899bd8558c25e3",
+      "match": false
+    }
+  },
+  "deck_commit": "05e7b6adf19edf942969c1c9625f02fd87874f06",
+  "scope": "Standalone public DRC/antenna/LVS and explicit feedback contracts. Commercial fab deck, integrated fill and RF/performance closure remain separate requirements."
+}

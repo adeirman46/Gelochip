@@ -8,3 +8,12 @@ Tapeout/verification/v8-8/*.log whitespace=cr-at-eol,-blank-at-eol
 # Generated report databases are downloadable evidence, not reviewable patches.
 Tapeout/verification/v8-8/*.lvsdb binary
 Tapeout/verification/v8-8/*.lyrdb binary
+
+# Freeze exact bytes of the fab-review source and evidence across platforms.
+Tapeout/review/fab-v8-10/** -text whitespace=cr-at-eol
+Tapeout/review/fab-v8-10/**/*.spice whitespace=cr-at-eol,-blank-at-eol
+Tapeout/review/fab-v8-10/*.spice whitespace=cr-at-eol,-blank-at-eol
+Tapeout/review/fab-v8-10/**/*.lvsdb binary
+Tapeout/review/fab-v8-10/**/*.lyrdb binary
+# Preserve unmodified upstream vendor material, including original whitespace.
+Tapeout/vendor/secondary_esd/** -text whitespace=cr-at-eol,-blank-at-eol

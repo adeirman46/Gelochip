@@ -37,9 +37,9 @@ VIA_PITCH    = 0.80     # 0.26 + 0.54 gap  (MIMTM.9 wants >= 0.5 on the top plat
 FT_VIA_INSET = 0.40     # MIMTM.4
 M4_ENC_FT    = 0.80     # MIMTM.3 (>= 0.6)
 M4_ENC_VIA   = 0.50     # MIMTM.2 (>= 0.4)
-FT_TO_BVIA   = 0.50     # MIMTM.5 (>= 0.4)
+FT_TO_BVIA   = 0.62     # MIMTM.5 (>= 0.4)
 M5_ENC_VIA   = 0.20     # V4.4a (>= 0.01); 0.2 for comfort
-M5_SPACE     = 0.40     # M5.2a is 0.28; 0.4 for comfort
+M5_SPACE     = 0.60     # Fab MT.2b: 0.6 um adjacent to wide 11K top metal
 CAPMK_ENC    = 0.20     # MIMTM.7 (>= 0)
 PLATE_SPACE  = 1.40     # MIMTM.1 (>= 1.2) between neighbouring bottom plates
 
@@ -73,7 +73,7 @@ def mimcap_b(pdk, size=(28.0, 28.0), ff_per_um2=1.0, name=None):
     # ---- bottom plate: Metal4, enclosing FuseTop, extended south for the
     #      bottom contact (MIMTM.5 gap + via + MIMTM.2 enclosure)
     bvia_cy = -hh - FT_TO_BVIA - VIA / 2.0
-    m4_bot  = bvia_cy - VIA / 2.0 - M4_ENC_VIA
+    m4_bot  = bvia_cy - VIA / 2.0 - 0.40  # Keep 0.4 um bottom enclosure
     _rect(c, -hw - M4_ENC_FT, m4_bot, hw + M4_ENC_FT, hh + M4_ENC_FT, m4)
 
     # ---- via4 "sea" on the top plate (MIMTM.4 inset, MIMTM.9 spacing) ----
@@ -88,8 +88,8 @@ def mimcap_b(pdk, size=(28.0, 28.0), ff_per_um2=1.0, name=None):
             x, y = x0 + i * VIA_PITCH, y0 + j * VIA_PITCH
             _rect(c, x - VIA/2, y - VIA/2, x + VIA/2, y + VIA/2, v4)
     # met5 top terminal covering the sea of vias
-    t_half_x = abs(x0) + VIA/2 + M5_ENC_VIA
-    t_half_y = abs(y0) + VIA/2 + M5_ENC_VIA
+    t_half_x = hw  # Fab MSLOT.9d: fully cover the FuseTop
+    t_half_y = hh
     _rect(c, -t_half_x, -t_half_y, t_half_x, t_half_y, m5)
     c.add_port(name="TOP_N", center=(0.0, t_half_y), width=min(W, 2.0),
                orientation=90, layer=m5)
@@ -102,8 +102,8 @@ def mimcap_b(pdk, size=(28.0, 28.0), ff_per_um2=1.0, name=None):
         x = bx0 + i * VIA_PITCH
         _rect(c, x - VIA/2, bvia_cy - VIA/2, x + VIA/2, bvia_cy + VIA/2, v4)
     b_half_x = abs(bx0) + VIA/2 + M5_ENC_VIA
-    b_lo = bvia_cy - VIA/2 - M5_ENC_VIA
-    b_hi = bvia_cy + VIA/2 + M5_ENC_VIA
+    b_lo = bvia_cy - VIA/2 - 0.19
+    b_hi = bvia_cy + VIA/2 + 0.01
     if b_hi > -t_half_y - M5_SPACE:                     # keep M5 terminals apart
         raise ValueError("met5 terminals too close; increase FT_TO_BVIA")
     _rect(c, -b_half_x, b_lo, b_half_x, b_hi, m5)
@@ -164,10 +164,10 @@ def mimcap_b_array(pdk, rows=1, columns=1, size=(28.0, 28.0), ff_per_um2=1.0,
         _rect(c, top_bus_x - bus_w/2, yc - bus_w/2, right_plate, yc + bus_w/2, m5)
         # BOT link: along the bottom-contact line, out to the right bus
         by = yc + bvia_cy
-        _rect(c, left_plate, by - VIA/2 - M5_ENC_VIA,
-              bot_bus_x + bus_w/2, by + VIA/2 + M5_ENC_VIA, m5)
+        _rect(c, left_plate, by - VIA/2 - 0.19,
+              bot_bus_x + bus_w/2, by + VIA/2 + 0.01, m5)
 
-    ylo = y0 + bvia_cy - VIA/2 - M5_ENC_VIA
+    ylo = y0 + bvia_cy - VIA/2 - 0.19
     yhi = y0 + (rows - 1) * py + hh + M4_ENC_FT
     _rect(c, top_bus_x - bus_w/2, ylo, top_bus_x + bus_w/2, yhi, m5)
     _rect(c, bot_bus_x - bus_w/2, ylo, bot_bus_x + bus_w/2, yhi, m5)
