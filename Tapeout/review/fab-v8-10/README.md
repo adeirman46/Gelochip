@@ -16,6 +16,12 @@ The supplied report contains 277 markers across two projects. Mapping through th
 
 The other 242 markers belong outside D05. The full historical report and a D05-local report are archived under `verification/`; neither is represented as a rerun of this candidate.
 
+## Historical marker overlay
+
+All 18 D05 MSLOT.9d_OptionB polygons lie entirely on exposed FuseTop in the integrated v8-10 GDS. Their combined area is 186.5674 square micrometers. The candidate retains the same FuseTop geometry and covers all 18 polygons with M5. This supports the coverage explanation. Only a commercial rerun can confirm clearance.
+
+Reproduce [the overlay](verification/mslot_overlay.json) from the repository root with `python scripts/audit_d05_mslot.py path/to/SSCS_2026_05.v8-10.gds`. The script verifies the historical chip hash and compares the D05 cell in local coordinates with the localized report and the proposed layout.
+
 ## Explicit spacing audit
 
 `verification/spacing_audit.json` binds the measurements to the candidate GDS hash: minimum FuseTop-to-FuseTop spacing is **3.0 um** (published MIMTM.6 minimum **0.6 um**); minimum clearance from a connected MIM top-electrode M5 polygon to other M5 conductors is **0.61 um** (explicit check **0.6 um**). No FuseTop is uncovered by M5. The validator now rejects sub-0.6-um FuseTop gaps, with a deliberately failing close-plate regression test. These checks do not establish the commercial MSLOT.9d_OptionB rule interpretation or signoff. The GDS is unchanged.

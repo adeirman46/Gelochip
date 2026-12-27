@@ -34,6 +34,22 @@
     {
       "path": "verification/spacing_audit.json",
       "sha256": "b3056faad38bbbc246caf8f73cff1ec9fea0153529750acff9778d875ef269f7"
+    },
+    {
+      "path": "verification/mslot_overlay.json",
+      "sha256": "d454286009e7b003c8b5b87daae9d3107466053d3c75affe7d3d738684cd67f0"
+    },
+    {
+      "path": "verification/original_fab_D05_local.lyrdb",
+      "sha256": "5d6ea1ba913b57d589a69aaf19f3e89294479aade20be5b3a89cc361cc1fb032"
+    },
+    {
+      "path": "info.yaml",
+      "sha256": "d9a85f8fd75953dd1f02ab817dd73d432a8e70d655ec009f6f66e26330811e89"
+    },
+    {
+      "path": "lvs_config.json",
+      "sha256": "f74d5d9f95b6a6004ffca2e73d613e7fa3da3cf9f391b2c510e5e21e28687ff2"
     }
   ],
   "electrical_validation": {

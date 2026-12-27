@@ -1,0 +1,12 @@
+{
+  "integrated_sha256": "991fc57f1c9c81e7076a93ccea7a417dbb57233208b80f2dd7f24613aa3aaf60",
+  "candidate_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+  "local_report_sha256": "5d6ea1ba913b57d589a69aaf19f3e89294479aade20be5b3a89cc361cc1fb032",
+  "rule": "MSLOT.9d_OptionB",
+  "markers": 18,
+  "historical_markers_entirely_on_exposed_fusetop": 18,
+  "markers_fully_covered_by_candidate_m5": 18,
+  "marker_union_area_um2": 186.5674,
+  "candidate_exposed_fusetop_um2": 0.0,
+  "scope": "Historical geometry overlay only. Commercial rerun pending."
+}
