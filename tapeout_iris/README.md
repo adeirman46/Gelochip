@@ -1,6 +1,10 @@
-> **New fab feedback:** the v8-10 correction is a [physical review candidate](https://github.com/adeirman46/Gelochip/tree/main/Tapeout/review/fab-v8-10), not an approved release. Its DRC/antenna/LVS checks pass, but startup/RF convergence and fresh commercial chip-level checks remain open. Do not treat the historical standalone results below as clearance of the new fab report.
+# D05 EV2 integration verification
 
-# D05 Gelochip: EV2 v8-8 integration handoff
+Root `info.yaml` and `lvs_config.json` select the [corrected GDS and source](https://github.com/adeirman46/Gelochip/tree/main/Tapeout/review/fab-v8-10). Use those files together for integrated verification. Commercial signoff and full electrical validation remain pending.
+
+## Historical v8-8 package
+
+The instructions below describe the superseded baseline only.
 
 Use **`Tapeout/gds/D05_Gelochip.gds`**, top cell **`D05_Gelochip`**.
 The identical mirror is `tapeout_iris/gds/D05_Gelochip.gds`.
@@ -10,7 +14,7 @@ The identical mirror is `tapeout_iris/gds/D05_Gelochip.gds`.
 - **No dummy metal or poly fill**. Integration handles fill, per Mitch's request.
 - Hierarchy: 163 cells. Every circuit layer and label is preserved from the old EH no-fill view under the rigid transform `(x,y) -> (y+10,605-x)` um.
 - DBU: **0.001 um**, written with KLayout Save As rescaling; physical dimensions are unchanged from the 0.005 um input.
-- Source: `Tapeout/netlist/D05_Gelochip_source.spice`; top cell `D05_Gelochip`, matching the GDS and root LVS config.
+- Source: `Tapeout/netlist/D05_Gelochip_source.spice`; top cell `D05_Gelochip`, matching the historical GDS.
 - Top-level ports: **RFN RFP VCC VOUT VSS**, in the exact order of `D05_EV2_stub.spice` in the organizer's `D05.def.v8-8.tgz`.
 - All 34 capacitor tiles use **mim_2p0fF**, retaining their original dimensions and connectivity.
 - Shuttle source terminal order is **TOP first, BOTTOM second**. RFP/RFN connect to the Metal4 bottom plates. The storage capacitors are `VOUT VSS` (top, bottom).

@@ -45,18 +45,54 @@
     },
     {
       "path": "info.yaml",
-      "sha256": "d9a85f8fd75953dd1f02ab817dd73d432a8e70d655ec009f6f66e26330811e89"
+      "sha256": "7367a290de41430cc613ae5a93061da31e2684ba5370ce0e893b248db438028c"
     },
     {
       "path": "lvs_config.json",
       "sha256": "f74d5d9f95b6a6004ffca2e73d613e7fa3da3cf9f391b2c510e5e21e28687ff2"
+    },
+    {
+      "path": "verification/electrical/startup.json",
+      "sha256": "4c7de8993928e7613e496826802d9694dbbdcde44161274d67abc52fd95a7487"
+    },
+    {
+      "path": "verification/electrical/rf30_gain1_step0.5.log",
+      "sha256": "7a114231a6e19206cc7fad5b309eb8908efff429cd316afceb2cfdfe9c4c0ab5"
+    },
+    {
+      "path": "verification/electrical/rf30_gain3.55_step0.25.log",
+      "sha256": "3495587b2b8886531626f6e97984e51ef4dbaad9d5d4b60d63cb97616b74f715"
+    },
+    {
+      "path": "verification/electrical/rf30_gain3.55_step0.5.log",
+      "sha256": "2c1bfc2689b7c77456846bb192b07a1cdc0a8f496664f1015e74d0ebacd5c70a"
+    },
+    {
+      "path": "verification/electrical/rf30_gain3.55_step0.5_native.log",
+      "sha256": "6fa40c050590b957bb5fb158e0a41cb30e5061bcc9e52c61423bbd8aadef6f2f"
+    },
+    {
+      "path": "verification/electrical/rf45_gain1_step0.5.log",
+      "sha256": "48072bc37c1344cf9bb246b594090e16cf0f867034869cc12956bcc044b7b798"
+    },
+    {
+      "path": "verification/electrical/rf45_gain3.55_step0.5.log",
+      "sha256": "0e06208451c0d85c49c9c5be911ade929a286dbece431596dfc17be79609b7a9"
+    },
+    {
+      "path": "verification/electrical/rf60_gain1_step0.5.log",
+      "sha256": "655dfcff6712d6ac3471560b0993cbc06ba261a3e77562903ab1591874b25ae7"
+    },
+    {
+      "path": "verification/electrical/rf60_gain3.55_step0.5.log",
+      "sha256": "7c607c68e0b6a462608cf248d93d0155fe79ea65a676d5e4bff0443862a6d6b5"
     }
   ],
   "electrical_validation": {
-    "status": "blocked_convergence",
+    "status": "schematic_sweep_complete_full_validation_pending",
     "gds_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
     "source_sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e",
-    "reason": "Official level-3 diode startup transient aborts in ngspice 45 and 47. No passing RF/startup or PEX claim; see verification/electrical."
+    "reason": "Split-charge TT startup sweep completed. Primary pads, PEX, RF matching and clamp loading still require validation."
   },
   "commercial_fab_DRC": {
     "status": "pending",

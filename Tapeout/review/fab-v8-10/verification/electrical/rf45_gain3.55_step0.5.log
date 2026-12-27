@@ -1,0 +1,50 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: d05 rf45_gain3.55_step0.5
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Warning: diode_nd2ps_06v0: IKR too small - model effect disabled!
+Warning: diode_pd2nw_06v0: IKR too small - model effect disabled!
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+sp                                           0
+sn                                           0
+rfp                                7.16528e-28
+rfn                                7.16528e-28
+vcc                                  5.821e-21
+xharv.rfn_core                     3.22437e-27
+xharv.rfp_core                     3.22437e-27
+xharv.vmid1                        1.71283e-21
+xharv.vmid2                        1.71283e-21
+xharv.n1                          -2.88308e-20
+xharv.n2                          -6.69298e-21
+xharv.vout_core                    1.97056e-24
+xharv.xesd_rfp.j1                  3.23022e-27
+xharv.xesd_rfp.j2                 -5.22839e-33
+xharv.xesd_rfn.j1                  3.23022e-27
+xharv.xesd_rfn.j2                 -5.22839e-33
+xharv.xesd_vout.j1                 1.97057e-24
+xharv.xesd_vout.j2                -1.64246e-34
+vout                               1.96483e-24
+vsn#branch                         2.86611e-29
+vsp#branch                         2.86611e-29
+
+
+No. of Data Rows : 80043
+
+  Measurements for Transient Analysis
+
+vout_avg            =  1.13799e+00 from=  3.00000e-05 to=  4.00000e-05
+vcc_avg             =  7.57072e-01 from=  3.00000e-05 to=  4.00000e-05
+early_out           =  8.73882e-01 from=  6.00000e-07 to=  8.00006e-07
+early_vcc           =  7.36032e-01 from=  6.00000e-07 to=  8.00006e-07
+
+ngspice-47 done

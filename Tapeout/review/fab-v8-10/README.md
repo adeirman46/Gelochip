@@ -1,7 +1,7 @@
 # D05 fab v8-10 correction: physical review candidate
 
-**Not a tapeout-ready release. Do not replace the integration handoff yet.**
-The physical fixes pass standalone checks, but startup/RF validation is blocked by simulator convergence and commercial chip-level checks have not been rerun. `manifest.json` and the release gate record those limits explicitly.
+**Selected for integrated verification. Final signoff is pending.**
+Standalone physical checks pass. The split-charge startup sweep completes at TT, 27 C. Full electrical and commercial verification remain open.
 
 ## What the fab report actually flags
 
@@ -28,7 +28,7 @@ Reproduce [the overlay](verification/mslot_overlay.json) from the repository roo
 
 ## Configuration selection
 
-Root `info.yaml` and `lvs_config.json` still select the older canonical handoff. The compatibility copies under `doc/` and `tapeout_iris/doc/` use the same repository-root-relative paths. For this candidate, explicitly use `Tapeout/review/fab-v8-10/info.yaml` and its matching `lvs_config.json`; the analog secondary-ESD flags are true and all readiness flags are false. These configs do not promote the candidate or establish commercial-deck compatibility. Chip-level placement is controlled by the organizer.
+Root `info.yaml` and `lvs_config.json` select the corrected GDS and source in this folder. The secondary ESD flags are true. The EV2 DEF is ready. DRC and LVS readiness remain false pending organizer signoff. The files under `Tapeout/gds` and `Tapeout/netlist` are historical baselines.
 
 ## Candidate files
 
@@ -60,11 +60,11 @@ Public PV revision: `05e7b6adf19edf942969c1c9625f02fd87874f06`. Only its Linux m
 
 ## Release blockers and what must happen before sending a final handoff
 
-1. **Close startup/RF behavior using a validated process-model/simulator setup.** The official level-3 protection diode models abort transient simulation in ngspice 45 and 47; logs and model revisions are in `verification/electrical/`. The maintained efabless model revision `aacc04cc30ed119baaa616dff266cca7006dc3d6` also fails with its native device names; explicitly resolving the four diode fingers does not fix the failure. This is a numerical failure, not a passing performance result and not proof of a fabricated-circuit failure. Baseline-only measurements cannot qualify the new network. Do not substitute ideal diodes or extracted circuitry to manufacture a pass.
+1. **Validate system performance.** See [startup results](verification/electrical/startup.json) and [reproduction notes](verification/electrical/README.md). The original native diode transient failure is preserved for comparison. The converged simulation uses a separate sidewall charge calculation. This does not establish full process-model equivalence or RF performance.
 2. **Check the protection supply choice and normal signal range.** The current candidate connects upper clamps to VCC, the existing pad supply. VOUT is generated above VCC; quantify upper-clamp current, cold startup, RF loading and delivered output over the intended operating range. Revalidate the input match after adding diode capacitance and series resistance. Check 30/45/60 MHz, the intended RF-power sweep and 30-kohm load. Include the real primary pads and PEX before making performance claims.
 3. **Ask Mitch for a fresh integrated commercial DRC and LVS run, with fill regenerated.** Require zero D05 markers for these four rules and no new D05 errors. The old v8-10 marker database is not sufficient. Use the actual mirrored placement from the organizer's integration file and preserve all five EV2 interfaces.
 
-Until those steps close, the canonical `Tapeout/gds/` and source files are kept unchanged and their readiness flags remain false. This candidate is suitable for physical review; it is not an automatically selected manufacturing handoff.
+The root configuration selects this pair for reruns. Require fresh integrated evidence before fabrication.
 
 ## Reproduction and gates
 

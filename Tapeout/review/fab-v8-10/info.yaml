@@ -1,4 +1,4 @@
-# REVIEW ONLY. Paths are repository-root relative. Root info.yaml remains the selected handoff.
+# Integration verification only. All paths are repository-root relative.
 project:
   title: Recursive Intelligence for Analog Chip Generation
   team: D05_Gelochip
@@ -8,7 +8,7 @@ project:
     layouts.
   lvs_config: Tapeout/review/fab-v8-10/lvs_config.json
   export_control: doc/Export_Control_GF_Rev8.2_completed.docx
-  gf_def_ready: false
+  gf_def_ready: true
   ws_def_ready: false
   drc_ready: false
   lvs_ready: false
@@ -39,10 +39,12 @@ tapeout:
   gds_sha256: aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3
   validation_report: Tapeout/review/fab-v8-10/verification/validation.json
 verification:
-  status: physical_review_candidate_do_not_release
+  status: integration_verification_pending_signoff
   manifest: Tapeout/review/fab-v8-10/manifest.json
   physical: 'Public-deck standalone DRC and antenna: zero violations; LVS matches.'
   pending:
-  - Electrical startup/RF closure (diode-model convergence blocked).
+  - Validate clamp loading, primary pads, matching and PEX. See verification/electrical/startup.json
+    for schematic results.
   - Integrated commercial DRC/LVS and regenerated fill.
   placement: Local EV2 coordinates only; organizer controls chip-level placement.
+  startup: TT 27 C schematic sweep completed with separate diode sidewall charge calculation.

@@ -99,3 +99,32 @@ def test_close_capacitor_plates_are_rejected(tmp_path):
     path=tmp_path/'too_close.gds';layout.write(str(path))
     with pytest.raises(ValueError,match='FuseTop spacing'):
         feedback_geometry(path)
+
+
+def test_selected_integration_inputs_match_verified_pair():
+    import hashlib
+    import json
+    import yaml
+
+    folder = ROOT / 'Tapeout/review/fab-v8-10'
+    info = yaml.safe_load((ROOT / 'info.yaml').read_text())
+    config = json.loads((ROOT / info['project']['lvs_config']).read_text())
+    validation = json.loads((folder / 'verification/validation.json').read_text())
+    startup = json.loads((folder / 'verification/electrical/startup.json').read_text())
+    assert config['TOP_SOURCE'] == config['TOP_LAYOUT'] == info['tapeout']['top_cell'] == 'D05_Gelochip'
+    assert config['LVS_SPICE_FILES'] == ['$UPRJ_ROOT/' + info['tapeout']['source_netlist']]
+    assert config['LAYOUT_FILE'] == '$UPRJ_ROOT/' + info['tapeout']['gds_file']
+    gds = ROOT / info['tapeout']['gds_file']
+    source = ROOT / info['tapeout']['source_netlist']
+    assert hashlib.sha256(gds.read_bytes()).hexdigest() == validation['gds_sha256'] == info['tapeout']['gds_sha256']
+    assert hashlib.sha256(source.read_bytes()).hexdigest() == validation['source_sha256'] == startup['source_sha256']
+    assert {p['name'] for p in info['pins'] if p.get('secondary_esd')} == {'RFP','RFN','VOUT'}
+    for freq in (30,45,60):
+        for gain in (1,3.55):
+            name = f'rf{freq}_gain{gain}_step0.5'
+            log = (folder / 'verification/electrical' / (name+'.log')).read_text()
+            assert 'aborted' not in log and 'Timestep too small' not in log
+            for key in ('vout_avg','vcc_avg'):
+                line = next(line for line in log.splitlines() if line.startswith(key))
+                assert float(line.split()[-1]) == 40e-6
+                assert float(line.split()[2]) == startup['results'][name][key]

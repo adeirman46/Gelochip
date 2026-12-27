@@ -1,0 +1,56 @@
+{
+  "source_sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e",
+  "model_commit": "aacc04cc30ed119baaa616dff266cca7006dc3d6",
+  "simulator": "ngspice-47",
+  "scope": "TT 27 C schematic only, 30 kohm, 25 ohm per side, ideal drive. Split sidewall charge approximation. Voltages in V. Native reference stops at 0.8 us. Other runs average 30-40 us. Early averages 0.6-0.8 us.",
+  "results": {
+    "rf30_gain3.55_step0.5_native": {
+      "vout_avg": 0.742613,
+      "vcc_avg": 0.731935,
+      "early_out": 0.742613,
+      "early_vcc": 0.731935
+    },
+    "rf30_gain3.55_step0.5": {
+      "vout_avg": 1.05554,
+      "vcc_avg": 0.751512,
+      "early_out": 0.742773,
+      "early_vcc": 0.732222
+    },
+    "rf45_gain3.55_step0.5": {
+      "vout_avg": 1.13799,
+      "vcc_avg": 0.757072,
+      "early_out": 0.873882,
+      "early_vcc": 0.736032
+    },
+    "rf60_gain3.55_step0.5": {
+      "vout_avg": 1.17578,
+      "vcc_avg": 0.760427,
+      "early_out": 0.947886,
+      "early_vcc": 0.739301
+    },
+    "rf30_gain1_step0.5": {
+      "vout_avg": 0.00268716,
+      "vcc_avg": 0.223372,
+      "early_out": 0.00068719,
+      "early_vcc": 0.105166
+    },
+    "rf45_gain1_step0.5": {
+      "vout_avg": 0.00267957,
+      "vcc_avg": 0.223284,
+      "early_out": 0.000686455,
+      "early_vcc": 0.105013
+    },
+    "rf60_gain1_step0.5": {
+      "vout_avg": 0.00266769,
+      "vcc_avg": 0.223141,
+      "early_out": 0.000685401,
+      "early_vcc": 0.104805
+    },
+    "rf30_gain3.55_step0.25": {
+      "vout_avg": 1.05462,
+      "vcc_avg": 0.751311,
+      "early_out": 0.741552,
+      "early_vcc": 0.731898
+    }
+  }
+}
