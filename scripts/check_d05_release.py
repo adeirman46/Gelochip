@@ -24,6 +24,8 @@ def assess(folder):
     assert results['drc']['violations']==results['antenna']['violations']==0
     assert results['lvs']['match'] and not results['wrong_pad_lvs']['match'] and not results['bypass_lvs']['match']
     assert all(r['input_sha256']==gds['sha256'] for name,r in results.items() if name!='bypass_lvs')
+    assert not results['wrong_bulk_lvs']['match']
+    assert len(checks['resistor_well_VCC_contacts']) == 3 and min(checks['resistor_well_VCC_contacts']) > 0
     blockers=[]
     for key in ['electrical_validation','commercial_fab_DRC','chip_level_LVS_and_refill']:
         record=manifest[key]

@@ -41,10 +41,10 @@ def labels(layout, top):
     return sorted(result)
 
 
-def labelled_clusters(gds):
+def labelled_clusters(gds, probes=()):
     flat, ft, l2n, layers = extract(gds)
     clusters = {}
-    for layer, name, x, y in labels(flat, ft):
+    for layer, name, x, y in labels(flat, ft) + list(probes):
         conductor = {"36/10": "met2", "42/10": "met3", "46/10": "met4", "81/10": "met5"}.get(layer)
         if conductor:
             net = l2n.probe_net(layers[conductor], kdb.DPoint(x * flat.dbu, y * flat.dbu))

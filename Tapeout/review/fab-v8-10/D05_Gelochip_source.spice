@@ -117,5 +117,5 @@ XESD_VOUT VCC VOUT_CORE VOUT VSS D05_IO_SECONDARY_5P0
 .subckt D05_IO_SECONDARY_5P0 VDD to_gate ASIG5V VSS
 D1 to_gate VDD diode_pd2nw_06v0 area=400p pj=160u
 D2 VSS to_gate diode_nd2ps_06v0 area=400p pj=160u
-R1 to_gate ASIG5V VSS ppolyf_u R=87.5 l=10u w=40u
+R1 to_gate ASIG5V VDD ppolyf_u R=87.5 l=10u w=40u
 .ends D05_IO_SECONDARY_5P0

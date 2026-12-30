@@ -104,6 +104,25 @@ def add_secondary(layout, secondary):
     for name, cx in [('RFP',152.5),('RFN',252.5),('VOUT',352.5)]:
         donor = kdb.Layout()
         donor.read(str(secondary))
+        # Real openings in the two solid sheets. Preserve end bridges, taps,
+        # vias and labels. Work only on the in-memory donor copy.
+        assert donor.dbu == .001
+        root = donor.top_cell()
+        for layer, opening in [(34, (-25000, 12500, 3500, 15500)),
+                               (36, (-24000, 12000, 12000, 15000))]:
+            shapes = root.shapes(donor.layer(layer, 0))
+            metal = kdb.Region(shapes).merged()
+            hole = kdb.Region(kdb.Box(*opening))
+            assert (hole.sized(10000) - metal).is_empty()
+            for adjacent in (layer-1, layer+1 if layer==34 else 38):
+                cuts = kdb.Region(root.begin_shapes_rec(donor.layer(adjacent, 0)))
+                assert (hole.sized(200) & cuts).is_empty()
+            remaining = metal - hole
+            assert remaining.count() == metal.count()
+            for shape in list(shapes.each()):
+                if not shape.is_text():
+                    shape.delete()
+            shapes.insert(remaining)
         for cell in donor.each_cell():
             cell.name = f'D05_ESD_{name}_'+cell.name
             for li in donor.layer_indices():
@@ -135,6 +154,15 @@ def add_secondary(layout, secondary):
                                series_resistor_ohm=87.5,diode_area_um2=400,diode_perimeter_um=160))
     route((36,0),[(116.66,584.59),(452.5,584.59),(452.5,600)])
     route((36,0),[(318.96,502.75),(30,502.75),(30,600)])
+    # Keep only the five EV2 port labels. The internal labels become
+    # spurious top ports under flat extraction. Audit their old locations
+    # using the separate c5c414b probe coordinates.
+    for cell in layout.each_cell():
+        if cell != top:
+            for li in layout.layer_indices():
+                for shape in list(cell.shapes(li).each()):
+                    if shape.is_text():
+                        shape.delete()
     return placements
 
 
@@ -150,7 +178,7 @@ def protected_source(text):
 .subckt D05_IO_SECONDARY_5P0 VDD to_gate ASIG5V VSS
 D1 to_gate VDD diode_pd2nw_06v0 area=400p pj=160u
 D2 VSS to_gate diode_nd2ps_06v0 area=400p pj=160u
-R1 to_gate ASIG5V VSS ppolyf_u R=87.5 l=10u w=40u
+R1 to_gate ASIG5V VDD ppolyf_u R=87.5 l=10u w=40u
 .ends D05_IO_SECONDARY_5P0
 '''
 

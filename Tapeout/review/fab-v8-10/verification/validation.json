@@ -1,8 +1,13 @@
 {
-  "gds_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
-  "source_sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e",
+  "gds_sha256": "24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628",
+  "source_sha256": "7a8d9835e87ef74c3af619f0cfc4f9e6dc72ecdd808156ffb2a4b2a50caefb31",
   "cells": 175,
   "interface": "EV2, 1005x605um, 1nm DBU, exact five ports and 36 DEF rectangles",
+  "resistor_well_VCC_contacts": [
+    224,
+    224,
+    224
+  ],
   "original_FEOL_preserved": true,
   "all_fusetop_and_capacitor_markers_unchanged": true,
   "pad_and_protected_metal_nets_separate": true,
@@ -58,32 +63,37 @@
   "checks": {
     "drc": {
       "exit_code": 0,
-      "input_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+      "input_sha256": "24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628",
       "violations": 0,
       "categories": {}
     },
     "antenna": {
       "exit_code": 0,
-      "input_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+      "input_sha256": "24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628",
       "violations": 0,
       "categories": {}
     },
     "lvs": {
       "exit_code": 0,
-      "input_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+      "input_sha256": "24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628",
       "match": true
     },
     "wrong_pad_lvs": {
       "exit_code": 0,
-      "input_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
+      "input_sha256": "24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628",
+      "match": false
+    },
+    "wrong_bulk_lvs": {
+      "exit_code": 0,
+      "input_sha256": "24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628",
       "match": false
     },
     "bypass_lvs": {
       "exit_code": 0,
-      "input_sha256": "bf8a96649a7df40c153f3e205b83761cf01a78a9a50fb7c7c4899bd8558c25e3",
+      "input_sha256": "e84ea1339b1e8476e0b2479f0d4fd05193b649cce43f8656e54de6c13fb50772",
       "match": false
     }
   },
-  "deck_commit": "05e7b6adf19edf942969c1c9625f02fd87874f06",
+  "deck_commit": "b3eb7dd810646bf8f6b570626cee62048a799c9f",
   "scope": "Standalone public DRC/antenna/LVS and explicit feedback contracts. Commercial fab deck, integrated fill and RF/performance closure remain separate requirements."
 }

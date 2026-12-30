@@ -44,6 +44,8 @@ def test_protection_has_real_series_isolation_and_rejects_bypass(original,tmp_pa
     source=tmp_path/'protected.spice';source.write_text(protected_source((original/'original.spice').read_text()))
     result=physical_contract(out,source,original/'original.gds')
     assert result['pad_and_protected_metal_nets_separate']
+    assert len(result['resistor_well_VCC_contacts'])==3
+    assert 'R1 to_gate ASIG5V VDD ppolyf_u' in source.read_text()
     layout.top_cell().shapes(layout.layer(46,0)).insert(kdb.DBox(151.5,588,153.5,594).to_itype(layout.dbu))
     layout.write(str(out))
     with pytest.raises(AssertionError,match='resistor bypassed'):
@@ -128,3 +130,21 @@ def test_selected_integration_inputs_match_verified_pair():
                 line = next(line for line in log.splitlines() if line.startswith(key))
                 assert float(line.split()[-1]) == 40e-6
                 assert float(line.split()[2]) == startup['results'][name][key]
+
+
+def test_esd_revision_only_removes_six_metal_rectangles():
+    before=kdb.Layout()
+    before.read_bytes(subprocess.check_output(['git','show','c5c414b:Tapeout/review/fab-v8-10/D05_Gelochip.gds'],cwd=ROOT))
+    after=kdb.Layout()
+    after.read(str(ROOT/'Tapeout/review/fab-v8-10/D05_Gelochip.gds'))
+    for layer in set(before.layer_infos()+after.layer_infos()):
+        def region(ly):
+            return kdb.Region(ly.top_cell().begin_shapes_rec(ly.layer(layer))).merged()
+        old,new=region(before),region(after)
+        expected=kdb.Region()
+        if layer.datatype==0 and layer.layer in (34,36):
+            for x in (152500,252500,352500):
+                box = (x-25000,537500,x+3500,540500) if layer.layer==34 else (x-24000,537000,x+12000,540000)
+                expected.insert(kdb.Box(*box))
+        assert (new-old).is_empty()
+        assert ((old-new)^expected).is_empty(),str(layer)

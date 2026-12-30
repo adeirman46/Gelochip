@@ -1,12 +1,1530 @@
 <?xml version="1.0" encoding="utf-8"?>
 <report-database>
- <description>DRC Run Report at</description>
+ <description/>
  <original-file/>
- <generator>drc: script='D:\\LinkedinProjects\\Chipathon2026\\Gelochip\\outputs\\fab_v8_10\\public-deck\\drc\\main.drc'</generator>
+ <generator>drc: script='D:\\LinkedinProjects\\Chipathon2026\\Gelochip\\outputs\\v1228\\final\\portable-fossi\\drc\\gf180mcu.drc'</generator>
  <top-cell>D05_Gelochip</top-cell>
  <tags>
  </tags>
  <categories>
+  <category>
+   <name>V1.1</name>
+   <description>V1.1 : Min/max via1 size . : 0.26µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.2a</name>
+   <description>V1.2a : min. via1 spacing : 0.26µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.2b</name>
+   <description>V1.2b : Space in 4x4 or larger via1 array : 0.36µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.3a</name>
+   <description>V1.3a : metal1 overlap of via1 &gt;= 0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.3c</name>
+   <description>V1.3c : metal1 (&lt; 0.34um) end-of-line overlap of via1: 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.3d</name>
+   <description>V1.3d : If metal1 overlap via1 by &lt; 0.04um on one side, adjacent metal1 edges overlap. : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.4a</name>
+   <description>V1.4a : metal2 overlap of via1 &gt;= 0.01 upper_metal</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.4b</name>
+   <description>V1.4b : metal2 (&lt; 0.34um) end-of-line overlap of via1 : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.4c</name>
+   <description>V1.4c : If metal2 overlap via1 by &lt; 0.04um on one side, adjacent metal2 edges overlap. : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.1</name>
+   <description>V2.1 : Min/max via2 size . : 0.26µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.2a</name>
+   <description>V2.2a : min. via2 spacing : 0.26µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.2b</name>
+   <description>V2.2b : Space in 4x4 or larger via2 array : 0.36µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.3b</name>
+   <description>V2.3b : metal2 overlap of via2 &gt;= 0.01</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.3c</name>
+   <description>V2.3c : metal2 (&lt; 0.34um) end-of-line overlap of via2: 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.3d</name>
+   <description>V2.3d : If metal2 overlap via2 by &lt; 0.04um on one side, adjacent metal2 edges overlap. : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.4a</name>
+   <description>V2.4a : metal3 overlap of via2 &gt;= 0.01 upper_metal</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.4b</name>
+   <description>V2.4b : metal3 (&lt; 0.34um) end-of-line overlap of via2 : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.4c</name>
+   <description>V2.4c : If metal3 overlap via2 by &lt; 0.04um on one side, adjacent metal3 edges overlap. : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.1</name>
+   <description>V3.1 : Min/max via3 size . : 0.26µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.2a</name>
+   <description>V3.2a : min. via3 spacing : 0.26µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.2b</name>
+   <description>V3.2b : Space in 4x4 or larger via3 array : 0.36µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.3b</name>
+   <description>V3.3b : metal3 overlap of via3 &gt;= 0.01</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.3c</name>
+   <description>V3.3c : metal3 (&lt; 0.34um) end-of-line overlap of via3: 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.3d</name>
+   <description>V3.3d : If metal3 overlap via3 by &lt; 0.04um on one side, adjacent metal3 edges overlap. : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.4a</name>
+   <description>V3.4a : metal4 overlap of via3 &gt;= 0.01 upper_metal</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.4b</name>
+   <description>V3.4b : metal4 (&lt; 0.34um) end-of-line overlap of via3 : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.4c</name>
+   <description>V3.4c : If metal4 overlap via3 by &lt; 0.04um on one side, adjacent metal4 edges overlap. : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.1</name>
+   <description>V4.1 : Min/max via4 size . : 0.26µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.2a</name>
+   <description>V4.2a : min. via4 spacing : 0.26µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.2b</name>
+   <description>V4.2b : Space in 4x4 or larger via4 array : 0.36µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.3b</name>
+   <description>V4.3b : metal4 overlap of via4 &gt;= 0.01</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.3c</name>
+   <description>V4.3c : metal4 (&lt; 0.34um) end-of-line overlap of via4: 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.3d</name>
+   <description>V4.3d : If metal4 overlap via4 by &lt; 0.04um on one side, adjacent metal4 edges overlap. : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.4a</name>
+   <description>V4.4a : metal5 overlap of via4 &gt;= 0.01 upper_metal</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.4b</name>
+   <description>V4.4b : metal5 (&lt; 0.34um) end-of-line overlap of via4 : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.4c</name>
+   <description>V4.4c : If metal5 overlap via4 by &lt; 0.04um on one side, adjacent metal5 edges overlap. : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>comp_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on comp</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>comp_ACUTE</name>
+   <description>ACUTE : non 45 degree angle comp</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>dnwell_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on dnwell</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>dnwell_ACUTE</name>
+   <description>ACUTE : non 45 degree angle dnwell</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>nwell_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on nwell</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>nwell_ACUTE</name>
+   <description>ACUTE : non 45 degree angle nwell</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvpwell_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on lvpwell</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvpwell_ACUTE</name>
+   <description>ACUTE : non 45 degree angle lvpwell</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>dualgate_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on dualgate</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>dualgate_ACUTE</name>
+   <description>ACUTE : non 45 degree angle dualgate</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>poly2_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on poly2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>poly2_ACUTE</name>
+   <description>ACUTE : non 45 degree angle poly2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>nplus_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on nplus</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>nplus_ACUTE</name>
+   <description>ACUTE : non 45 degree angle nplus</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>pplus_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on pplus</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>pplus_ACUTE</name>
+   <description>ACUTE : non 45 degree angle pplus</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>sab_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on sab</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>sab_ACUTE</name>
+   <description>ACUTE : non 45 degree angle sab</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>esd_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on esd</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>esd_ACUTE</name>
+   <description>ACUTE : non 45 degree angle esd</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>resistor_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on resistor</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>resistor_ACUTE</name>
+   <description>ACUTE : non 45 degree angle resistor</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>fhres_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on fhres</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>fhres_ACUTE</name>
+   <description>ACUTE : non 45 degree angle fhres</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>fusetop_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on fusetop</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>fusetop_ACUTE</name>
+   <description>ACUTE : non 45 degree angle fusetop</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>fusewindow_d_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on fusewindow_d</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>fusewindow_d_ACUTE</name>
+   <description>ACUTE : non 45 degree angle fusewindow_d</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>polyfuse_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on polyfuse</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>polyfuse_ACUTE</name>
+   <description>ACUTE : non 45 degree angle polyfuse</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mvsd_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on mvsd</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mvsd_ACUTE</name>
+   <description>ACUTE : non 45 degree angle mvsd</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mvpsd_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on mvpsd</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mvpsd_ACUTE</name>
+   <description>ACUTE : non 45 degree angle mvpsd</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>nat_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on nat</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>nat_ACUTE</name>
+   <description>ACUTE : non 45 degree angle nat</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>comp_dummy_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on comp_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>comp_dummy_ACUTE</name>
+   <description>ACUTE : non 45 degree angle comp_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>poly2_dummy_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on poly2_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>poly2_dummy_ACUTE</name>
+   <description>ACUTE : non 45 degree angle poly2_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>schottky_diode_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on schottky_diode</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>schottky_diode_ACUTE</name>
+   <description>ACUTE : non 45 degree angle schottky_diode</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>zener_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on zener</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>zener_ACUTE</name>
+   <description>ACUTE : non 45 degree angle zener</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>res_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on res_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>res_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle res_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>opc_drc_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on opc_drc</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>opc_drc_ACUTE</name>
+   <description>ACUTE : non 45 degree angle opc_drc</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ndmy_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on ndmy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ndmy_ACUTE</name>
+   <description>ACUTE : non 45 degree angle ndmy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>pmndmy_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on pmndmy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>pmndmy_ACUTE</name>
+   <description>ACUTE : non 45 degree angle pmndmy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>v5_xtor_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on v5_xtor</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>v5_xtor_ACUTE</name>
+   <description>ACUTE : non 45 degree angle v5_xtor</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>cap_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on cap_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>cap_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle cap_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mos_cap_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on mos_cap_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mos_cap_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle mos_cap_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ind_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on ind_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ind_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle ind_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>diode_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on diode_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>diode_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle diode_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>drc_bjt_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on drc_bjt</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>drc_bjt_ACUTE</name>
+   <description>ACUTE : non 45 degree angle drc_bjt</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_bjt_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on lvs_bjt</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_bjt_ACUTE</name>
+   <description>ACUTE : non 45 degree angle lvs_bjt</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mim_l_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on mim_l_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mim_l_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle mim_l_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>latchup_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on latchup_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>latchup_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle latchup_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>guard_ring_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on guard_ring_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>guard_ring_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle guard_ring_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>otp_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on otp_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>otp_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle otp_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mtpmark_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on mtpmark</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mtpmark_ACUTE</name>
+   <description>ACUTE : non 45 degree angle mtpmark</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>neo_ee_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on neo_ee_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>neo_ee_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle neo_ee_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>sramcore_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on sramcore</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>sramcore_ACUTE</name>
+   <description>ACUTE : non 45 degree angle sramcore</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_rf_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on lvs_rf</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_rf_ACUTE</name>
+   <description>ACUTE : non 45 degree angle lvs_rf</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_drain_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on lvs_drain</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_drain_ACUTE</name>
+   <description>ACUTE : non 45 degree angle lvs_drain</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>hvpolyrs_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on hvpolyrs</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>hvpolyrs_ACUTE</name>
+   <description>ACUTE : non 45 degree angle hvpolyrs</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_io_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on lvs_io</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_io_ACUTE</name>
+   <description>ACUTE : non 45 degree angle lvs_io</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>probe_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on probe_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>probe_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle probe_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>esd_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on esd_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>esd_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle esd_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_source_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on lvs_source</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>lvs_source_ACUTE</name>
+   <description>ACUTE : non 45 degree angle lvs_source</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>well_diode_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on well_diode_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>well_diode_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle well_diode_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ldmos_xtor_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on ldmos_xtor</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ldmos_xtor_ACUTE</name>
+   <description>ACUTE : non 45 degree angle ldmos_xtor</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>plfuse_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on plfuse</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>plfuse_ACUTE</name>
+   <description>ACUTE : non 45 degree angle plfuse</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>efuse_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on efuse_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>efuse_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle efuse_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mcell_feol_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on mcell_feol_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mcell_feol_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle mcell_feol_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ymtp_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on ymtp_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ymtp_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle ymtp_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>dev_wf_mk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on dev_wf_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>dev_wf_mk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle dev_wf_mk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>comp_label_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on comp_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>comp_label_ACUTE</name>
+   <description>ACUTE : non 45 degree angle comp_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>poly2_label_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on poly2_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>poly2_label_ACUTE</name>
+   <description>ACUTE : non 45 degree angle poly2_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mdiode_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on mdiode</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>mdiode_ACUTE</name>
+   <description>ACUTE : non 45 degree angle mdiode</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>contact_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on contact</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>contact_ACUTE</name>
+   <description>ACUTE : non 45 degree angle contact</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_slot_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal1_slot</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_slot_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal1_slot</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_blk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal1_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_blk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal1_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_label_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal1_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_label_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal1_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_res_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal1_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal1_res_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal1_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>via1_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on via1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>via1_ACUTE</name>
+   <description>ACUTE : non 45 degree angle via1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_label_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal2_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_label_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal2_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_slot_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal2_slot</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_slot_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal2_slot</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_blk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal2_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_blk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal2_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_res_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal2_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal2_res_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal2_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>via2_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on via2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>via2_ACUTE</name>
+   <description>ACUTE : non 45 degree angle via2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_dummy_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal3_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_dummy_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal3_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_label_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal3_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_label_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal3_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_blk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal3_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_blk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal3_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_res_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal3_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal3_res_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal3_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>via3_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on via3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>via3_ACUTE</name>
+   <description>ACUTE : non 45 degree angle via3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal4</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal4</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_dummy_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal4_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_dummy_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal4_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_label_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal4_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_label_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal4_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_blk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal4_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_blk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal4_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_res_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal4_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal4_res_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal4_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>via4_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on via4</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>via4_ACUTE</name>
+   <description>ACUTE : non 45 degree angle via4</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal5</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal5</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_dummy_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal5_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_dummy_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal5_dummy</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_label_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal5_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_label_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal5_label</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_blk_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal5_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_blk_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal5_blk</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_res_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on metal5_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>metal5_res_ACUTE</name>
+   <description>ACUTE : non 45 degree angle metal5_res</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>pad_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on pad</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>pad_ACUTE</name>
+   <description>ACUTE : non 45 degree angle pad</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ubmpperi_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on ubmpperi</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ubmpperi_ACUTE</name>
+   <description>ACUTE : non 45 degree angle ubmpperi</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ubmparray_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on ubmparray</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ubmparray_ACUTE</name>
+   <description>ACUTE : non 45 degree angle ubmparray</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ubmeplate_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on ubmeplate</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ubmeplate_ACUTE</name>
+   <description>ACUTE : non 45 degree angle ubmeplate</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>pr_bndry_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on pr_bndry</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>pr_bndry_ACUTE</name>
+   <description>ACUTE : non 45 degree angle pr_bndry</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>border_OFFGRID</name>
+   <description>OFFGRID : OFFGRID vertex on border</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>border_ACUTE</name>
+   <description>ACUTE : non 45 degree angle border</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.10</name>
+   <description>CO.10 : Contact on Poly2 gate over COMP is forbidden</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.11</name>
+   <description>CO.11 : Contact on field oxide is forbidden</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.1</name>
+   <description>CO.1 : Min/max contact size. : 0.22µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.2a</name>
+   <description>CO.2a : min. contact spacing : 0.25µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.2b</name>
+   <description>CO.2b : Space in 4x4 or larger contact array. : 0.28µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.3</name>
+   <description>CO.3 : Poly2 overlap of contact. : 0.07µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.4</name>
+   <description>CO.4 : COMP overlap of contact. : 0.07µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.5a</name>
+   <description>CO.5a : Nplus overlap of contact on COMP (butted N+/P+) : 0.1µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.5b</name>
+   <description>CO.5b : Pplus overlap of contact on COMP (butted N+/P+) : 0.1µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.6</name>
+   <description>CO.6 : Metal1 overlap of contact &gt;= 0.005 um</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.6a</name>
+   <description>CO.6a : Metal1 EOL overlap (&lt;0.34µm lines) : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.6b</name>
+   <description>CO.6b : Adjacent metal1 edge overlap : 0.06µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.7</name>
+   <description>CO.7 : Space from COMP contact to Poly2 : 0.15µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.8</name>
+   <description>CO.8 : Space from Poly2 contact to COMP : 0.17µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CO.9</name>
+   <description>CO.9 : Contact must not straddle NCOMP/PCOMP butting edge</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CUP.2</name>
+   <description>CUP.2 : Minimum width of Metal5 line used for bond pads: 1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>CUP.3</name>
+   <description>CUP.3 : Minimum space of Metal5 line used for bond pads (slots): 1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.10</name>
+   <description>DF.10 : Min. field area (um2). : 0.26µm²</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.11</name>
+   <description>DF.11 : Min. Length of butting COMP edge. : 0.3µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.12</name>
+   <description>DF.12 : COMP not covered by Nplus or Pplus is forbidden (except those COMP under marking).</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.13_LV</name>
+   <description>DF.13_LV : Max distance of Nwell tap (NCOMP inside Nwell) from (PCOMP inside Nwell): 20um</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.13_MV</name>
+   <description>DF.13_MV : Max distance of Nwell tap (NCOMP inside Nwell) from (PCOMP inside Nwell): 15um</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.14_LV</name>
+   <description>DF.14_LV : Max distance of substrate tap (PCOMP outside Nwell) from (NCOMP outside Nwell): 20um</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.14_MV</name>
+   <description>DF.14_MV : Max distance of substrate tap (PCOMP outside Nwell) from (NCOMP outside Nwell): 15um</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.16_LV</name>
+   <description>DF.16_LV : Min. space from (Nwell outside DNWELL) to (NCOMP outside Nwell and DNWELL). : 0.43µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.16_MV</name>
+   <description>DF.16_MV : Min. space from (Nwell outside DNWELL) to (NCOMP outside Nwell and DNWELL). : 0.6µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.17_LV</name>
+   <description>DF.17_LV : Min. space from (Nwell Outside DNWELL) to (PCOMP outside Nwell and DNWELL). : 0.12µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.17_MV</name>
+   <description>DF.17_MV : Min. space from (Nwell Outside DNWELL) to (PCOMP outside Nwell and DNWELL). : 0.16µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.18</name>
+   <description>DF.18 : Min. DNWELL space to (PCOMP outside Nwell and DNWELL). : 2.5µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.19_LV</name>
+   <description>DF.19_LV : Min. DNWELL space to (NCOMP outside Nwell and DNWELL). : 3.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DF.19_MV</name>
+   <description>DF.19_MV : Min. DNWELL space to (NCOMP outside Nwell and DNWELL). : 3.28µm</description>
+   <categories>
+   </categories>
+  </category>
   <category>
    <name>DF.1a_LV</name>
    <description>DF.1a_LV : Min. COMP Width. : 0.22µm</description>
@@ -192,185 +1710,6 @@
    </categories>
   </category>
   <category>
-   <name>DF.10</name>
-   <description>DF.10 : Min. field area (um2). : 0.26µm²</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.11</name>
-   <description>DF.11 : Min. Length of butting COMP edge. : 0.3µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.12</name>
-   <description>DF.12 : COMP not covered by Nplus or Pplus is forbidden (except those COMP under marking).</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.13_LV</name>
-   <description>DF.13_LV : Max distance of Nwell tap (NCOMP inside Nwell) from (PCOMP inside Nwell): 20um</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.13_MV</name>
-   <description>DF.13_MV : Max distance of Nwell tap (NCOMP inside Nwell) from (PCOMP inside Nwell): 15um</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.14_LV</name>
-   <description>DF.14_LV : Max distance of substrate tap (PCOMP outside Nwell) from (NCOMP outside Nwell): 20um</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.14_MV</name>
-   <description>DF.14_MV : Max distance of substrate tap (PCOMP outside Nwell) from (NCOMP outside Nwell): 15um</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.16_LV</name>
-   <description>DF.16_LV : Min. space from (Nwell outside DNWELL) to (NCOMP outside Nwell and DNWELL). : 0.43µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.16_MV</name>
-   <description>DF.16_MV : Min. space from (Nwell outside DNWELL) to (NCOMP outside Nwell and DNWELL). : 0.6µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.17_LV</name>
-   <description>DF.17_LV : Min. space from (Nwell Outside DNWELL) to (PCOMP outside Nwell and DNWELL). : 0.12µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.17_MV</name>
-   <description>DF.17_MV : Min. space from (Nwell Outside DNWELL) to (PCOMP outside Nwell and DNWELL). : 0.16µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.18</name>
-   <description>DF.18 : Min. DNWELL space to (PCOMP outside Nwell and DNWELL). : 2.5µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.19_LV</name>
-   <description>DF.19_LV : Min. DNWELL space to (NCOMP outside Nwell and DNWELL). : 3.2µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>DF.19_MV</name>
-   <description>DF.19_MV : Min. DNWELL space to (NCOMP outside Nwell and DNWELL). : 3.28µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.1</name>
-   <description>CO.1 : Min/max contact size. : 0.22µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.2a</name>
-   <description>CO.2a : min. contact spacing : 0.25µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.2b</name>
-   <description>CO.2b : Space in 4x4 or larger contact array. : 0.28µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.3</name>
-   <description>CO.3 : Poly2 overlap of contact. : 0.07µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.4</name>
-   <description>CO.4 : COMP overlap of contact. : 0.07µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.5a</name>
-   <description>CO.5a : Nplus overlap of contact on COMP
-                    (Only for contacts to butted Nplus and Pplus COMP areas). : 0.1µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.5b</name>
-   <description>CO.5b : Pplus overlap of contact on COMP
-                    (Only for contacts to butted Nplus and Pplus COMP areas). : 0.1µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.6</name>
-   <description>CO.6 : Metal1 overlap of contact &gt;= 0.005 um</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.6a</name>
-   <description>CO.6a : (i) Metal1 (&lt; 0.34um) end-of-line overlap contact
-                      (Applies to all &lt; 0.34µm wide metal lines,
-                      excluding metal branches shorter than 0.24µm) : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.6b</name>
-   <description>CO.6b : (ii) If Metal1 overlaps contact by &lt; 0.04um on one side,
-                        adjacent metal1 edges overlap : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.7</name>
-   <description>CO.7 : Space from COMP contact to Poly2 on COMP. : 0.15µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.8</name>
-   <description>CO.8 : Space from Poly2 contact to COMP. : 0.17µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.9</name>
-   <description>CO.9 : Contact on NCOMP to PCOMP butting edge is forbidden (contact must not straddle butting edge).</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.10</name>
-   <description>CO.10 : Contact on Poly2 gate over COMP is forbidden.</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>CO.11</name>
-   <description>CO.11 : Contact on field oxide is forbidden.</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
    <name>DN.1</name>
    <description>DN.1 : Min. DNWELL Width : 1.7µm</description>
    <categories>
@@ -462,6 +1801,66 @@
    </categories>
   </category>
   <category>
+   <name>DCF.2b</name>
+   <description>DCF.2b : Resulted minimum space between Dummy active in all directions: 1.9</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DCF.4</name>
+   <description>DCF.4 : Space from dummy COMP to COMP (circuit COMP): 3.5</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DCF.5</name>
+   <description>DCF.5 : Space from dummy COMP to poly2: 1.5</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DCF.6a</name>
+   <description>DCF.6a : Space from dummy COMP to Nwell boundary: 1.3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DCF.6b</name>
+   <description>DCF.6b : Space from dummy COMP to DNWELL boundary: 4</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DCF.6c</name>
+   <description>DCF.6c : Space from dummy COMP to LVPWELL boundary: 1.3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DCF.6d</name>
+   <description>DCF.6d : Space from dummy COMP to Dualgate boundary: 1.3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DCF.8a</name>
+   <description>DCF.8a : Space from dummy COMP to Resistor marking layer (RES_MK): 3.5</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DCF.11a</name>
+   <description>DCF.11a : Space from dummy COMP to dummy COMP excluding layer (NDMY): 3.5</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DCF.12</name>
+   <description>DCF.12 : Minimum dummy COMP space to IND_MK layer: 3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
    <name>DE.2</name>
    <description>DE.2 : Minimum NDMY or PMNDMY size (x or y dimension in um) : 0.8µm</description>
    <categories>
@@ -470,13 +1869,187 @@
   <category>
    <name>DE.3</name>
    <description>DE.3 : Maximum NDMY size (um2): 15000 um2.
-              If size greater than 15000 um2 then two sides should not be greater than (80 um).</description>
+                If size greater than 15000 um2 then two sides should not be greater than (80 um).</description>
    <categories>
    </categories>
   </category>
   <category>
    <name>DE.4</name>
    <description>DE.4 : Minimum NDMY to NDMY space (Merge if space is less) : 20µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM1.2b</name>
+   <description>DM1.2b : Min Dummy metal line space (for DRC): 0.98</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM1.3</name>
+   <description>DM1.3 : Minimum space between dummy metal and circuit Metal line: 2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM1.8</name>
+   <description>DM1.8 : Minimum space between dummy metal and FuseTop, POLYFUSE, FUSEWINDOW_D, PMNDMY, MTPMK, OTP_MK: 6</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM2.2b</name>
+   <description>DM2.2b : Min Dummy metal line space (for DRC): 0.98</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM2.3</name>
+   <description>DM2.3 : Minimum space between dummy metal and circuit Metal line: 2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM2.8</name>
+   <description>DM2.8 : Minimum space between dummy metal and FuseTop, POLYFUSE, FUSEWINDOW_D, PMNDMY, MTPMK, OTP_MK: 6</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM3.2b</name>
+   <description>DM3.2b : Min Dummy metal line space (for DRC): 0.98</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM3.3</name>
+   <description>DM3.3 : Minimum space between dummy metal and circuit Metal line: 2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM3.8</name>
+   <description>DM3.8 : Minimum space between dummy metal and FuseTop, POLYFUSE, FUSEWINDOW_D, PMNDMY, MTPMK, OTP_MK: 6</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM4.2b</name>
+   <description>DM4.2b : Min Dummy metal line space (for DRC): 0.98</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM4.3</name>
+   <description>DM4.3 : Minimum space between dummy metal and circuit Metal line: 2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM4.8</name>
+   <description>DM4.8 : Minimum space between dummy metal and FuseTop, POLYFUSE, FUSEWINDOW_D, PMNDMY, MTPMK, OTP_MK: 6</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM5.2b</name>
+   <description>DM5.2b : Min Dummy metal line space (for DRC): 0.98</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM5.3</name>
+   <description>DM5.3 : Minimum space between dummy metal and circuit Metal line: 2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DM5.8</name>
+   <description>DM5.8 : Minimum space between dummy metal and FuseTop, POLYFUSE, FUSEWINDOW_D, PMNDMY, MTPMK, OTP_MK: 6</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.1</name>
+   <description>DPF.1 : Dummy Poly2 is generated on top of dummy COMP.</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.2b</name>
+   <description>DPF.2b : Resulted minimum space between Dummy poly in all directions: 1.1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.4</name>
+   <description>DPF.4 : Space of dummy poly2 to COMP: 3.2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.5</name>
+   <description>DPF.5 : Space of dummy poly2 to poly2: 5</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.6a</name>
+   <description>DPF.6a : Space from dummy poly2 to Nwell boundary: 1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.6b</name>
+   <description>DPF.6b : Space from dummy poly2 to DNWELL boundary: 2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.6c</name>
+   <description>DPF.6c : Space from dummy poly2 to LVPWELL boundary: 1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.6d</name>
+   <description>DPF.6d : Space from dummy poly2 to Dualgate boundary: 1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.8</name>
+   <description>DPF.8 : Space from dummy poly2 to Resistor marking layer (RES_MK): 19.7</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.9</name>
+   <description>DPF.9 : Space of dummy poly2 to Pad: 6.7</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.11</name>
+   <description>DPF.11 : Space to dummy COMP exclude layer (NDMY): 29.7</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.14</name>
+   <description>DPF.14 : Minimum dummy poly2 space to IND_MK layer: 3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.16</name>
+   <description>DPF.16 : Minimum dummy poly2 space to MTPMARK layer: 3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>DPF.19</name>
+   <description>DPF.19 : Space from dummy poly2 to dummy poly2 excluding layer (PMNDMY): 8</description>
    <categories>
    </categories>
   </category>
@@ -501,7 +2074,7 @@
   <category>
    <name>EF.04a</name>
    <description>EF.04a : Min. Max. PLFUSE overlap Poly2
-                (coinciding permitted) and touch cathode and anode.</description>
+                  (coinciding permitted) and touch cathode and anode.</description>
    <categories>
    </categories>
   </category>
@@ -610,7 +2183,7 @@
   <category>
    <name>EF.18</name>
    <description>EF.18 : PLFUSE must sit on field oxide (NOT COMP), no cross with any
-                COMP, Nplus, Pplus, ESD, SAB, Resistor, Metal1, Metal2.</description>
+                  COMP, Nplus, Pplus, ESD, SAB, Resistor, Metal1, Metal2.</description>
    <categories>
    </categories>
   </category>
@@ -731,1130 +2304,38 @@
    </categories>
   </category>
   <category>
-   <name>comp_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on comp</description>
+   <name>GR.1</name>
+   <description>GR.1 : Min/Max GUARD_RING_MK overlap of guard ring comp: 0</description>
    <categories>
    </categories>
   </category>
   <category>
-   <name>comp_angle</name>
-   <description>ACUTE :  non 45 degree angle comp</description>
+   <name>GR.2</name>
+   <description>GR.2 : Min GUARD_RING_MK space to prime die Metal5: 10</description>
    <categories>
    </categories>
   </category>
   <category>
-   <name>dnwell_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on dnwell</description>
+   <name>GR.3</name>
+   <description>GR.3 : Minimum Pplus overlap of PCOMP inside guard ring: 0</description>
    <categories>
    </categories>
   </category>
   <category>
-   <name>dnwell_angle</name>
-   <description>ACUTE :  non 45 degree angle dnwell</description>
+   <name>GR.4</name>
+   <description>GR.4 : Minimum Metal width5: 12</description>
    <categories>
    </categories>
   </category>
   <category>
-   <name>nwell_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on nwell</description>
+   <name>GR.6</name>
+   <description>GR.6 : Min PCOMP width: 16</description>
    <categories>
    </categories>
   </category>
   <category>
-   <name>nwell_angle</name>
-   <description>ACUTE :  non 45 degree angle nwell</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvpwell_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on lvpwell</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvpwell_angle</name>
-   <description>ACUTE :  non 45 degree angle lvpwell</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>dualgate_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on dualgate</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>dualgate_angle</name>
-   <description>ACUTE :  non 45 degree angle dualgate</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>poly2_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on poly2</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>poly2_angle</name>
-   <description>ACUTE :  non 45 degree angle poly2</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>nplus_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on nplus</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>nplus_angle</name>
-   <description>ACUTE :  non 45 degree angle nplus</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>pplus_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on pplus</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>pplus_angle</name>
-   <description>ACUTE :  non 45 degree angle pplus</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>sab_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on sab</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>sab_angle</name>
-   <description>ACUTE : non 45 degree angle sab</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>esd_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on esd</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>esd_angle</name>
-   <description>ACUTE : non 45 degree angle esd</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>resistor_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on resistor</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>resistor_angle</name>
-   <description>ACUTE :  non 45 degree angle resistor</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>fhres_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on fhres</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>fhres_angle</name>
-   <description>ACUTE :  non 45 degree angle fhres</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>fusetop_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on fusetop</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>fusetop_angle</name>
-   <description>ACUTE :  non 45 degree angle fusetop</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>fusewindow_d_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on fusewindow_d</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>fusewindow_d_angle</name>
-   <description>ACUTE : non 45 degree angle fusewindow_d</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>polyfuse_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on polyfuse</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>polyfuse_angle</name>
-   <description>ACUTE :  non 45 degree angle polyfuse</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mvsd_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on mvsd</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mvsd_angle</name>
-   <description>ACUTE :  non 45 degree angle mvsd</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mvpsd_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on mvpsd</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mvpsd_angle</name>
-   <description>ACUTE :  non 45 degree angle mvpsd</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>nat_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on nat</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>nat_angle</name>
-   <description>ACUTE : non 45 degree angle nat</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>comp_dummy_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on comp_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>comp_dummy_angle</name>
-   <description>ACUTE : non 45 degree angle comp_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>poly2_dummy_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on poly2_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>poly2_dummy_angle</name>
-   <description>ACUTE : non 45 degree angle poly2_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>schottky_diode_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on schottky_diode</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>schottky_diode_angle</name>
-   <description>ACUTE : non 45 degree angle schottky_diode</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>zener_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on zener</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>zener_angle</name>
-   <description>ACUTE :  non 45 degree angle zener</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>res_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on res_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>res_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle res_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>opc_drc_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on opc_drc</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>opc_drc_angle</name>
-   <description>ACUTE :  non 45 degree angle opc_drc</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ndmy_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on ndmy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ndmy_angle</name>
-   <description>ACUTE :  non 45 degree angle ndmy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>pmndmy_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on pmndmy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>pmndmy_angle</name>
-   <description>ACUTE :  non 45 degree angle pmndmy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>v5_xtor_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on v5_xtor</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>v5_xtor_angle</name>
-   <description>ACUTE :  non 45 degree angle v5_xtor</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>cap_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on cap_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>cap_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle cap_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mos_cap_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on mos_cap_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mos_cap_mk_angle</name>
-   <description>ACUTE : non 45 degree angle mos_cap_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ind_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on ind_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ind_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle ind_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>diode_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on diode_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>diode_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle diode_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>drc_bjt_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on drc_bjt</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>drc_bjt_angle</name>
-   <description>ACUTE :  non 45 degree angle drc_bjt</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_bjt_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on lvs_bjt</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_bjt_angle</name>
-   <description>ACUTE :  non 45 degree angle lvs_bjt</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mim_l_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on mim_l_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mim_l_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle mim_l_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>latchup_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on latchup_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>latchup_mk_angle</name>
-   <description>ACUTE : non 45 degree angle latchup_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>guard_ring_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on guard_ring_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>guard_ring_mk_angle</name>
-   <description>ACUTE : non 45 degree angle guard_ring_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>otp_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on otp_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>otp_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle otp_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mtpmark_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on mtpmark</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mtpmark_angle</name>
-   <description>ACUTE :  non 45 degree angle mtpmark</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>neo_ee_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on neo_ee_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>neo_ee_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle neo_ee_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>sramcore_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on sramcore</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>sramcore_angle</name>
-   <description>ACUTE :  non 45 degree angle sramcore</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_rf_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on lvs_rf</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_rf_angle</name>
-   <description>ACUTE :  non 45 degree angle lvs_rf</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_drain_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on lvs_drain</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_drain_angle</name>
-   <description>ACUTE :  non 45 degree angle lvs_drain</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>hvpolyrs_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on hvpolyrs</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>hvpolyrs_angle</name>
-   <description>ACUTE :  non 45 degree angle hvpolyrs</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_io_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on lvs_io</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_io_angle</name>
-   <description>ACUTE :  non 45 degree angle lvs_io</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>probe_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on probe_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>probe_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle probe_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>esd_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on esd_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>esd_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle esd_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_source_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on lvs_source</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>lvs_source_angle</name>
-   <description>ACUTE : non 45 degree angle lvs_source</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>well_diode_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on well_diode_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>well_diode_mk_angle</name>
-   <description>ACUTE : non 45 degree angle well_diode_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ldmos_xtor_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on ldmos_xtor</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ldmos_xtor_angle</name>
-   <description>ACUTE : non 45 degree angle ldmos_xtor</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>plfuse_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on plfuse</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>plfuse_angle</name>
-   <description>ACUTE :  non 45 degree angle plfuse</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>efuse_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on efuse_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>efuse_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle efuse_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mcell_feol_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on mcell_feol_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mcell_feol_mk_angle</name>
-   <description>ACUTE : non 45 degree angle mcell_feol_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ymtp_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on ymtp_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ymtp_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle ymtp_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>dev_wf_mk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on dev_wf_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>dev_wf_mk_angle</name>
-   <description>ACUTE :  non 45 degree angle dev_wf_mk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>comp_label_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on comp_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>comp_label_angle</name>
-   <description>ACUTE : non 45 degree angle comp_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>poly2_label_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on poly2_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>poly2_label_angle</name>
-   <description>ACUTE : non 45 degree angle poly2_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mdiode_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on mdiode</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>mdiode_angle</name>
-   <description>ACUTE :  non 45 degree angle mdiode</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>contact_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on contact</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>contact_angle</name>
-   <description>ACUTE :  non 45 degree angle contact</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal1</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_angle</name>
-   <description>ACUTE :  non 45 degree angle metal1</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_slot_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal1_slot</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_slot_angle</name>
-   <description>ACUTE : non 45 degree angle metal1_slot</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_blk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal1_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_blk_angle</name>
-   <description>ACUTE : non 45 degree angle metal1_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_label_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal1_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_label_angle</name>
-   <description>ACUTE : non 45 degree angle metal1_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>via1_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on via1</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>via1_angle</name>
-   <description>ACUTE :  non 45 degree angle via1</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal2</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_angle</name>
-   <description>ACUTE :  non 45 degree angle metal2</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_label_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal2_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_label_angle</name>
-   <description>ACUTE : non 45 degree angle metal2_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_slot_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal2_slot</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_slot_angle</name>
-   <description>ACUTE : non 45 degree angle metal2_slot</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_blk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal2_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_blk_angle</name>
-   <description>ACUTE : non 45 degree angle metal2_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>via2_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on via2</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>via2_angle</name>
-   <description>ACUTE :  non 45 degree angle via2</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal3</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_angle</name>
-   <description>ACUTE :  non 45 degree angle metal3</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_dummy_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal3_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_dummy_angle</name>
-   <description>ACUTE : non 45 degree angle metal3_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_label_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal3_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_label_angle</name>
-   <description>ACUTE : non 45 degree angle metal3_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_blk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal3_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_blk_angle</name>
-   <description>ACUTE : non 45 degree angle metal3_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>via3_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on via3</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>via3_angle</name>
-   <description>ACUTE :  non 45 degree angle via3</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal4</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_angle</name>
-   <description>ACUTE : non 45 degree angle metal4</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_dummy_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal4_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_dummy_angle</name>
-   <description>ACUTE : non 45 degree angle metal4_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_label_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal4_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_label_angle</name>
-   <description>ACUTE : non 45 degree angle metal4_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_blk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal4_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_blk_angle</name>
-   <description>ACUTE : non 45 degree angle metal4_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>via4_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on via4</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>via4_angle</name>
-   <description>ACUTE : non 45 degree angle via4</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal5</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_angle</name>
-   <description>ACUTE : non 45 degree angle metal5</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_dummy_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal5_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_dummy_angle</name>
-   <description>ACUTE : non 45 degree angle metal5_dummy</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_label_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal5_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_label_angle</name>
-   <description>ACUTE : non 45 degree angle metal5_label</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_blk_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal5_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_blk_angle</name>
-   <description>ACUTE : non 45 degree angle metal5_blk</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>pad_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on pad</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>pad_angle</name>
-   <description>ACUTE : non 45 degree angle pad</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ubmpperi_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on ubmpperi</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ubmpperi_angle</name>
-   <description>ACUTE :  non 45 degree angle ubmpperi</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ubmparray_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on ubmparray</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ubmparray_angle</name>
-   <description>ACUTE :  non 45 degree angle ubmparray</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ubmeplate_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on ubmeplate</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>ubmeplate_angle</name>
-   <description>ACUTE :  non 45 degree angle ubmeplate</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_res_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal1_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal1_res_angle</name>
-   <description>ACUTE : non 45 degree angle metal1_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_res_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal2_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal2_res_angle</name>
-   <description>ACUTE : non 45 degree angle metal2_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_res_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal3_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal3_res_angle</name>
-   <description>ACUTE : non 45 degree angle metal3_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_res_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal4_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal4_res_angle</name>
-   <description>ACUTE : non 45 degree angle metal4_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_res_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal5_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal5_res_angle</name>
-   <description>ACUTE : non 45 degree angle metal5_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal6_res_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on metal6_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>metal6_res_angle</name>
-   <description>ACUTE : non 45 degree angle metal6_res</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>pr_bndry_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on pr_bndry</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>pr_bndry_angle</name>
-   <description>ACUTE : non 45 degree angle pr_bndry</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>border_OFFGRID</name>
-   <description>OFFGRID : OFFGRID vertex on border</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>border_angle</name>
-   <description>ACUTE : non 45 degree angle border</description>
+   <name>GR.11</name>
+   <description>GR.11 : Pad opening on top of GUARD_RING_MK layer</description>
    <categories>
    </categories>
   </category>
@@ -2576,7 +3057,7 @@
   </category>
   <category>
    <name>M1.3</name>
-   <description>M1.3 : Minimum Metal1 area : 0.1444µm²</description>
+   <description>M1.3 : Minimum metal1 area : 0.1444µm²</description>
    <categories>
    </categories>
   </category>
@@ -2666,7 +3147,7 @@
   </category>
   <category>
    <name>MT.2b</name>
-   <description>MT.2b : Space to wide Metal2 (length &amp; width &gt; 10um) : 0.6µm</description>
+   <description>MT.2b : Space to wide MetalTop (length &amp; width &gt; 10um) : 0.6µm</description>
    <categories>
    </categories>
   </category>
@@ -2755,6 +3236,276 @@
    </categories>
   </category>
   <category>
+   <name>MSLOT1.0</name>
+   <description>MSLOT1.0 : Slot is not a rectangle</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT1.1</name>
+   <description>MSLOT1.1 : Maximum metal width without slotting: 30µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT1.2</name>
+   <description>MSLOT1.2 : Minimum slot width (slot mark layers): 2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT1.3</name>
+   <description>MSLOT1.3 : Slot length (slot mark layers): min 10µm, max 250µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT1.4</name>
+   <description>MSLOT1.4 : Slot space (slot mark layers): min 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT1.5</name>
+   <description>MSLOT1.5 : Minimum slot (slot mark layers) to metal edge spacing: 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT1.7</name>
+   <description>MSLOT1.7 : Minimum space from via-n to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT1.8</name>
+   <description>MSLOT1.8 : Minimum space from via-(n-1) / contact to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT1.9</name>
+   <description>MSLOT1.9 : Minimum distance to these layers: 5µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT2.0</name>
+   <description>MSLOT2.0 : Slot is not a rectangle</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT2.1</name>
+   <description>MSLOT2.1 : Maximum metal width without slotting: 30µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT2.2</name>
+   <description>MSLOT2.2 : Minimum slot width (slot mark layers): 2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT2.3</name>
+   <description>MSLOT2.3 : Slot length (slot mark layers): min 10µm, max 250µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT2.4</name>
+   <description>MSLOT2.4 : Slot space (slot mark layers): min 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT2.5</name>
+   <description>MSLOT2.5 : Minimum slot (slot mark layers) to metal edge spacing: 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT2.7</name>
+   <description>MSLOT2.7 : Minimum space from via-n to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT2.8</name>
+   <description>MSLOT2.8 : Minimum space from via-(n-1) / contact to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT2.9</name>
+   <description>MSLOT2.9 : Minimum distance to these layers: 5µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT3.0</name>
+   <description>MSLOT3.0 : Slot is not a rectangle</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT3.1</name>
+   <description>MSLOT3.1 : Maximum metal width without slotting: 30µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT3.2</name>
+   <description>MSLOT3.2 : Minimum slot width (slot mark layers): 2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT3.3</name>
+   <description>MSLOT3.3 : Slot length (slot mark layers): min 10µm, max 250µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT3.4</name>
+   <description>MSLOT3.4 : Slot space (slot mark layers): min 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT3.5</name>
+   <description>MSLOT3.5 : Minimum slot (slot mark layers) to metal edge spacing: 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT3.7</name>
+   <description>MSLOT3.7 : Minimum space from via-n to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT3.8</name>
+   <description>MSLOT3.8 : Minimum space from via-(n-1) / contact to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT3.9</name>
+   <description>MSLOT3.9 : Minimum distance to these layers: 5µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT4.0</name>
+   <description>MSLOT4.0 : Slot is not a rectangle</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT4.1</name>
+   <description>MSLOT4.1 : Maximum metal width without slotting: 30µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT4.2</name>
+   <description>MSLOT4.2 : Minimum slot width (slot mark layers): 2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT4.3</name>
+   <description>MSLOT4.3 : Slot length (slot mark layers): min 10µm, max 250µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT4.4</name>
+   <description>MSLOT4.4 : Slot space (slot mark layers): min 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT4.5</name>
+   <description>MSLOT4.5 : Minimum slot (slot mark layers) to metal edge spacing: 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT4.7</name>
+   <description>MSLOT4.7 : Minimum space from via-n to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT4.8</name>
+   <description>MSLOT4.8 : Minimum space from via-(n-1) / contact to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT4.9</name>
+   <description>MSLOT4.9 : Minimum distance to these layers: 5µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT5.0</name>
+   <description>MSLOT5.0 : Slot is not a rectangle</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT5.1</name>
+   <description>MSLOT5.1 : Maximum metal width without slotting: 30µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT5.2</name>
+   <description>MSLOT5.2 : Minimum slot width (slot mark layers): 2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT5.3</name>
+   <description>MSLOT5.3 : Slot length (slot mark layers): min 10µm, max 250µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT5.4</name>
+   <description>MSLOT5.4 : Slot space (slot mark layers): min 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT5.5</name>
+   <description>MSLOT5.5 : Minimum slot (slot mark layers) to metal edge spacing: 10µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT5.7</name>
+   <description>MSLOT5.7 : Minimum space from via-n to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT5.8</name>
+   <description>MSLOT5.8 : Minimum space from via-(n-1) / contact to metal-n slot: 0.2µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MSLOT5.9</name>
+   <description>MSLOT5.9 : Minimum distance to these layers: 5µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
    <name>NAT.1</name>
    <description>NAT.1 : Min. NAT Overlap of COMP of Native Vt NMOS. : 2µm</description>
    <categories>
@@ -2789,7 +3540,7 @@
   <category>
    <name>NAT.6</name>
    <description>NAT.6 : Two or more COMPs if connected to different potential
-                          are not allowed under same NAT layer.</description>
+                      are not allowed under same NAT layer.</description>
    <categories>
    </categories>
   </category>
@@ -3021,14 +3772,14 @@
   <category>
    <name>NW.2a_LV</name>
    <description>NW.2a_LV : Min. Nwell Space (Outside DNWELL) [Equi-potential],
-                      Merge if the space is less than. : 0.6µm</description>
+                  Merge if the space is less than. : 0.6µm</description>
    <categories>
    </categories>
   </category>
   <category>
    <name>NW.2a_MV</name>
    <description>NW.2a_MV : Min. Nwell Space (Outside DNWELL) [Equi-potential],
-                      Merge if the space is less than. : 0.74µm</description>
+                  Merge if the space is less than. : 0.74µm</description>
    <categories>
    </categories>
   </category>
@@ -3229,7 +3980,7 @@
   </category>
   <category>
    <name>PL.5a_LV</name>
-   <description>PL.5a_LV : Space from field Poly2 to unrelated COMP Spacer from field Poly2 to Guard-ring. : 0.1µm</description>
+   <description>PL.5a_LV : Space from field Poly2 to unrelated COMP, Space from field Poly2 to Guard-ring. : 0.1µm</description>
    <categories>
    </categories>
   </category>
@@ -3711,229 +4462,6 @@
   <category>
    <name>S.CO.4_MV</name>
    <description>S.CO.4_MV : COMP overlap of contact: 0.04µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V1.1</name>
-   <description>V1.1 : Min/max Via1 size . : 0.26µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V1.2a</name>
-   <description>V1.2a : min. via1 spacing : 0.26µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V1.2b</name>
-   <description>V1.2b : Via1 Space in 4x4 or larger via1 array : 0.36µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V1.3a</name>
-   <description>V1.3a : metal1 overlap of via1 &gt;= 0.0</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V1.3c</name>
-   <description>V1.3c : metal1 (&lt; 0.34um) end-of-line overlap. (Applies to all &lt; 0.34µm wide Metal lines,
-                    excluding Metal branches shorter than 0.28µm.) : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V1.3d</name>
-   <description>V1.3d : If metal1 overlap via1 by &lt; 0.04um on one side, adjacent metal1 edges overlap. : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V1.4a</name>
-   <description>V1.4a : metal2 overlap of via1 &gt;= 0.01 um</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V1.4b</name>
-   <description>V1.4p : metal2 (&lt; 0.34um) end-of-line overlap. (Applies to all &lt; 0.34µm wide Metal lines,
-                    excluding Metal branches shorter than 0.28µm.) : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V1.4c</name>
-   <description>V1.4c : If metal2 overlap via1 by &lt; 0.04um on one side, adjacent metal2 edges overlap. : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V2.1</name>
-   <description>V2.1 : Min/max Via2 size . : 0.26µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V2.2a</name>
-   <description>V2.2a : min. via2 spacing : 0.26µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V2.2b</name>
-   <description>V2.2b : via2 Space in 4x4 or larger via2 array : 0.36µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V2.3b</name>
-   <description>V2.3b : metal2 overlap of via2 &gt;= 0.01</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V2.3c</name>
-   <description>V2.3c : metal2 (&lt; 0.34um) end-of-line overlap.(Applies to all &lt; 0.34µm wide Metal lines,
-                    excluding Metal branches shorter than 0.28µm.) : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V2.3d</name>
-   <description>V2.3d : If metal2 overlap via2 by &lt; 0.04um on one side, adjacent metal2 edges overlap. : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V2.4a</name>
-   <description>V2.4a : metal3 overlap of via2 &gt;= 0.01 um</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V2.4b</name>
-   <description>V2.4p : metal3 (&lt; 0.34um) end-of-line overlap. : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V2.4c</name>
-   <description>V2.4c : If metal3 overlap via2 by &lt; 0.04um on one side, adjacent metal3 edges overlap. : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V3.1</name>
-   <description>V3.1 : Min/max Via3 size . : 0.26µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V3.2a</name>
-   <description>V3.2a : min. via3 spacing : 0.26µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V3.2b</name>
-   <description>V3.2b : via3 Space in 4x4 or larger via3 array : 0.36µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V3.3b</name>
-   <description>V3.3b : metal3 overlap of via3 &gt;= 0.01</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V3.3c</name>
-   <description>V3.3c : metal3 (&lt; 0.34um) end-of-line overlap. (Applies to all &lt; 0.34µm wide Metal lines,
-                    excluding Metal branches shorter than 0.28µm.) : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V3.3d</name>
-   <description>V3.3d : If metal3 overlap via3 by &lt; 0.04um on one side, adjacent metal3 edges overlap. : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V3.4a</name>
-   <description>V3.4a : metal4 overlap of via3 &gt;= 0.01 um</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V3.4b</name>
-   <description>V3.4p : metal4 (&lt; 0.34um) end-of-line overlap. (Applies to all &lt; 0.34µm wide Metal lines,
-                    excluding Metal branches shorter than 0.28µm.) : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V3.4c</name>
-   <description>V3.4c : If metal4 overlap via3 by &lt; 0.04um on one side, adjacent metal4 edges overlap. : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V4.1</name>
-   <description>V4.1 : Min/max Via4 size . : 0.26µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V4.2a</name>
-   <description>V4.2a : min. via4 spacing : 0.26µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V4.2b</name>
-   <description>V4.2b : via4 Space in 4x4 or larger via4 array : 0.36µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V4.3b</name>
-   <description>V4.3b : metal4 overlap of via4 &gt;= 0.01</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V4.3c</name>
-   <description>V4.3c : metal4 (&lt; 0.34um) end-of-line overlap. (Applies to all &lt; 0.34µm wide Metal lines,
-                    excluding Metal branches shorter than 0.28µm.) : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V4.3d</name>
-   <description>V4.3d : If metal4 overlap via4 by &lt; 0.04um on one side, adjacent metal4 edges overlap. : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V4.4a</name>
-   <description>V4.4a : metal5 overlap of via4 &gt;= 0.01 um</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V4.4b</name>
-   <description>V4.4p : metal5 (&lt; 0.34um) end-of-line overlap. (Applies to all &lt; 0.34µm wide Metal lines,
-                    excluding Metal branches shorter than 0.28µm.) : 0.06µm</description>
-   <categories>
-   </categories>
-  </category>
-  <category>
-   <name>V4.4c</name>
-   <description>V4.4c : If metal5 overlap via4 by &lt; 0.04um on one side, adjacent metal5 edges overlap. : 0.06µm</description>
    <categories>
    </categories>
   </category>

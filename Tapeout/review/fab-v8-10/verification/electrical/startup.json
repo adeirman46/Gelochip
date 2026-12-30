@@ -1,5 +1,5 @@
 {
-  "source_sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e",
+  "source_sha256": "7a8d9835e87ef74c3af619f0cfc4f9e6dc72ecdd808156ffb2a4b2a50caefb31",
   "model_commit": "aacc04cc30ed119baaa616dff266cca7006dc3d6",
   "simulator": "ngspice-47",
   "scope": "TT 27 C schematic only, 30 kohm, 25 ohm per side, ideal drive. Split sidewall charge approximation. Voltages in V. Native reference stops at 0.8 us. Other runs average 30-40 us. Early averages 0.6-0.8 us.",

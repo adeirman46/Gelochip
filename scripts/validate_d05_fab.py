@@ -17,7 +17,7 @@ import klayout.db as kdb
 import klayout.rdb as rdb
 from prepare_d05_v88 import klayout_source, ports
 from d05_source_contract import check_capacitors, check_dimensions
-from validate_d05_v88 import PINNED
+PINNED = 'b3eb7dd810646bf8f6b570626cee62048a799c9f'
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'))
@@ -62,11 +62,33 @@ def physical_contract(gds,source,baseline):
         assert (reg(ly,top,pair)^reg(old,ot,pair)).is_empty(),f'Capacitor plate/marker changed: {pair}'
     for pair in [(22,0),(21,0),(204,0),(30,0),(31,0),(32,0),(33,0)]:
         assert (reg(old,ot,pair)-reg(ly,top,pair)).is_empty(),f'Original FEOL removed: {pair}'
+    # The organizer checks 30 um wide unslotted M1/M2. Use the first
+    # (conservative) width filter before any contact or via exclusions.
+    for number in (34,36):
+        sheet=reg(ly,top,(number,0))
+        assert sheet.sized(0,-15000,2).sized(-15000,0,2).is_empty(),f'Wide sheet on {number}/0'
     spec=SlotSpec(ROOT/'Tapeout/D05.def.v8-8.tgz','EV2')
-    clusters,(flat,ft,l2n,layers)=labelled_clusters(gds)
+    probes=json.loads((ROOT/'scripts/d05_internal_probes.json').read_text())
+    clusters,(flat,ft,l2n,layers)=labelled_clusters(gds,probes)
     assert all(len(x)==1 for x in clusters.values()),'Split labelled net'
     for name in ['RFP','RFN','VOUT']:
         assert clusters[name].isdisjoint(clusters[name+'_CORE']),'Protection resistor bypassed'
+    # Each resistor sits in its own N-well. Trace the N+ tap contacts
+    # to the external VCC rail independently of the resistor extractor.
+    wells=reg(ly,top,(21,0))
+    bodies=reg(ly,top,(110,5)) & reg(ly,top,(30,0))
+    taps=reg(ly,top,(22,0)) & reg(ly,top,(32,0)) & reg(ly,top,(33,0))
+    resistor_wells=wells.interacting(bodies)
+    assert resistor_wells.count()==3 and (bodies-resistor_wells).is_empty()
+    tap_counts=[]
+    for well in resistor_wells.each():
+        contacts=taps & kdb.Region(well)
+        assert not contacts.is_empty()
+        for contact in contacts.each():
+            point=contact.bbox().center().to_dtype(ly.dbu)
+            net=l2n.probe_net(layers['met1'],point)
+            assert net and net.cluster_id in clusters['VCC'], 'Wrong resistor well supply'
+        tap_counts.append(contacts.count())
     for name,pin in spec.pins.items():
         for rect in pin['rects']:
             b=kdb.DBox(*rect)
@@ -80,11 +102,11 @@ def physical_contract(gds,source,baseline):
     assert 'X0 RFP_CORE RFN_CORE VCC VOUT_CORE VSS VMID1 VMID2 N1 N2 RFEH_CORE' in text
     assert 'D1 to_gate VDD diode_pd2nw_06v0 area=400p pj=160u' in text
     assert 'D2 VSS to_gate diode_nd2ps_06v0 area=400p pj=160u' in text
-    assert 'R1 to_gate ASIG5V VSS ppolyf_u R=87.5 l=10u w=40u' in text
-    cap=check_capacitors(text,gds,{p+'_CORE':p for p in ['RFP','RFN','VOUT']})
+    assert 'R1 to_gate ASIG5V VDD ppolyf_u R=87.5 l=10u w=40u' in text
+    cap=check_capacitors(text,gds,{p+'_CORE':p for p in ['RFP','RFN','VOUT']},probes)
     return dict(gds_sha256=sha(gds),source_sha256=sha(source),cells=ly.cells(),
                 interface='EV2, 1005x605um, 1nm DBU, exact five ports and 36 DEF rectangles',
-                original_FEOL_preserved=True,all_fusetop_and_capacitor_markers_unchanged=True,
+                resistor_well_VCC_contacts=tap_counts,original_FEOL_preserved=True,all_fusetop_and_capacitor_markers_unchanged=True,
                 pad_and_protected_metal_nets_separate=True,
                 dimensional_parameters_checked=len(check_dimensions(text)),ordered_capacitors=cap,
                 feedback_geometry=feedback_geometry(gds))
@@ -102,18 +124,16 @@ def main():
     deck=args.deck.resolve()
     assert subprocess.check_output(['git','-C',str(deck),'rev-parse','HEAD'],text=True).strip()==PINNED
     assert not subprocess.check_output(['git','-C',str(deck),'status','--porcelain','--untracked-files=no'],text=True).strip()
-    scratch=ROOT/'outputs/fab_v8_10/public-deck'
+    scratch=args.out.parent/'portable-fossi'
     shutil.copytree(deck/'klayout',scratch,dirs_exist_ok=True)
-    for path in scratch.rglob('*'):
-        if path.suffix in {'.lvs','.drc'}:
-            text=path.read_text().replace('`pmap #{Process.pid} | tail -1`[10, 40].strip','"unavailable on Windows"')
-            path.write_text(text)
-    rules=scratch/'drc/rule_decks';master=scratch/'drc/main.drc'
-    tables=sorted(p for p in rules.glob('*.drc') if p.stem not in {'main','tail','layers_def','antenna','density'})
-    master.write_text('\n'.join(p.read_text() for p in [rules/'main.drc',*tables,rules/'tail.drc']))
-    shutil.copyfile(rules/'layers_def.drc',master.parent/'layers_def.drc')
+    master=scratch/'drc/gf180mcu.drc'
+    # Windows Ruby globbing needs forward slashes. Never edit rule bodies.
+    old_glob="Dir[File.join(__dir__, 'rule_decks', '*.{rb}')]"
+    new_glob="Dir[File.join(__dir__.tr(92.chr, '/'), 'rule_decks', '*.rb')]"
+    assert old_glob in master.read_text(encoding='utf8')
+    master.write_text(master.read_text(encoding='utf8').replace(old_glob,new_glob),encoding='utf8')
     source=args.out/'reference_native.spice'
-    native=klayout_source(args.source.read_text())
+    native=klayout_source(args.source.read_text()).replace('cap_mim_2f0_m4m5_noshield','cap_mim_2f0fF')
     native=re.sub(r'\barea=','A=',native,flags=re.I)
     native=re.sub(r'\bpj=','P=',native,flags=re.I)
     source.write_text(native)
@@ -131,19 +151,25 @@ def main():
     else:
         raise AssertionError('Direct pad-to-core bypass was accepted')
     common=dict(topcell='D05_Gelochip',metal_level='5LM',metal_top='11K',mim_option='B',thr=2,run_mode='flat')
-    jobs=[('drc',master,dict(input=args.gds,report=args.out/'drc.lyrdb',table_name='main',feol='true',beol='true',offgrid='true',conn_drc='true',density='false',split_deep='false',slow_via='false')),
-          ('antenna',rules/'antenna.drc',dict(input=args.gds,report=args.out/'antenna.lyrdb'))]
-    for name,gds,sch in [('lvs',args.gds,source),('wrong_pad_lvs',args.gds,wrong),('bypass_lvs',bridge,source)]:
-        jobs.append((name,scratch/'lvs/gf180mcu.lvs',dict(input=gds,schematic=sch,report=args.out/f'{name}.lvsdb',target_netlist=args.out/f'{name}.cir',mim_cap=2,lvs_sub='VSS',poly_res='1K',combine='true',schematic_simplify='true',top_lvl_pins='false',spice_net_names='true')))
+    wrong_bulk=args.out/'wrong_bulk.spice'
+    wrong_bulk.write_text(native.replace('ASIG5V VDD ppolyf_u','ASIG5V VSS ppolyf_u'))
+    assert wrong_bulk.read_text()!=native
+    jobs=[(name,master,dict(input=args.gds,report=args.out/f'{name}.lyrdb',
+                            workers=1,threads=2,decks=selection))
+          for name,selection in [('drc','all,-density,-antenna'),('antenna','antenna')]]
+    for name,gds,sch in [('lvs',args.gds,source),('wrong_pad_lvs',args.gds,wrong),
+                         ('wrong_bulk_lvs',args.gds,wrong_bulk),('bypass_lvs',bridge,source)]:
+        jobs.append((name,scratch/'lvs/gf180mcu.lvs',dict(input=gds,schematic=sch,report=args.out/f'{name}.lvsdb',target_netlist=args.out/f'{name}.cir',mim_cap=2,poly_res='1K',combine='true',spice_net_names='true')))
     def run(job):
         name,runset,opts=job;cmd=[args.klayout,'-b','-r',str(runset)]
         for key,value in (common|opts).items():
             cmd+=['-rd',f'{key}={value.as_posix() if isinstance(value,Path) else value}']
         with (args.out/f'{name}.log').open('w') as log:
             status=subprocess.run(cmd,stdout=log,stderr=subprocess.STDOUT).returncode
-        text=(args.out/f'{name}.log').read_text()
+        text=(args.out/f'{name}.log').read_text(encoding='utf8',errors='replace')
         result=dict(exit_code=status,input_sha256=sha(opts['input']))
         if name in ['drc','antenna']:
+            assert 'DRC RESULT:' in text and ('MSLOT1.1' in text if name=='drc' else 'ANT.' in text)
             db=rdb.ReportDatabase();db.load(str(opts['report']));result['violations']=db.num_items()
             result['categories']={c.name():c.num_items() for c in db.each_category() if c.num_items()}
         else:
@@ -157,6 +183,7 @@ def main():
     assert all(x['exit_code']==0 for x in report['checks'].values())
     assert report['checks']['drc']['violations']==0 and report['checks']['antenna']['violations']==0
     assert report['checks']['lvs']['match']
+    assert not report['checks']['wrong_bulk_lvs']['match']
     assert not report['checks']['wrong_pad_lvs']['match'] and not report['checks']['bypass_lvs']['match']
 
 

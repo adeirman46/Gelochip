@@ -68,7 +68,7 @@ def capacitor_records(source):
     return result
 
 
-def check_capacitors(source, gds, net_aliases=None):
+def check_capacitors(source, gds, net_aliases=None, probes=()):
     """Compare every actual FuseTop/Metal4 tile to source, without swapping pins."""
     import klayout.db as kdb
     from prepare_d05_ev2 import labelled_clusters
@@ -84,7 +84,7 @@ def check_capacitors(source, gds, net_aliases=None):
             if len(pins) != len(nodes) or len(set(nodes)) != len(nodes):
                 raise ValueError('Ambiguous RFEH_CORE source mapping')
             net_aliases = dict(zip(nodes, pins))
-    clusters, (layout, top, l2n, layers) = labelled_clusters(gds)
+    clusters, (layout, top, l2n, layers) = labelled_clusters(gds, probes)
     names = {}
     for name, ids in clusters.items():
         if len(ids) != 1:

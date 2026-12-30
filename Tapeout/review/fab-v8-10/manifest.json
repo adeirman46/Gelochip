@@ -5,55 +5,55 @@
   "files": [
     {
       "path": "D05_Gelochip.gds",
-      "sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3"
+      "sha256": "24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628"
     },
     {
       "path": "D05_Gelochip_source.spice",
-      "sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e"
-    },
-    {
-      "path": "verification/validation.json",
-      "sha256": "3bb0806b983c4f003fd087eece136c859ca62d324ee2a49daef775503c69ed02"
-    },
-    {
-      "path": "verification/fab_marker_ownership.json",
-      "sha256": "5b168b2708beb23f92e2821936b93a6f582364f65d23dcb283367c8c0c8b0106"
-    },
-    {
-      "path": "verification/reference_native.spice",
-      "sha256": "19f7bc993d3ce5538b9dc0df67d9c9e8bd7b59e5ef40705d9a985ab8101db074"
-    },
-    {
-      "path": "verification/wrong_pad.spice",
-      "sha256": "2846302b45d1fbf94920c63e00a3138b3711094acce8f2b5fb1269546b68b8a3"
-    },
-    {
-      "path": "verification/bypassed_resistor.gds",
-      "sha256": "bf8a96649a7df40c153f3e205b83761cf01a78a9a50fb7c7c4899bd8558c25e3"
-    },
-    {
-      "path": "verification/spacing_audit.json",
-      "sha256": "b3056faad38bbbc246caf8f73cff1ec9fea0153529750acff9778d875ef269f7"
-    },
-    {
-      "path": "verification/mslot_overlay.json",
-      "sha256": "d454286009e7b003c8b5b87daae9d3107466053d3c75affe7d3d738684cd67f0"
-    },
-    {
-      "path": "verification/original_fab_D05_local.lyrdb",
-      "sha256": "5d6ea1ba913b57d589a69aaf19f3e89294479aade20be5b3a89cc361cc1fb032"
+      "sha256": "7a8d9835e87ef74c3af619f0cfc4f9e6dc72ecdd808156ffb2a4b2a50caefb31"
     },
     {
       "path": "info.yaml",
-      "sha256": "7367a290de41430cc613ae5a93061da31e2684ba5370ce0e893b248db438028c"
+      "sha256": "452bfd31a850e2b735fd9ecacb1aefb6433df0faa4d1459a472c48843a5c1b66"
     },
     {
       "path": "lvs_config.json",
       "sha256": "f74d5d9f95b6a6004ffca2e73d613e7fa3da3cf9f391b2c510e5e21e28687ff2"
     },
     {
-      "path": "verification/electrical/startup.json",
-      "sha256": "4c7de8993928e7613e496826802d9694dbbdcde44161274d67abc52fd95a7487"
+      "path": "verification/antenna.log",
+      "sha256": "3e4d4511b0922ec49376a11bdd8d8fc8613dae5b338b985d122f9c24432d0f89"
+    },
+    {
+      "path": "verification/antenna.lyrdb",
+      "sha256": "65042532b348eb1e045423fcd54805ee8049e1d19ef6f79382d522544ebbb413"
+    },
+    {
+      "path": "verification/bypass_lvs.cir",
+      "sha256": "9874722978e46cffd22091fcbb394ae9cbb82f8e7b81ad9b42b91c5911a5e379"
+    },
+    {
+      "path": "verification/bypass_lvs.log",
+      "sha256": "6c1e18152e9463812e3e3c6067aa3e8f72a70ee16499fdcc1c17eac92e5d86b4"
+    },
+    {
+      "path": "verification/bypass_lvs.lvsdb",
+      "sha256": "42afeb72eb9159e9b5579c19fb1085f1a3c0ae1b2fe395ac1aa5b63601bd46d5"
+    },
+    {
+      "path": "verification/bypassed_resistor.gds",
+      "sha256": "e84ea1339b1e8476e0b2479f0d4fd05193b649cce43f8656e54de6c13fb50772"
+    },
+    {
+      "path": "verification/D05.drc.v1228.lyrdb.gz",
+      "sha256": "7cb090da7362312444be0d1140683426bb58a38db8d34187d18a4dbf1bcca83d"
+    },
+    {
+      "path": "verification/drc.log",
+      "sha256": "d33622835d12ec3186efecca5b507dd3ff24b7e85dfd913d702371d9da536ad8"
+    },
+    {
+      "path": "verification/drc.lyrdb",
+      "sha256": "5865e3fc33891e277ee6effcf869e2b5a49f9d8cfae45b4f3e9e0747d791a0a4"
     },
     {
       "path": "verification/electrical/rf30_gain1_step0.5.log",
@@ -86,12 +86,88 @@
     {
       "path": "verification/electrical/rf60_gain3.55_step0.5.log",
       "sha256": "7c607c68e0b6a462608cf248d93d0155fe79ea65a676d5e4bff0443862a6d6b5"
+    },
+    {
+      "path": "verification/electrical/startup.json",
+      "sha256": "97bb61688eac8aad5000a66b08cda9370ebf33ef3222444aeb65e31288386435"
+    },
+    {
+      "path": "verification/fab_marker_ownership.json",
+      "sha256": "5b168b2708beb23f92e2821936b93a6f582364f65d23dcb283367c8c0c8b0106"
+    },
+    {
+      "path": "verification/lvs.cir",
+      "sha256": "a5ec8e93b6f7565270d62da92c311d239d8431024c0c4f343251b021546b2823"
+    },
+    {
+      "path": "verification/lvs.log",
+      "sha256": "caed4a28bd96a6fb9d1a3adbbed2b786c352b219a6c4eeb591ecfba026b6247e"
+    },
+    {
+      "path": "verification/lvs.lvsdb",
+      "sha256": "503abdb3be17aadadfc584bef060b7d53b34b331d075aa6bcc920080b9b01969"
+    },
+    {
+      "path": "verification/mslot_overlay.json",
+      "sha256": "af138f24d58134adf3f3570e475801595278cbb9ab1228fd57125e8d9e1d4688"
+    },
+    {
+      "path": "verification/original_fab_D05_local.lyrdb",
+      "sha256": "5d6ea1ba913b57d589a69aaf19f3e89294479aade20be5b3a89cc361cc1fb032"
+    },
+    {
+      "path": "verification/reference_native.spice",
+      "sha256": "6398a47073d7973c4be6b97573acf804e8cc5407e816286b83da336625abc957"
+    },
+    {
+      "path": "verification/spacing_audit.json",
+      "sha256": "6693a5d7947e391a512db4196c138ce189ef05c0a1d487b5348c07e574f7f145"
+    },
+    {
+      "path": "verification/v1228_before.lyrdb",
+      "sha256": "debae67459d88db5aea294f6d5bdede4f987af25c3c5077fcd7a1de266c2a775"
+    },
+    {
+      "path": "verification/validation.json",
+      "sha256": "ac776b23eb1a7b72ca44019cd84dcc04aef482d2bb342f1794a49d26744562e7"
+    },
+    {
+      "path": "verification/wrong_bulk.spice",
+      "sha256": "b159d8cd20f8b070cc38c51e61b7824138e134b231770070778a173ec3db5aad"
+    },
+    {
+      "path": "verification/wrong_bulk_lvs.cir",
+      "sha256": "a5ec8e93b6f7565270d62da92c311d239d8431024c0c4f343251b021546b2823"
+    },
+    {
+      "path": "verification/wrong_bulk_lvs.log",
+      "sha256": "e18b0af0b1d8000ca5c2626225bcc9cf7d275e72b8cbfea94d09186f949b6a7d"
+    },
+    {
+      "path": "verification/wrong_bulk_lvs.lvsdb",
+      "sha256": "a758a6d6ecd66410ac2878b27e88743d05275705d168450e00e65ccbd26b9b5e"
+    },
+    {
+      "path": "verification/wrong_pad.spice",
+      "sha256": "2f8855a3c4a64d0938ca01317176c1e6299fd1353b529fbc741070dc34ae49ef"
+    },
+    {
+      "path": "verification/wrong_pad_lvs.cir",
+      "sha256": "a5ec8e93b6f7565270d62da92c311d239d8431024c0c4f343251b021546b2823"
+    },
+    {
+      "path": "verification/wrong_pad_lvs.log",
+      "sha256": "73d60e99e253c363c7a8f2efdb36b957533580e803228eb6f315bbcbbc2531e1"
+    },
+    {
+      "path": "verification/wrong_pad_lvs.lvsdb",
+      "sha256": "bc80e7757d05edf6100b3c7e2b21da45224c4ba688ec5769e2c317a2c653388d"
     }
   ],
   "electrical_validation": {
     "status": "schematic_sweep_complete_full_validation_pending",
-    "gds_sha256": "aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3",
-    "source_sha256": "7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e",
+    "gds_sha256": "24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628",
+    "source_sha256": "7a8d9835e87ef74c3af619f0cfc4f9e6dc72ecdd808156ffb2a4b2a50caefb31",
     "reason": "Split-charge TT startup sweep completed. Primary pads, PEX, RF matching and clamp loading still require validation."
   },
   "commercial_fab_DRC": {

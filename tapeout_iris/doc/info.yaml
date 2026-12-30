@@ -36,7 +36,7 @@ tapeout:
   top_cell: D05_Gelochip
   source_netlist: Tapeout/review/fab-v8-10/D05_Gelochip_source.spice
   dummy_fill: false
-  gds_sha256: aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3
+  gds_sha256: 24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628
   validation_report: Tapeout/review/fab-v8-10/verification/validation.json
 verification:
   status: integration_verification_pending_signoff

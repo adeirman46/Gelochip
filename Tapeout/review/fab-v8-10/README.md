@@ -3,6 +3,12 @@
 **Selected for integrated verification. Final signoff is pending.**
 Standalone physical checks pass. The split-charge startup sweep completes at TT, 27 C. Full electrical and commercial verification remain open.
 
+## December 28 ESD corrections
+
+The [organizer report](https://github.com/user-attachments/files/36944271/D05.drc.v1228.lyrdb.gz) and `verification/v1228_before.lyrdb` contain identical categories, cells and polygons for all six errors on c5c414b. Each RFP, RFN and VOUT cell now has a 28.5 × 3 µm M1 opening and a 36 × 3 µm M2 opening. The only polygon changes are those six cuts. The vendor original remains unchanged.
+
+The resistor bulk connects to VDD (VCC at the top). All 224 N-well tap contacts per resistor trace to VCC. The previous substrate-only extraction was incorrect here. Only the five EV2 terminals retain pin labels. Internal connectivity is checked at the former label positions in `scripts/d05_internal_probes.json`. The resistor simulation is two-terminal, so the schematic transient does not model bulk parasitics or quantify how the openings affect ESD current capacity.
+
 ## What the fab report actually flags
 
 The supplied report contains 277 markers across two projects. Mapping through the actual integrated instance transform, `m0 *1 965,955`, puts **35 markers in D05**, whose chip bounding box is (965,350)-(1970,955) um. The older slot-origin metadata is not the v8-10 placement; this correction preserves local EV2 coordinates and never bakes an integration translation into the block.
@@ -34,11 +40,11 @@ Root `info.yaml` and `lvs_config.json` select the corrected GDS and source in th
 
 - `D05_Gelochip.gds`, top `D05_Gelochip`, 175 cells, EV2 1005 x 605 um, DBU 1 nm.
 - `D05_Gelochip_source.spice`, exactly five external ports: `RFN RFP VCC VOUT VSS`.
-- GDS SHA-256: `aeb074193b61599010560d46065f5a27d73a66da91fda3c135a8ad06948620a3`
-- Source SHA-256: `7c29502fde82d97b2e474c96bc944b2eb8fa28172351f48031c3824e9271bf6e`
+- GDS SHA-256: `24d1713d8df2abbc1d108d0df33001e4170be7cc8d5d22389972866a2b910628`
+- Source SHA-256: `7a8d9835e87ef74c3af619f0cfc4f9e6dc72ecdd808156ffb2a4b2a50caefb31`
 - No local dummy fill; organizer fill must be regenerated after replacement.
 
-The source is a schematic reference, not an extracted netlist. Each analog pad is wired through the supplied secondary cell: ASIG5V is the external pad side; to_gate is the protected circuit side; VDD=VCC and VSS=VSS. The existing core instance connects to RFP_CORE/RFN_CORE/VOUT_CORE. There are three 87.5-ohm nominal ppolyf_u resistors (L=10 um, W=40 um) and six 400 um^2, 160 um-perimeter 6 V diodes. The geometry comes from the supplied SSCS secondary-ESD GDS, not a newly invented protection cell. Its example schematic uses a different resistor size with the same aspect ratio; the reference here uses the actual Magic generator dimensions. The example schematic also shows the resistor bulk on VDD; the supplied physical ppolyf_u device is a P-substrate resistor, whose public PV derivation/extraction assigns its bulk to VSS. The independent reference uses VSS and matches the supplied layout. Vendor provenance, license, original schematic and resistor metadata are under `../../vendor/secondary_esd/`.
+The source is a schematic reference, not an extracted netlist. Each analog pad is wired through the supplied secondary cell: ASIG5V is the external pad side; to_gate is the protected circuit side; VDD=VCC and VSS=VSS. The existing core instance connects to RFP_CORE/RFN_CORE/VOUT_CORE. There are three 87.5-ohm nominal ppolyf_u resistors (L=10 um, W=40 um) and six 400 um^2, 160 um-perimeter 6 V diodes. The geometry comes from the supplied SSCS secondary-ESD GDS, not a newly invented protection cell. Its example schematic uses a different resistor size with the same aspect ratio; the reference here uses the actual Magic generator dimensions. The reference uses the VDD bulk connection shown in the example and verified by N-well extraction. Vendor provenance, license, original schematic and resistor metadata are under `../../vendor/secondary_esd/`.
 
 All 34 FuseTop plates, their positions, their 117/5 and 117/10 markers, their nominal capacitances and the original FEOL are preserved. Top M5 is expanded to the FuseTop footprint. The bottom Via4 row moves 0.12 um outward, M4 extends 0.02 um to retain 0.4 um enclosure, and the bottom M5 contact/link is 0.46 um wide with a 0.61 um gap. Array row links follow the new contact. Both legacy capacitor-generator copies have been updated so they cannot reintroduce the old geometry.
 
@@ -54,9 +60,9 @@ All 34 FuseTop plates, their positions, their 117/5 and 117/10 markers, their no
 - Every DEF pin rectangle is covered and connected to its correct external net.
 - Original FEOL preserved; all 34 ordered capacitor terminal/dimension records match.
 - Full FuseTop coverage and explicit wide-M5 clearance checks pass. The old handoff fails the new coverage check, demonstrating the public-deck coverage gap.
-- The unmodified secondary cell independently passes public DRC and LVS against its own schematic reference.
+- Changing only the bulk back to VSS fails LVS. The secondary-only logs from the old deck are historical and do not qualify the updated cells.
 
-Public PV revision: `05e7b6adf19edf942969c1c9625f02fd87874f06`. Only its Linux memory-usage logging expression is changed in a disposable Windows copy. No foundry rule or extraction device is waived. The public deck does not prove the commercial IO rules: the intended mitigation is physical resistor isolation, independently verified by the connectivity and negative-control checks.
+Use KLayout 0.30.14 with the [FOSSi GF180 verification deck](https://github.com/fossi-foundation/globalfoundries-pdk-libs-gf180mcu_fd_pv/tree/b3eb7dd810646bf8f6b570626cee62048a799c9f). The runner normalizes the Windows rule-file glob in a scratch copy. DRC runs all decks except density and antenna, with antenna run separately. Density belongs to the filled integrated chip. LVS uses the deck's cap_mim_2f0fF name, preserves the independent CDL dimensions and ordered terminal check, and enables port comparison. The older efabless 05e7b6a deck omits slot checks and incorrectly assigns these N-well resistor bulks to substrate.
 
 ## Release blockers and what must happen before sending a final handoff
 
